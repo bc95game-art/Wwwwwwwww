@@ -1,0 +1,4 @@
+c240e6752d4d818b8b72019d7fafb34e01d341db3809e5059d76edcd1f99f3f6  /home/ubuntu/repos/Wwwwwwwww/apk-forensics/evidence/original/metatrader4.apk
+ce25db43f96682661fa8c078ab0fa501a415da1b5b2ad69dce05caf9ec88be67  /home/ubuntu/repos/Wwwwwwwww/apk-forensics/evidence/artifacts/mt4_decompiled_repaired.zip
+78c675952d979e7e3d59334fc312c55b3989691b60d342494c5536910d659a77  /home/ubuntu/repos/Wwwwwwwww/apk-forensics/evidence/artifacts/mt4_rebuilt_signed.apk
+baa086907ce611bba2125e0af08f504469b661754ced74f6621cfea0b8899d53  /home/ubuntu/repos/Wwwwwwwww/apk-forensics/evidence/manifests/AndroidManifest.decoded.xml

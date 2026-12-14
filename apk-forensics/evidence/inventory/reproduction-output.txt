@@ -1,0 +1,25 @@
+## APK hash and size
+c240e6752d4d818b8b72019d7fafb34e01d341db3809e5059d76edcd1f99f3f6  /home/ubuntu/Downloads/metatrader4.apk
+16814612 bytes  /home/ubuntu/Downloads/metatrader4.apk
+## ZIP inventory
+      429  1981-01-01 01:01   res/zw.png
+      663  1981-01-01 01:01   res/zx.png
+  3364196  1981-01-01 01:01   resources.arsc
+---------                     -------
+ 21680451                     2724 files
+## Extraction counts
+/home/ubuntu/mt4_decompiled/smali	6262
+/home/ubuntu/mt4_decompiled/source/sources	5775
+/home/ubuntu/mt4_decompiled/source/resources	2991
+/home/ubuntu/mt4_decompiled/apk_unpacked	2724
+## Native hashes
+655837e1feb4903918fd115edd9859fe80b6a9dbdb745bfeda844fcdf96cdfcd  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/arm64-v8a/libchannels.so
+d3e48717c9aa147e0ab21063ba0e8e0211cabf8bf40b222640829519edbf58e1  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/arm64-v8a/libdatastore_shared_counter.so
+dec1eb8d8dc2b97d1860aa40e653ca2828438ac92a069c10fb4849ad305da772  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/arm64-v8a/libmt4.so
+5fa5fe796dc7fd10af881c051d6184fb5f1b46cff021680f260d9386f5e1607c  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/armeabi-v7a/libchannels.so
+716c5d8d2cac8ca0edf65da8f139c7886b726ac79d542a14edeb94994ba6d3dc  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/armeabi-v7a/libdatastore_shared_counter.so
+1a2613e5fb613286082f81152e8dcbfcfe54289111625d1a7feda0460c1fbd0e  /home/ubuntu/mt4_decompiled/apk_unpacked/lib/armeabi-v7a/libmt4.so
+## Decompiled manifest hash
+baa086907ce611bba2125e0af08f504469b661754ced74f6621cfea0b8899d53  /home/ubuntu/mt4_decompiled/source/resources/AndroidManifest.xml
+## JADX error marker
+3:INFO  - progress: 0 of 6075 (0%)INFO  - progress: 1390 of 6075 (22%)INFO  - progress: 2722 of 6075 (44%)INFO  - progress: 2722 of 6075 (44%)INFO  - progress: 2740 of 6075 (45%)INFO  - progress: 2862 of 6075 (47%)INFO  - progress: 3230 of 6075 (53%)INFO  - progress: 3406 of 6075 (56%)INFO  - progress: 3481 of 6075 (57%)INFO  - progress: 3583 of 6075 (58%)INFO  - progress: 3672 of 6075 (60%)INFO  - progress: 3774 of 6075 (62%)INFO  - progress: 3890 of 6075 (64%)INFO  - progress: 4004 of 6075 (65%)INFO  - progress: 4075 of 6075 (67%)INFO  - progress: 4155 of 6075 (68%)INFO  - progress: 4252 of 6075 (69%)INFO  - progress: 4354 of 6075 (71%)INFO  - progress: 4502 of 6075 (74%)INFO  - progress: 4608 of 6075 (75%)INFO  - progress: 4700 of 6075 (77%)INFO  - progress: 4797 of 6075 (78%)INFO  - progress: 4903 of 6075 (80%)INFO  - progress: 5119 of 6075 (84%)INFO  - progress: 5288 of 6075 (87%)INFO  - progress: 5517 of 6075 (90%)INFO  - progress: 5801 of 6075 (95%)INFO  - progress: 6062 of 6075 (99%)                                                             ERROR - finished with errors, count: 7
