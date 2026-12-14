@@ -131,3 +131,7 @@ find /home/ubuntu/mt4_decompiled/apk_unpacked -type f | wc -l
 ## شواهد کپی‌شده در همین مخزن
 
 برای استفادهٔ بدون وابستگی به workspace Manus، APK اصلی در `evidence/original/metatrader4.apk`، بستهٔ کامل extraction در `evidence/artifacts/mt4_decompiled_repaired.zip` و manifest decoded در `evidence/manifests/AndroidManifest.decoded.xml` قرار دارند. hash و فهرست‌های reproducible در `evidence/inventory/` و ابزار بازتولید در `tools/reproduce_inventory.sh` است. `evidence/external-context.md` عمداً از شواهد APK جداست.
+
+## ممیزی تکمیلی و وضعیت پوشش
+
+ممیزی مستقل دوم در `audit/` انجام شده است. نتیجهٔ سطح بالا در [10-completeness-audit.md](10-completeness-audit.md) و backlog شواهد مفقود در [11-missing-evidence-and-next-steps.md](11-missing-evidence-and-next-steps.md) است. inventory عمیق static در `evidence/inventory/deep-static-inventory.txt` قرار دارد. این اسناد نتیجه را عمداً محدود می‌کنند: specification اولیهٔ ایستا آماده است، اما parity رفتاری، API تولیدی، پروتکل broker و outcome معامله بدون runtime/server evidence کامل نیست.

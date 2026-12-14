@@ -75,3 +75,7 @@ nl -ba /home/ubuntu/mt4_decompiled/source/sources/net/metaquotes/metatrader4/ter
 ## artifactهای داخل مخزن
 
 برای corpus مستقل از workspace، به `evidence/README.md` بروید. APK اصلی بدون تغییر، بستهٔ کامل استخراج و manifest decoded در آنجا نگهداری می‌شوند. `evidence/artifacts/mt4_rebuilt_signed.apk` نسخهٔ بازسازی‌شدهٔ آزمایشی است و نباید با APK اصلی یکسان فرض شود.
+
+## ممیزی دوم و وضعیت واقعی کامل‌بودن
+
+پس از بررسی دوبارهٔ corpus، نتیجه این است که ساختار ایستای APK به‌خوبی مستند شده، اما ادعای «همه‌چیز کامل» قابل اثبات نیست. برای جزئیات کمبودها به [ممیزی کامل‌بودن](10-completeness-audit.md)، [backlog شواهد مفقود](11-missing-evidence-and-next-steps.md) و پوشهٔ `audit/` مراجعه کنید. `deep-static-inventory.txt` نیز inventory خام‌تر و reproducible از صفحات، منابع، URLها، storage، JNI و native analysis است.

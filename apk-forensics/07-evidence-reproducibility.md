@@ -36,7 +36,7 @@ grep -RIn --include='*.smali' 'native ' /home/ubuntu/mt4_decompiled/smali
 | APK SHA-256 | `c240e6752d4d818b8b72019d7fafb34e01d341db3809e5059d76edcd1f99f3f6` |
 | smali | حدود ۶۲۶۲ فایل؛ ۱۰۱٬۲۵۳٬۶۵۵ bytes |
 | Java-like JADX | حدود ۵۷۷۵ فایل؛ ۲۶٬۶۰۸٬۷۲۸ bytes |
-| decoded resources | حدود ۲۹۹۱ فایل؛ ۲۳٬۴۶۳٬۲۲۰ bytes |
+| source resources total | حدود ۲۹۹۱ فایل؛ شامل حدود ۲۶۹۰ فایل res و ۱۴۴ فایل assets |
 | APK unpacked | حدود ۲۷۲۴ فایل؛ ۲۱٬۶۸۰٬۴۵۱ bytes |
 | `classes.dex` | ۶٬۱۹۹٬۵۵۶ bytes؛ SHA-256 `25ad6bce989af4627c5fc737762a5e21f67c28f82ad147462b28d179a8e867ad` |
 | ARM64 `libmt4.so` | ۲٬۳۲۴٬۹۲۰ bytes؛ SHA-256 `dec1eb8d8dc2b97d1860aa40e653ca2828438ac92a069c10fb4849ad305da772` |
