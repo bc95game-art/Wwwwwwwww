@@ -105,3 +105,9 @@
 - `/home/ubuntu/repos/Wwwwwwwww/apk-forensics/audit/08-quality-evidence.md`
 - `/home/ubuntu/mt4_decompiled/COMPLETENESS_REPORT.md`
 - `/home/ubuntu/mt4_decompiled/native_analysis/README.md`
+
+## بهبود انجام‌شده پس از ممیزی دوم
+
+**[CONFIRMED]** برای تبدیل corpus به ورودی عملی‌تر specification، ledgerهای ساختاریافته در `evidence/ledgers/` تولید شدند: navigation، resource، settings/storage، URL/domain، JNI، ELF و کلاس‌های دامنه. خلاصهٔ فعلی در `evidence/ledgers/ledger-summary.txt` است و generator آن `tools/build_static_ledgers.py` می‌باشد.
+
+**[INFERRED]** این ledgerها پوشش استخراج استاتیک از خود client را به محدودهٔ بالاتری نزدیک می‌کنند، چون به‌جای اتکا به خلاصهٔ روایی، مسیر فایل، شمارهٔ خط، hash و نوع declaration را قابل جست‌وجو می‌کنند. بااین‌حال امتیاز آن‌ها نباید به‌عنوان درصد رفتار واقعی MetaTrader یا backend broker گزارش شود.

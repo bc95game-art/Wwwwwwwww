@@ -79,3 +79,7 @@ nl -ba /home/ubuntu/mt4_decompiled/source/sources/net/metaquotes/metatrader4/ter
 ## ممیزی دوم و وضعیت واقعی کامل‌بودن
 
 پس از بررسی دوبارهٔ corpus، نتیجه این است که ساختار ایستای APK به‌خوبی مستند شده، اما ادعای «همه‌چیز کامل» قابل اثبات نیست. برای جزئیات کمبودها به [ممیزی کامل‌بودن](10-completeness-audit.md)، [backlog شواهد مفقود](11-missing-evidence-and-next-steps.md) و پوشهٔ `audit/` مراجعه کنید. `deep-static-inventory.txt` نیز inventory خام‌تر و reproducible از صفحات، منابع، URLها، storage، JNI و native analysis است.
+
+## Ledgerهای قابل استفاده برای ساخت وب
+
+برای کار مستقیم روی specification، ledgerهای TSV در `evidence/ledgers/` قرار دارند و با `tools/build_static_ledgers.py` بازتولید می‌شوند. این ledgerها فهرست‌های خط‌دار و hashدار برای navigation، منابع، storage، URLها، JNI، ELF و کلاس‌های دامنه‌ای می‌دهند؛ آن‌ها جایگزین runtime capture یا API رسمی broker نیستند.

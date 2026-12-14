@@ -96,3 +96,7 @@
 - audit reports: `/home/ubuntu/repos/Wwwwwwwww/apk-forensics/audit/01-ui-pages.md` تا `08-quality-evidence.md`
 - inventory: `/home/ubuntu/repos/Wwwwwwwww/apk-forensics/evidence/inventory/deep-static-inventory.txt`
 - reproduction tool: `/home/ubuntu/repos/Wwwwwwwww/apk-forensics/tools/reproduce_inventory.sh`
+
+## کار static جدید انجام‌شده
+
+**[CONFIRMED]** ledgerهای ساختاریافتهٔ navigation، resources، settings/storage، network URLs، JNI، native ELF و screen/domain classes در `evidence/ledgers/` اضافه شدند. این کار بخشی از backlog static مربوط به تبدیل inventory به جدول‌های قابل استفاده را پوشش می‌دهد؛ موارد runtime، broker/server، schema native و outcome معامله همچنان باز هستند.

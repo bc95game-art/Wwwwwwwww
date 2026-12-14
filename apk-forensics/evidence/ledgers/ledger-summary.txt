@@ -1,0 +1,9 @@
+# Static ledger summary
+navigation rows	147
+navigation destinations	85
+resource files	2268
+settings/storage hits	1530
+network URL occurrences	1767
+JNI declaration rows	748
+native ELF files	6
+screen/domain classes	170

@@ -1,0 +1,148 @@
+file	line	element	identifier	source
+source/resources/res/navigation/accounts.xml	2	navigation	@+id/accounts	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/accounts"">"
+source/resources/res/navigation/accounts.xml	3	fragment		<fragment
+source/resources/res/navigation/accounts.xml	7	action		<action
+source/resources/res/navigation/accounts.xml	10	action		<action
+source/resources/res/navigation/accounts.xml	13	action		<action
+source/resources/res/navigation/accounts.xml	17	fragment		<fragment
+source/resources/res/navigation/accounts.xml	21	action		<action
+source/resources/res/navigation/accounts.xml	25	fragment		<fragment
+source/resources/res/navigation/accounts.xml	29	action		<action
+source/resources/res/navigation/accounts.xml	32	action		<action
+source/resources/res/navigation/accounts.xml	35	action		<action
+source/resources/res/navigation/accounts.xml	39	fragment		<fragment
+source/resources/res/navigation/accounts.xml	43	action		<action
+source/resources/res/navigation/accounts.xml	46	action		<action
+source/resources/res/navigation/accounts.xml	50	fragment		<fragment
+source/resources/res/navigation/accounts.xml	54	action		<action
+source/resources/res/navigation/accounts.xml	58	fragment		<fragment
+source/resources/res/navigation/accounts.xml	61	fragment		<fragment
+source/resources/res/navigation/accounts.xml	64	fragment		<fragment
+source/resources/res/navigation/accounts.xml	68	action		<action
+source/resources/res/navigation/accounts.xml	72	fragment		<fragment
+source/resources/res/navigation/accounts.xml	76	action		<action
+source/resources/res/navigation/accounts.xml	80	fragment		<fragment
+source/resources/res/navigation/accounts.xml	83	action		<action
+source/resources/res/navigation/accounts.xml	86	action		<action
+source/resources/res/navigation/accounts.xml	89	action		<action
+source/resources/res/navigation/accounts.xml	93	fragment		<fragment
+source/resources/res/navigation/accounts.xml	96	action		<action
+source/resources/res/navigation/accounts.xml	100	fragment		<fragment
+source/resources/res/navigation/accounts.xml	103	dialog		<dialog
+source/resources/res/navigation/accounts.xml	106	dialog		<dialog
+source/resources/res/navigation/channels.xml	2	navigation		"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"""
+source/resources/res/navigation/channels.xml	5	include	@navigation/chat_create	"<include app:graph=""@navigation/chat_create""/>"
+source/resources/res/navigation/channels.xml	6	include	@navigation/chat_properties	"<include app:graph=""@navigation/chat_properties""/>"
+source/resources/res/navigation/channels.xml	7	fragment		<fragment
+source/resources/res/navigation/channels.xml	11	action		<action
+source/resources/res/navigation/channels.xml	14	action		<action
+source/resources/res/navigation/channels.xml	17	action		<action
+source/resources/res/navigation/channels.xml	21	fragment		<fragment
+source/resources/res/navigation/channels.xml	25	deepLink	app://net.metaquotes.channels/dialogs_channels/{ChatDialogsType}	"<deepLink app:uri=""app://net.metaquotes.channels/dialogs_channels/{ChatDialogsType}""/>"
+source/resources/res/navigation/channels.xml	26	argument		<argument
+source/resources/res/navigation/channels.xml	30	fragment		<fragment
+source/resources/res/navigation/channels.xml	34	fragment		<fragment
+source/resources/res/navigation/channels.xml	38	deepLink	app://net.metaquotes.channels/banned_users	"<deepLink app:uri=""app://net.metaquotes.channels/banned_users""/>"
+source/resources/res/navigation/channels.xml	40	fragment		<fragment
+source/resources/res/navigation/channels.xml	44	action		<action
+source/resources/res/navigation/channels.xml	48	fragment		<fragment
+source/resources/res/navigation/channels.xml	52	fragment		<fragment
+source/resources/res/navigation/channels.xml	56	fragment		<fragment
+source/resources/res/navigation/channels.xml	60	fragment		<fragment
+source/resources/res/navigation/channels.xml	64	fragment		<fragment
+source/resources/res/navigation/channels.xml	68	action		<action
+source/resources/res/navigation/channels.xml	72	fragment		<fragment
+source/resources/res/navigation/channels.xml	76	fragment		<fragment
+source/resources/res/navigation/channels.xml	80	deepLink	app://net.metaquotes.channels/dialogs_empty_stub	"<deepLink app:uri=""app://net.metaquotes.channels/dialogs_empty_stub""/>"
+source/resources/res/navigation/charts.xml	2	navigation	@+id/charts	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/charts"">"
+source/resources/res/navigation/charts.xml	3	fragment		<fragment
+source/resources/res/navigation/charts.xml	7	action		<action
+source/resources/res/navigation/charts.xml	10	action		<action
+source/resources/res/navigation/charts.xml	13	action		<action
+source/resources/res/navigation/charts.xml	16	action		<action
+source/resources/res/navigation/charts.xml	20	fragment		<fragment
+source/resources/res/navigation/charts.xml	24	action		<action
+source/resources/res/navigation/charts.xml	28	fragment		<fragment
+source/resources/res/navigation/charts.xml	31	action		<action
+source/resources/res/navigation/charts.xml	35	fragment		<fragment
+source/resources/res/navigation/charts.xml	38	action		<action
+source/resources/res/navigation/charts.xml	42	fragment		<fragment
+source/resources/res/navigation/charts.xml	46	action		<action
+source/resources/res/navigation/charts.xml	49	action		<action
+source/resources/res/navigation/charts.xml	53	fragment		<fragment
+source/resources/res/navigation/charts.xml	56	action		<action
+source/resources/res/navigation/charts.xml	59	action		<action
+source/resources/res/navigation/charts.xml	62	action		<action
+source/resources/res/navigation/charts.xml	66	fragment		<fragment
+source/resources/res/navigation/charts.xml	70	action		<action
+source/resources/res/navigation/charts.xml	73	action		<action
+source/resources/res/navigation/charts.xml	77	fragment		<fragment
+source/resources/res/navigation/charts.xml	80	action		<action
+source/resources/res/navigation/charts.xml	84	fragment		<fragment
+source/resources/res/navigation/charts.xml	87	action		<action
+source/resources/res/navigation/charts.xml	91	fragment		<fragment
+source/resources/res/navigation/chat_create.xml	2	navigation		"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"""
+source/resources/res/navigation/chat_create.xml	5	fragment		<fragment
+source/resources/res/navigation/chat_create.xml	9	action		<action
+source/resources/res/navigation/chat_create.xml	12	action		<action
+source/resources/res/navigation/chat_create.xml	16	fragment		<fragment
+source/resources/res/navigation/chat_create.xml	20	fragment		<fragment
+source/resources/res/navigation/chat_create.xml	24	fragment		<fragment
+source/resources/res/navigation/chat_properties.xml	2	navigation		"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"""
+source/resources/res/navigation/chat_properties.xml	5	fragment		<fragment
+source/resources/res/navigation/chat_properties.xml	9	action		<action
+source/resources/res/navigation/chat_properties.xml	13	fragment		<fragment
+source/resources/res/navigation/chat_properties.xml	17	action		<action
+source/resources/res/navigation/chat_properties.xml	21	fragment		<fragment
+source/resources/res/navigation/journal.xml	2	navigation	@+id/journal	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/journal"">"
+source/resources/res/navigation/journal.xml	3	fragment		<fragment
+source/resources/res/navigation/journal.xml	7	action		<action
+source/resources/res/navigation/journal.xml	11	fragment		<fragment
+source/resources/res/navigation/mailbox.xml	2	navigation	@+id/mailbox	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/mailbox"">"
+source/resources/res/navigation/mailbox.xml	3	fragment		<fragment
+source/resources/res/navigation/mailbox.xml	7	action		<action
+source/resources/res/navigation/mailbox.xml	10	action		<action
+source/resources/res/navigation/mailbox.xml	14	fragment		<fragment
+source/resources/res/navigation/mailbox.xml	18	action		<action
+source/resources/res/navigation/mailbox.xml	22	fragment		<fragment
+source/resources/res/navigation/mailbox.xml	26	action		<action
+source/resources/res/navigation/mailbox.xml	29	action		<action
+source/resources/res/navigation/mt4.xml	2	navigation	@+id/mt4	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/mt4"">"
+source/resources/res/navigation/mt4.xml	3	fragment		<fragment
+source/resources/res/navigation/mt4.xml	7	fragment		<fragment
+source/resources/res/navigation/mt4.xml	11	action		<action
+source/resources/res/navigation/mt4.xml	15	fragment		<fragment
+source/resources/res/navigation/mt4.xml	19	dialog		<dialog
+source/resources/res/navigation/news.xml	2	navigation	@+id/news	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/news"">"
+source/resources/res/navigation/news.xml	3	fragment		<fragment
+source/resources/res/navigation/news.xml	7	action		<action
+source/resources/res/navigation/news.xml	10	action		<action
+source/resources/res/navigation/news.xml	14	fragment		<fragment
+source/resources/res/navigation/news.xml	18	action		<action
+source/resources/res/navigation/news.xml	22	fragment		<fragment
+source/resources/res/navigation/news.xml	26	action		<action
+source/resources/res/navigation/quotes.xml	2	navigation	@+id/quotes	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" xmlns:app=""http://schemas.android.com/apk/res-auto"" android:id=""@+id/quotes"">"
+source/resources/res/navigation/quotes.xml	3	fragment		<fragment
+source/resources/res/navigation/quotes.xml	7	action		<action
+source/resources/res/navigation/quotes.xml	10	action		<action
+source/resources/res/navigation/quotes.xml	13	action		<action
+source/resources/res/navigation/quotes.xml	17	fragment		<fragment
+source/resources/res/navigation/quotes.xml	21	fragment		<fragment
+source/resources/res/navigation/quotes.xml	25	fragment		<fragment
+source/resources/res/navigation/quotes.xml	29	fragment		<fragment
+source/resources/res/navigation/quotes.xml	33	action		<action
+source/resources/res/navigation/stub.xml	2	navigation	@+id/stub	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" android:id=""@+id/stub"">"
+source/resources/res/navigation/stub.xml	3	fragment		<fragment
+source/resources/res/navigation/tablet.xml	2	navigation	@+id/tablet	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" android:id=""@+id/tablet"">"
+source/resources/res/navigation/tablet.xml	3	fragment		<fragment
+source/resources/res/navigation/tablet.xml	6	fragment		<fragment
+source/resources/res/navigation/tablet.xml	9	fragment		<fragment
+source/resources/res/navigation/tablet.xml	12	fragment		<fragment
+source/resources/res/navigation/tablet.xml	15	fragment		<fragment
+source/resources/res/navigation/trade.xml	2	navigation	@+id/trade	"<navigation xmlns:android=""http://schemas.android.com/apk/res/android"" android:id=""@+id/trade"">"
+source/resources/res/navigation/trade.xml	3	fragment		<fragment
+source/resources/res/navigation/trade.xml	7	fragment		<fragment
+source/resources/res/navigation/trade.xml	11	fragment		<fragment
+source/resources/res/navigation/trade.xml	15	fragment		<fragment
+source/resources/res/navigation/trade.xml	19	fragment		<fragment
+source/resources/res/navigation/trade.xml	23	fragment		<fragment

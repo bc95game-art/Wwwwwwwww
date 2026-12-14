@@ -1,0 +1,749 @@
+file	line	kind	source
+smali/com/huawei/hms/framework/common/hianalytics/SceneContentObserver.smali	89	smali-native-method	.method public native onChangeForMp()V
+smali/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.smali	7	smali-native-method	.method public native addTrackInfo(Ljava/lang/String;J)Z
+smali/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.smali	10	smali-native-method	.method public native baseInitialize(Ljava/lang/String;)Z
+smali/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.smali	13	smali-native-method	.method public final native getInfoByKey(Ljava/lang/String;)Lnet/metaquotes/analytics/ChannelsAnalyticsTrackInfo;
+smali/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.smali	16	smali-native-method	.method public native total()I
+smali/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.smali	19	smali-native-method	.method public native updateTrackInfo(Ljava/lang/String;J)Z
+smali/net/metaquotes/channels/ChatApi.smali	47	smali-native-method	.method public static native initialize(Landroid/content/Context;JI)V
+smali/net/metaquotes/channels/ComplaintSignature.smali	7	smali-native-method	.method public static native generate(J)[B
+smali/net/metaquotes/channels/ConnectionState.smali	7	smali-native-method	.method public static native getState()I
+smali/net/metaquotes/channels/CryptUtil.smali	157	smali-native-method	.method public native encryptAES([BII)[B
+smali/net/metaquotes/channels/DownloadDispatcher.smali	1169	smali-native-method	.method private native nativeFileDownload(JLjava/lang/String;ILnet/metaquotes/channels/DownloadJob;)Z
+smali/net/metaquotes/channels/DownloadDispatcher.smali	1172	smali-native-method	.method private native nativeFileState(J)I
+smali/net/metaquotes/channels/MiniatureBase.smali	7	smali-native-method	.method private native add(I[B[BII)Z
+smali/net/metaquotes/channels/NativeAvatar.smali	7	smali-native-method	.method public static native getAvatar(J[BZ[B)I
+smali/net/metaquotes/channels/NativeAvatar.smali	10	smali-native-method	.method public static native setAvatar(J[B)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	7	smali-native-method	.method private native baseInitialize(Ljava/lang/String;)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	10	smali-native-method	.method private native baseShutdown()V
+smali/net/metaquotes/channels/NotificationsBase.smali	82	smali-native-method	.method public final native add(JJLjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	85	smali-native-method	.method public native addEnrichment(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BII)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	126	smali-native-method	.method public final native delete(J)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	129	smali-native-method	.method public final native deleteAll()V
+smali/net/metaquotes/channels/NotificationsBase.smali	132	smali-native-method	.method public final native deleteAllInGroup(Ljava/lang/String;)V
+smali/net/metaquotes/channels/NotificationsBase.smali	135	smali-native-method	.method public final native filter(Ljava/lang/String;)V
+smali/net/metaquotes/channels/NotificationsBase.smali	138	smali-native-method	.method public final native filteredCount()I
+smali/net/metaquotes/channels/NotificationsBase.smali	141	smali-native-method	.method public native getAllGroups()[Lnet/metaquotes/channels/PushDialogItem;
+smali/net/metaquotes/channels/NotificationsBase.smali	144	smali-native-method	.method public final native getById(J)Lnet/metaquotes/channels/PushMessage;
+smali/net/metaquotes/channels/NotificationsBase.smali	147	smali-native-method	.method public final native getByPosition(ILjava/lang/String;)Lnet/metaquotes/channels/PushMessage;
+smali/net/metaquotes/channels/NotificationsBase.smali	150	smali-native-method	.method public final native getCountInGroup(Ljava/lang/String;)I
+smali/net/metaquotes/channels/NotificationsBase.smali	153	smali-native-method	.method public final native getFiltered(I)Lnet/metaquotes/channels/PushMessage;
+smali/net/metaquotes/channels/NotificationsBase.smali	156	smali-native-method	.method public native getGroup(Ljava/lang/String;)Lnet/metaquotes/channels/PushDialogItem;
+smali/net/metaquotes/channels/NotificationsBase.smali	159	smali-native-method	.method public final native getLastMessage(Ljava/lang/String;)Lnet/metaquotes/channels/PushMessage;
+smali/net/metaquotes/channels/NotificationsBase.smali	162	smali-native-method	.method public final native getUnreadCount(Ljava/lang/String;)I
+smali/net/metaquotes/channels/NotificationsBase.smali	165	smali-native-method	.method public final native markCategoryAsRead(Ljava/lang/String;)V
+smali/net/metaquotes/channels/NotificationsBase.smali	168	smali-native-method	.method public native markMessageAsRead(J)V
+smali/net/metaquotes/channels/NotificationsBase.smali	171	smali-native-method	.method public native searchGroups(Ljava/lang/String;Ljava/util/List;)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	183	smali-native-method	.method public native searchMessages(Ljava/lang/String;Ljava/util/List;)Z
+smali/net/metaquotes/channels/NotificationsBase.smali	195	smali-native-method	.method public final native total()I
+smali/net/metaquotes/channels/SocketChatEngine.smali	1975	smali-native-method	.method private native inviteUserToGroup(JJ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	1978	smali-native-method	.method private native messagesGetById(J)Lnet/metaquotes/channels/ChatMessage;
+smali/net/metaquotes/channels/SocketChatEngine.smali	1981	smali-native-method	.method private native nativeBeginFile()J
+smali/net/metaquotes/channels/SocketChatEngine.smali	1984	smali-native-method	.method private static native nativeBlurImage([III)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	1987	smali-native-method	.method private native nativeChatClose(JZ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	1990	smali-native-method	.method private native nativeCloseDownloads()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	1993	smali-native-method	.method private native nativeCloseUploads()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	1996	smali-native-method	.method private native nativeEndFile(J)V
+smali/net/metaquotes/channels/SocketChatEngine.smali	1999	smali-native-method	.method private native nativeFileUpload(Lnet/metaquotes/channels/UploadJob;Ljava/lang/String;I)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	2002	smali-native-method	.method private static native nativeFirstUnreadMessageId(J)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	2005	smali-native-method	.method private static native nativeFirstUnreadMessagePosition(J)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	2008	smali-native-method	.method private static native nativeIsDialogReaded(J)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	2011	smali-native-method	.method private static native nativeLastReaded(J)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	2014	smali-native-method	.method private native nativePostFile(JJLjava/lang/String;IZ)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	2017	smali-native-method	.method private native nativePreviewChannel(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	2020	smali-native-method	.method public static native nativeToken()Ljava/lang/String;
+smali/net/metaquotes/channels/SocketChatEngine.smali	2192	smali-native-method	.method public native baseInitialize(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	3146	smali-native-method	.method public native connect(Ljava/lang/String;)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	3149	smali-native-method	.method public native connectionState()I
+smali/net/metaquotes/channels/SocketChatEngine.smali	3152	smali-native-method	.method public native currentUserId()J
+smali/net/metaquotes/channels/SocketChatEngine.smali	3155	smali-native-method	.method public native currentUserRecord()Lnet/metaquotes/channels/ChatUser;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3356	smali-native-method	.method public native dialog(I)Lnet/metaquotes/channels/ChatDialog;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3359	smali-native-method	.method public native dialogById(J)Lnet/metaquotes/channels/ChatDialog;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3362	smali-native-method	.method public native dialogSubTitle(J)Ljava/lang/String;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3365	smali-native-method	.method public native dialogUser(JI[I)Lnet/metaquotes/channels/ChatUser;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3368	smali-native-method	.method public native dialogUsersCount(J)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	3371	smali-native-method	.method public native dialogsCount()I
+smali/net/metaquotes/channels/SocketChatEngine.smali	3374	smali-native-method	.method public native disconnect()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	3461	smali-native-method	.method public final native filter(Ljava/lang/String;)V
+smali/net/metaquotes/channels/SocketChatEngine.smali	3464	smali-native-method	.method public final native filteredCount()J
+smali/net/metaquotes/channels/SocketChatEngine.smali	3467	smali-native-method	.method public final native filteredGet(J)Lnet/metaquotes/channels/ChatMessage;
+smali/net/metaquotes/channels/SocketChatEngine.smali	3470	smali-native-method	.method public native findPositionInFilterById(J)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	3557	smali-native-method	.method public native hasToken()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	3957	smali-native-method	.method public native inviteAccessUserToGroup(JJJ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	3960	smali-native-method	.method public native isCompletedComposite()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	3963	smali-native-method	.method public native isCompositeInProcess()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9799	smali-native-method	.method public final native messagesCount()J
+smali/net/metaquotes/channels/SocketChatEngine.smali	9802	smali-native-method	.method public final native messagesCount(J)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	9805	smali-native-method	.method public final native messagesGet(JI)Lnet/metaquotes/channels/ChatMessage;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9808	smali-native-method	.method public native nativeAccessSet(JJI)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9811	smali-native-method	.method public native nativeAuthorize(Ljava/lang/String;)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	9814	smali-native-method	.method public native nativeChatUpdate(JLjava/lang/String;ZZZLjava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9817	smali-native-method	.method public native nativeDelMessage(JJ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9820	smali-native-method	.method public native nativeDeleteChat(J)I
+smali/net/metaquotes/channels/SocketChatEngine.smali	9823	smali-native-method	.method public native nativeDeleteChatUser(JJ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9826	smali-native-method	.method public native nativeDialogMarkAsReaded(JZ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9829	smali-native-method	.method public native nativeDialogMute(JZ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9832	smali-native-method	.method public native nativeDialogSyncUsers(JZ)V
+smali/net/metaquotes/channels/SocketChatEngine.smali	9835	smali-native-method	.method public native nativeEnrichGet(J[B)[B
+smali/net/metaquotes/channels/SocketChatEngine.smali	9838	smali-native-method	.method public native nativeFriendsGet(ILjava/util/List;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9849	smali-native-method	.method public native nativeGetBannedUsers(Ljava/util/List;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9860	smali-native-method	.method public native nativeGetDialogs(Z)Ljava/util/List;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9871	smali-native-method	.method public native nativeGetMessages(JI)Ljava/util/List;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9882	smali-native-method	.method public native nativeGetRecommendedChannels(I)[Lnet/metaquotes/channels/ChatDialog;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9885	smali-native-method	.method public native nativeInvalidateChat()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9888	smali-native-method	.method public native nativeLoadHistoryMessages(JJI)Ljava/util/List;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9899	smali-native-method	.method public native nativeLoadMessages(JZ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9902	smali-native-method	.method public native nativeLoadNewMessages(JJ)Ljava/util/List;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9913	smali-native-method	.method public native nativeLogout()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9916	smali-native-method	.method public native nativeMessagesSearch(Ljava/lang/String;Z)Ljava/util/List;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9929	smali-native-method	.method public native nativeMiniature(I[B[I)[B
+smali/net/metaquotes/channels/SocketChatEngine.smali	9932	smali-native-method	.method public native nativeMkViewIndex(Z)[Lnet/metaquotes/channels/DialogItem;
+smali/net/metaquotes/channels/SocketChatEngine.smali	9935	smali-native-method	.method public native nativePostMessage(JJLjava/lang/String;[JJ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9938	smali-native-method	.method public native nativeReconnect()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	9941	smali-native-method	.method public native nativeSearch(Ljava/lang/String;Ljava/util/List;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9953	smali-native-method	.method public native nativeSearchChannels(Ljava/lang/String;Ljava/util/List;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9965	smali-native-method	.method public native nativeSearchChatsLocal(Ljava/lang/String;Ljava/util/List;)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9977	smali-native-method	.method public native nativeSendMessages()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9980	smali-native-method	.method public native nativeSetClientInfo(JJIIJII)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9983	smali-native-method	.method public native nativeSetLanguage(Ljava/lang/String;)V
+smali/net/metaquotes/channels/SocketChatEngine.smali	9986	smali-native-method	.method public native nativeSetUserBanned(JZ)Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9989	smali-native-method	.method public native nativeSync()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9992	smali-native-method	.method public native nativeTick()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	9995	smali-native-method	.method public native newGroupChat(Ljava/lang/String;Ljava/lang/String;ZZZ[J[JLjava/lang/String;Ljava/lang/String;I)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	9998	smali-native-method	.method public native newPrivateChat(J)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	10001	smali-native-method	.method public native pingOnStart()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	10004	smali-native-method	.method public native pingToServer(Ljava/lang/String;)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	10007	smali-native-method	.method public native resetCompletedComposite()Z
+smali/net/metaquotes/channels/SocketChatEngine.smali	10010	smali-native-method	.method public native saveCaches()V
+smali/net/metaquotes/channels/SocketChatEngine.smali	10013	smali-native-method	.method public native setCurrentDialog(J)V
+smali/net/metaquotes/channels/SocketChatEngine.smali	10016	smali-native-method	.method public final native unreadTotal(J)J
+smali/net/metaquotes/channels/SocketChatEngine.smali	10019	smali-native-method	.method public native userById(J)Lnet/metaquotes/channels/ChatUser;
+smali/net/metaquotes/channels/SocketChatEngine.smali	10022	smali-native-method	.method public native userName(J)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/MT4Application.smali	423	smali-native-method	.method private final native initialize(Landroid/content/Context;)Z
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	7	smali-native-method	.method private final native a(Ljava/lang/String;ZZ)Ljava/util/List;
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	20	smali-native-method	.method private static final native b(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	23	smali-native-method	.method private final native c(Ljava/lang/String;Ljava/lang/String;ZJJJJ)V
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	26	smali-native-method	.method private final native d(Ljava/lang/String;Ljava/lang/String;ZI)V
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	29	smali-native-method	.method private final native e()I
+smali/net/metaquotes/metatrader4/dns/DNSManager.smali	32	smali-native-method	.method private final native f([B)V
+smali/net/metaquotes/metatrader4/dns/DNSPrefs.smali	87	smali-native-method	.method private final native a()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/network/BrokerInfoAPI.smali	53	smali-native-method	.method private final native a(Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/network/BrokerInfoAPI.smali	56	smali-native-method	.method private final native b()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/network/BrokerInfoAPI.smali	59	smali-native-method	.method private final native c(Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/network/WhiteLabelsLoader.smali	3047	smali-native-method	.method public final native processLabels(Ljava/nio/ByteBuffer;ILjava/lang/String;ZLjava/util/Map;)Z
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	1750	smali-native-method	.method private native drawFrame()Z
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	1753	smali-native-method	.method private native onSurfaceCreated(I)V
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	1756	smali-native-method	.method private native resize(II)V
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	1759	smali-native-method	.method private native setAlphabet(Ljava/lang/String;Ljava/lang/Object;[BIIIIF)V
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	1762	smali-native-method	.method private native setBanner(Ljava/lang/Object;II)V
+smali/net/metaquotes/metatrader4/terminal/ChartRenderer.smali	4258	smali-native-method	.method public native shutdownGl()V
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	224	smali-native-method	.method public native getBoolean(Ljava/lang/String;Z)Z
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	227	smali-native-method	.method public native getLong(Ljava/lang/String;J)J
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	230	smali-native-method	.method public native getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	233	smali-native-method	.method public native preferencesBaseShutdown()V
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	236	smali-native-method	.method public native preferencesLoad(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	239	smali-native-method	.method public native putBoolean(Ljava/lang/String;Z)Z
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	242	smali-native-method	.method public native putLong(Ljava/lang/String;J)Z
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	245	smali-native-method	.method public native putString(Ljava/lang/String;Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	7	smali-native-method	.method private native accountsBaseInitialize(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	10	smali-native-method	.method private native accountsBaseShutdown()V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	13	smali-native-method	.method private native accountsDelete(J[B)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	16	smali-native-method	.method private native accountsMQID(J)V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	19	smali-native-method	.method private native accountsSetCampaign(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	22	smali-native-method	.method private native accountsUNIQSet(J)V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	27	smali-native-method	.method public final native accountsAdd([BLnet/metaquotes/metatrader4/tools/MQString;JLjava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	30	smali-native-method	.method public final native accountsAllocate([BLnet/metaquotes/metatrader4/tools/MQString;Lnet/metaquotes/metatrader4/tools/MQString;Lnet/metaquotes/metatrader4/tools/MQString;Lnet/metaquotes/metatrader4/tools/MQString;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;II)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	33	smali-native-method	.method public final native accountsAllocationCancel()V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	36	smali-native-method	.method public final native accountsChangePassword(ILjava/lang/String;Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	39	smali-native-method	.method public final native accountsGet(J[B)Lnet/metaquotes/metatrader4/types/AccountRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	42	smali-native-method	.method public final native accountsGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	53	smali-native-method	.method public final native accountsIsBasesVisible()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	56	smali-native-method	.method public native accountsOTPBind(ZJLjava/lang/String;[B)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	59	smali-native-method	.method public native accountsOTPBindCancel()V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	62	smali-native-method	.method public native accountsOTPCheck([C)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	65	smali-native-method	.method public native accountsOTPGet()I
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	68	smali-native-method	.method public native accountsOTPInitialize(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	71	smali-native-method	.method public native accountsOTPIsSet()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	74	smali-native-method	.method public native accountsOTPPassword([C[C)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	77	smali-native-method	.method public native accountsOTPSet(Ljava/lang/String;)V
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	80	smali-native-method	.method public final native accountsTotal()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	258	smali-native-method	.method private native getPreviousSettings(ILjava/lang/String;Lnet/metaquotes/metatrader4/types/IndicatorInfo;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	261	smali-native-method	.method private native initialize(ILjava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	264	smali-native-method	.method private native initializeIndicators(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	267	smali-native-method	.method private native initializeObjects()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	270	smali-native-method	.method private native loadChart(Ljava/lang/String;Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	273	smali-native-method	.method private native shutdown(Z)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	798	smali-native-method	.method public final native historyChartAskLine()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	801	smali-native-method	.method public final native historyChartAskLine(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	804	smali-native-method	.method public final native historyChartBorderRight()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	807	smali-native-method	.method public final native historyChartClick(FF)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	810	smali-native-method	.method public final native historyChartColorScheme(IZ)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	813	smali-native-method	.method public final native historyChartColorScheme(Lnet/metaquotes/metatrader4/types/ChartColorInfo;Z)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	816	smali-native-method	.method public final native historyChartCursorMode()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	819	smali-native-method	.method public final native historyChartCursorMode(I)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	822	smali-native-method	.method public final native historyChartDataWindow()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	825	smali-native-method	.method public final native historyChartDataWindow(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	828	smali-native-method	.method public final native historyChartGetCurrentColors()Lnet/metaquotes/metatrader4/types/ChartColorInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	831	smali-native-method	.method public final native historyChartGetDefaultColors(IZ)Lnet/metaquotes/metatrader4/types/ChartColorInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	834	smali-native-method	.method public final native historyChartMode()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	837	smali-native-method	.method public final native historyChartMode(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	840	smali-native-method	.method public final native historyChartMove(FFFFFF)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	843	smali-native-method	.method public final native historyChartOHLC()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	846	smali-native-method	.method public final native historyChartOHLC(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	849	smali-native-method	.method public final native historyChartObjShared()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	852	smali-native-method	.method public final native historyChartObjShared(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	855	smali-native-method	.method public final native historyChartPeriod(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	858	smali-native-method	.method public final native historyChartPointerDown(FF)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	861	smali-native-method	.method public final native historyChartPointerUp(FF)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	864	smali-native-method	.method public final native historyChartRuler(IFF)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	867	smali-native-method	.method public final native historyChartSave()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	870	smali-native-method	.method public final native historyChartScale()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	873	smali-native-method	.method public final native historyChartScale(FF)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	876	smali-native-method	.method public final native historyChartScaleSet(F)V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	879	smali-native-method	.method public final native historyChartSeparator()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	882	smali-native-method	.method public final native historyChartSeparator(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	885	smali-native-method	.method public final native historyChartStopMove()V
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	888	smali-native-method	.method public final native historyChartSymbol(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	891	smali-native-method	.method public final native historyChartSymbol(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	894	smali-native-method	.method public final native historyChartTextColor()I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	897	smali-native-method	.method public final native historyChartTrade()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	900	smali-native-method	.method public final native historyChartTrade(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	903	smali-native-method	.method public final native historyChartVolumes()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	906	smali-native-method	.method public final native historyChartVolumes(Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	909	smali-native-method	.method public final native historyChartWindows(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	920	smali-native-method	.method public final native historyIndicatorAdd(ILnet/metaquotes/metatrader4/types/IndicatorInfo;Z)I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	923	smali-native-method	.method public final native historyIndicatorCanAdd(ILjava/lang/String;)I
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	926	smali-native-method	.method public final native historyIndicatorDelete(II)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	929	smali-native-method	.method public native historyIndicatorInfo(Ljava/lang/String;Lnet/metaquotes/metatrader4/types/IndicatorInfo;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	932	smali-native-method	.method public final native historyIndicatorInfoGet(IILnet/metaquotes/metatrader4/types/IndicatorInfo;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	935	smali-native-method	.method public final native historyIndicatorLevelsResetToDefault(II)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	938	smali-native-method	.method public final native historyIndicatorLevelsResetToDefault(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	941	smali-native-method	.method public final native historyIndicatorSettingsResetToDefault(II)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	944	smali-native-method	.method public final native historyIndicatorSettingsResetToDefault(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	947	smali-native-method	.method public final native historyIndicatorUpdate(IILnet/metaquotes/metatrader4/types/IndicatorInfo;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	950	smali-native-method	.method public final native historyIndicatorsGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalHistory.smali	961	smali-native-method	.method public final native historySync()V
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	7	smali-native-method	.method private native mailBaseInitialize(Ljava/lang/String;JLjava/lang/String;Landroid/content/res/AssetManager;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	10	smali-native-method	.method private native mailBaseShutdown()V
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	430	smali-native-method	.method public native mailAddressGet(I)Lnet/metaquotes/metatrader4/types/MailAddress;
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	433	smali-native-method	.method public native mailAddressTotal()I
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	436	smali-native-method	.method public native mailDelete(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	439	smali-native-method	.method public native mailDeleteAll()V
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	442	smali-native-method	.method public native mailGetById(J)Lnet/metaquotes/metatrader4/types/MailMessage;
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	445	smali-native-method	.method public native mailIsMailEnabled()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	448	smali-native-method	.method public native mailSend(JLnet/metaquotes/metatrader4/tools/MQString;Ljava/lang/String;Lnet/metaquotes/metatrader4/tools/MQString;I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	451	smali-native-method	.method public native mailSetReaded(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	454	smali-native-method	.method public native mailTotal()I
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	457	smali-native-method	.method public native mailUnreadCount()I
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	460	smali-native-method	.method public native mailViewGet(I)Lnet/metaquotes/metatrader4/types/MailMessage;
+smali/net/metaquotes/metatrader4/terminal/TerminalMail.smali	463	smali-native-method	.method public native mailViewGetText(J)Ljava/lang/Object;
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	11	smali-native-method	.method public static native getAndroidID()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	14	smali-native-method	.method public static native getDeviceID()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	19	smali-native-method	.method public final native getBuildVersion()I
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	22	smali-native-method	.method public native getSyncTime()J
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	25	smali-native-method	.method public final native initialize(Landroid/content/Context;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	28	smali-native-method	.method public native setUnixTimeDelta(J)V
+smali/net/metaquotes/metatrader4/terminal/TerminalNative.smali	31	smali-native-method	.method public final native shutdown()V
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	91	smali-native-method	.method private static native internalNetworkSrvLast()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	94	smali-native-method	.method private static native internalNetworkSrvid()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	97	smali-native-method	.method private native networkAccountStorePassword()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	100	smali-native-method	.method private native networkGetAccountName(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	337	smali-native-method	.method private native networkInnerConnect(J[BLnet/metaquotes/metatrader4/tools/MQString;ZZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	340	smali-native-method	.method private native networkInnerConnect(J[BZZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	343	smali-native-method	.method private native networkInnerDisconnect()V
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	346	smali-native-method	.method private native networkPointName(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	349	smali-native-method	.method private native networkServerName(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	1261	smali-native-method	.method public final native networkConnectionState()I
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	1264	smali-native-method	.method public native networkLinkId()Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	1267	smali-native-method	.method public native networkServerHash()[B
+smali/net/metaquotes/metatrader4/terminal/TerminalNetwork.smali	1270	smali-native-method	.method public final native networkSetAvailable(Z)V
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	7	smali-native-method	.method private native newsBaseInitialize(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	153	smali-native-method	.method public native newsAddToFavorites(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	156	smali-native-method	.method public native newsBaseShutdown()V
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	159	smali-native-method	.method public native newsBodyGet(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	162	smali-native-method	.method public native newsBodyGetText(J)Ljava/lang/Object;
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	165	smali-native-method	.method public native newsDelete(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	168	smali-native-method	.method public native newsDeleteAll()V
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	171	smali-native-method	.method public native newsFavoritesCount()I
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	174	smali-native-method	.method public final native newsGetByCategoriesOrFavorites(ILjava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	185	smali-native-method	.method public final native newsGetCategories(ILjava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	196	smali-native-method	.method public native newsNeedFavorites()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	199	smali-native-method	.method public native newsRemoveFromFavorites(J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	202	smali-native-method	.method public native newsSave()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	205	smali-native-method	.method public native newsSetCategories(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	216	smali-native-method	.method public native newsShowFavorites(Z)V
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	219	smali-native-method	.method public final native newsTotal()I
+smali/net/metaquotes/metatrader4/terminal/TerminalNews.smali	262	smali-native-method	.method public native setReaded(J)V
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	7	smali-native-method	.method private native internalObjectDelete(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	10	smali-native-method	.method private native objectUpdate(Ljava/lang/String;Lnet/metaquotes/metatrader4/types/ObjectInfo;[B)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	15	smali-native-method	.method public native objectDefaultGet(Ljava/lang/String;)Lnet/metaquotes/metatrader4/types/ObjectInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	18	smali-native-method	.method public native objectInfoGet(Ljava/lang/String;)Lnet/metaquotes/metatrader4/types/ObjectInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	21	smali-native-method	.method public native objectSelect(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	24	smali-native-method	.method public native objectSelected()I
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	27	smali-native-method	.method public native objectTapTest(FF)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	30	smali-native-method	.method public native objectValidateName(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalObject.smali	33	smali-native-method	.method public native objectsInfoGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	7	smali-native-method	.method private native closeBase()V
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	10	smali-native-method	.method private native loadBase(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	169	smali-native-method	.method public final native selectedAdd(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	172	smali-native-method	.method public final native selectedAdd(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	175	smali-native-method	.method public final native selectedCanDelete(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	178	smali-native-method	.method public final native selectedDelete([I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	181	smali-native-method	.method public final native selectedGet(Lnet/metaquotes/metatrader4/tools/MQString;)Lnet/metaquotes/metatrader4/types/SelectedRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	184	smali-native-method	.method public final native selectedGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	195	smali-native-method	.method public final native selectedGetAt(I)Lnet/metaquotes/metatrader4/types/SelectedRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	198	smali-native-method	.method public final native selectedGetTradable(I)Lnet/metaquotes/metatrader4/types/TradeSymbol;
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	201	smali-native-method	.method public final native selectedGetTradable(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	212	smali-native-method	.method public final native selectedHasTradable()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	215	smali-native-method	.method public final native selectedIsTradable(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	218	smali-native-method	.method public final native selectedIsTradable(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	221	smali-native-method	.method public final native selectedSave()V
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	224	smali-native-method	.method public final native selectedShift(II)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSelected.smali	227	smali-native-method	.method public final native selectedUpdate(ILnet/metaquotes/metatrader4/types/SelectedRecord;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	7	smali-native-method	.method private native addServer(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIZ[Ljava/lang/String;[I[Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	191	smali-native-method	.method private native serversBaseInitialize(Ljava/lang/String;Ljava/util/List;)I
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	203	smali-native-method	.method private native serversBaseShutdown()V
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	206	smali-native-method	.method private native updateServer(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IIZ[Ljava/lang/String;[I[Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	211	smali-native-method	.method public final native filteredAt(I)Lnet/metaquotes/metatrader4/types/ServerRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	214	smali-native-method	.method public final native filteredCount()I
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	217	smali-native-method	.method public native getServer([B)Lnet/metaquotes/metatrader4/types/ServerRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	220	smali-native-method	.method public native getServerHash(Ljava/lang/String;)[B
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1058	smali-native-method	.method public final native serversFilter(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1071	smali-native-method	.method public final native serversFind(Ljava/lang/String;)Lnet/metaquotes/metatrader4/types/ServerRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1074	smali-native-method	.method public final native serversGet(Ljava/lang/String;)Lnet/metaquotes/metatrader4/types/ServerRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1077	smali-native-method	.method public final native serversGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1088	smali-native-method	.method public final native serversGetLabelInfo([B)Lnet/metaquotes/metatrader4/types/ServerLabelInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalServers.smali	1091	smali-native-method	.method public final native serversPreferential(Ljava/util/List;)V
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	7	smali-native-method	.method private native loadBase(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	10	smali-native-method	.method private native shutdownBases()V
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	311	smali-native-method	.method public final native symbolsGet(ILjava/util/List;Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	322	smali-native-method	.method public final native symbolsGet(Lnet/metaquotes/metatrader4/tools/MQString;Ljava/util/List;Z)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	334	smali-native-method	.method public final native symbolsGetGroups(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	345	smali-native-method	.method public final native symbolsInfo(I)Lnet/metaquotes/metatrader4/types/SymbolInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalSymbols.smali	348	smali-native-method	.method public final native symbolsInfo(Lnet/metaquotes/metatrader4/tools/MQString;)Lnet/metaquotes/metatrader4/types/SymbolInfo;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	7	smali-native-method	.method private native closeBase()V
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	10	smali-native-method	.method private native loadBase(Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	13	smali-native-method	.method private native saveBase()V
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	244	smali-native-method	.method public final native isRiskAccepted()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	438	smali-native-method	.method public final native riskAccept(Z)V
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	481	smali-native-method	.method public final native setCustomTradePeriod(JJZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	484	smali-native-method	.method public final native setTradePeriod(IZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	487	smali-native-method	.method public final native tradeAllowed()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	490	smali-native-method	.method public final native tradeCheckTimeout()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	493	smali-native-method	.method public final native tradeCheckTransaction(Lnet/metaquotes/metatrader4/types/TradeTransaction;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	496	smali-native-method	.method public final native tradeContextBusy()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	499	smali-native-method	.method public final native tradeContextState()I
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	502	smali-native-method	.method public final native tradeContextTransaction()Lnet/metaquotes/metatrader4/types/TradeTransaction;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	505	smali-native-method	.method public final native tradeFIFO()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	508	smali-native-method	.method public final native tradeGet(I)Lnet/metaquotes/metatrader4/types/TradeRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	511	smali-native-method	.method public final native tradeGet(Ljava/util/List;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	522	smali-native-method	.method public final native tradeGetFirstActive(Ljava/lang/String;)Lnet/metaquotes/metatrader4/types/TradeRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	525	smali-native-method	.method public final native tradeGetInfo(Lnet/metaquotes/metatrader4/types/TradeInfoRecord;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	528	smali-native-method	.method public final native tradeGetProfit(Lnet/metaquotes/metatrader4/types/SelectedInfo;Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	531	smali-native-method	.method public final native tradeHistoryFilter(Lnet/metaquotes/metatrader4/tools/MQString;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	534	smali-native-method	.method public final native tradeHistoryGet(I)Lnet/metaquotes/metatrader4/types/TradeRecord;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	537	smali-native-method	.method public final native tradeHistoryInfo(Lnet/metaquotes/metatrader4/types/HistoryInfoRecord;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	540	smali-native-method	.method public final native tradeHistoryOrdersSymbolAt(I)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	543	smali-native-method	.method public final native tradeHistoryOrdersSymbolsCount()I
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	546	smali-native-method	.method public final native tradeHistorySort(IZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	549	smali-native-method	.method public final native tradeHistorySortDirection()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	552	smali-native-method	.method public final native tradeHistorySortMode()I
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	555	smali-native-method	.method public final native tradeHistoryTotal()I
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	558	smali-native-method	.method public final native tradeIsCloseByEnabled(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	561	smali-native-method	.method public final native tradeIsMultiCloseByEnabled(I)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	564	smali-native-method	.method public final native tradePeriod([J)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	567	smali-native-method	.method public final native tradePositionExist()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	570	smali-native-method	.method public final native tradeSort(IZ)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	573	smali-native-method	.method public final native tradeSortDirection()Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	576	smali-native-method	.method public final native tradeSortMode()I
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	579	smali-native-method	.method public final native tradeTransaction(Lnet/metaquotes/metatrader4/types/TradeTransaction;)Z
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	582	smali-native-method	.method public final native tradeUpdate(Lnet/metaquotes/metatrader4/types/TradeRecord;)Z
+smali/net/metaquotes/metatrader4/tools/ExceptionHandler.smali	2098	smali-native-method	.method private static native dump(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/tools/ExceptionHandler.smali	2101	smali-native-method	.method private static native initialize(Landroid/content/Context;Ljava/lang/String;)Z
+smali/net/metaquotes/metatrader4/tools/ExceptionHandler.smali	2104	smali-native-method	.method public static native setScreenInfo(Ljava/lang/String;)V
+smali/net/metaquotes/metatrader4/tools/Journal.smali	440	smali-native-method	.method public static native getPtr()J
+smali/net/metaquotes/metatrader4/tools/Journal.smali	864	smali-native-method	.method private static native internalAdd(Ljava/lang/String;Ljava/lang/String;)V
+smali/net/metaquotes/metatrader4/tools/Journal.smali	867	smali-native-method	.method private static native internalDebug(Ljava/lang/String;)V
+smali/net/metaquotes/metatrader4/tools/Journal.smali	870	smali-native-method	.method private static native internalFlush()V
+smali/net/metaquotes/metatrader4/tools/Journal.smali	873	smali-native-method	.method private static native internalShutdown()V
+smali/net/metaquotes/metatrader4/tools/MQString.smali	3176	smali-native-method	.method private native add([B)Z
+smali/net/metaquotes/metatrader4/tools/MQString.smali	3648	smali-native-method	.method private native charAt(IJI)B
+smali/net/metaquotes/metatrader4/tools/MQString.smali	3651	smali-native-method	.method private native getChars([BJI)Z
+smali/net/metaquotes/metatrader4/tools/MQString.smali	3654	smali-native-method	.method private native length(JI)I
+smali/net/metaquotes/metatrader4/tools/MQString.smali	3657	smali-native-method	.method private native recycle(J)V
+smali/net/metaquotes/tools/BrokerSignature.smali	7	smali-native-method	.method private native generate([B)[B
+smali/net/metaquotes/tools/ContactDevSignature.smali	7	smali-native-method	.method public native getSignature(J)[B
+source/sources/com/huawei/hms/framework/common/hianalytics/SceneContentObserver.java	18	java-native-declaration	public native void onChangeForMp();
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	8	java-native-declaration	public native boolean addTrackInfo(String str, long j);
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	10	java-native-declaration	public native boolean baseInitialize(String str);
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	12	java-native-declaration	public final native ChannelsAnalyticsTrackInfo getInfoByKey(String str);
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	14	java-native-declaration	public native int total();
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	16	java-native-declaration	public native boolean updateTrackInfo(String str, long j);
+source/sources/net/metaquotes/channels/ChatApi.java	12	java-native-declaration	public static native void initialize(Context context, long j, int i);
+source/sources/net/metaquotes/channels/ComplaintSignature.java	6	java-native-declaration	public static native byte[] generate(long j);
+source/sources/net/metaquotes/channels/ConnectionState.java	6	java-native-declaration	public static native int getState();
+source/sources/net/metaquotes/channels/CryptUtil.java	18	java-native-declaration	public native byte[] encryptAES(byte[] bArr, int i, int i2);
+source/sources/net/metaquotes/channels/DownloadDispatcher.java	73	java-native-declaration	private native boolean nativeFileDownload(long j, String str, int i, DownloadJob downloadJob);
+source/sources/net/metaquotes/channels/DownloadDispatcher.java	75	java-native-declaration	private native int nativeFileState(long j);
+source/sources/net/metaquotes/channels/MiniatureBase.java	8	java-native-declaration	private native boolean add(int i, byte[] bArr, byte[] bArr2, int i2, int i3);
+source/sources/net/metaquotes/channels/NativeAvatar.java	6	java-native-declaration	public static native int getAvatar(long j, byte[] bArr, boolean z, byte[] bArr2);
+source/sources/net/metaquotes/channels/NativeAvatar.java	8	java-native-declaration	public static native boolean setAvatar(long j, byte[] bArr);
+source/sources/net/metaquotes/channels/NotificationsBase.java	8	java-native-declaration	private native boolean baseInitialize(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	10	java-native-declaration	private native void baseShutdown();
+source/sources/net/metaquotes/channels/NotificationsBase.java	24	java-native-declaration	public final native boolean add(long j, long j2, String str, String str2, String str3);
+source/sources/net/metaquotes/channels/NotificationsBase.java	26	java-native-declaration	public native boolean addEnrichment(long j, String str, String str2, String str3, String str4, String str5, byte[] bArr, int i, int i2);
+source/sources/net/metaquotes/channels/NotificationsBase.java	33	java-native-declaration	public final native boolean delete(long j);
+source/sources/net/metaquotes/channels/NotificationsBase.java	35	java-native-declaration	public final native void deleteAll();
+source/sources/net/metaquotes/channels/NotificationsBase.java	37	java-native-declaration	public final native void deleteAllInGroup(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	39	java-native-declaration	public final native void filter(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	41	java-native-declaration	public final native int filteredCount();
+source/sources/net/metaquotes/channels/NotificationsBase.java	43	java-native-declaration	public native PushDialogItem[] getAllGroups();
+source/sources/net/metaquotes/channels/NotificationsBase.java	45	java-native-declaration	public final native PushMessage getById(long j);
+source/sources/net/metaquotes/channels/NotificationsBase.java	47	java-native-declaration	public final native PushMessage getByPosition(int i, String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	49	java-native-declaration	public final native int getCountInGroup(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	51	java-native-declaration	public final native PushMessage getFiltered(int i);
+source/sources/net/metaquotes/channels/NotificationsBase.java	53	java-native-declaration	public native PushDialogItem getGroup(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	55	java-native-declaration	public final native PushMessage getLastMessage(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	57	java-native-declaration	public final native int getUnreadCount(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	59	java-native-declaration	public final native void markCategoryAsRead(String str);
+source/sources/net/metaquotes/channels/NotificationsBase.java	61	java-native-declaration	public native void markMessageAsRead(long j);
+source/sources/net/metaquotes/channels/NotificationsBase.java	63	java-native-declaration	public native boolean searchGroups(String str, List<PushDialogItem> list);
+source/sources/net/metaquotes/channels/NotificationsBase.java	65	java-native-declaration	public native boolean searchMessages(String str, List<PushDialogItem> list);
+source/sources/net/metaquotes/channels/NotificationsBase.java	67	java-native-declaration	public final native int total();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	128	java-native-declaration	private native boolean inviteUserToGroup(long j, long j2);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	130	java-native-declaration	private native ChatMessage messagesGetById(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	132	java-native-declaration	private native long nativeBeginFile();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	134	java-native-declaration	private static native boolean nativeBlurImage(int[] iArr, int i, int i2);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	136	java-native-declaration	private native boolean nativeChatClose(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	138	java-native-declaration	private native void nativeCloseDownloads();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	140	java-native-declaration	private native void nativeCloseUploads();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	142	java-native-declaration	private native void nativeEndFile(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	144	java-native-declaration	private native long nativeFileUpload(UploadJob uploadJob, String str, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	146	java-native-declaration	private static native long nativeFirstUnreadMessageId(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	148	java-native-declaration	private static native int nativeFirstUnreadMessagePosition(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	150	java-native-declaration	private static native boolean nativeIsDialogReaded(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	152	java-native-declaration	private static native int nativeLastReaded(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	154	java-native-declaration	private native long nativePostFile(long j, long j2, String str, int i, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	156	java-native-declaration	private native boolean nativePreviewChannel(long j, String str, String str2, String str3, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	158	java-native-declaration	public static native String nativeToken();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	177	java-native-declaration	public native boolean baseInitialize(String str, String str2, String str3, String str4);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	247	java-native-declaration	public native int connect(String str);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	250	java-native-declaration	public native int connectionState();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	253	java-native-declaration	public native long currentUserId();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	256	java-native-declaration	public native ChatUser currentUserRecord();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	279	java-native-declaration	public native ChatDialog dialog(int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	282	java-native-declaration	public native ChatDialog dialogById(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	285	java-native-declaration	public native String dialogSubTitle(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	288	java-native-declaration	public native ChatUser dialogUser(long j, int i, int[] iArr);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	291	java-native-declaration	public native int dialogUsersCount(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	294	java-native-declaration	public native int dialogsCount();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	297	java-native-declaration	public native void disconnect();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	310	java-native-declaration	public final native void filter(String str);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	313	java-native-declaration	public final native long filteredCount();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	316	java-native-declaration	public final native ChatMessage filteredGet(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	319	java-native-declaration	public native long findPositionInFilterById(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	332	java-native-declaration	public native boolean hasToken();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	381	java-native-declaration	public native boolean inviteAccessUserToGroup(long j, long j2, long j3);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	383	java-native-declaration	public native boolean isCompletedComposite();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	385	java-native-declaration	public native boolean isCompositeInProcess();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	656	java-native-declaration	public final native long messagesCount();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	659	java-native-declaration	public final native long messagesCount(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	662	java-native-declaration	public final native ChatMessage messagesGet(long j, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	665	java-native-declaration	public native boolean nativeAccessSet(long j, long j2, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	668	java-native-declaration	public native int nativeAuthorize(String str);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	671	java-native-declaration	public native boolean nativeChatUpdate(long j, String str, boolean z, boolean z2, boolean z3, String str2, String str3, String str4, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	674	java-native-declaration	public native boolean nativeDelMessage(long j, long j2);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	677	java-native-declaration	public native int nativeDeleteChat(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	680	java-native-declaration	public native boolean nativeDeleteChatUser(long j, long j2);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	683	java-native-declaration	public native boolean nativeDialogMarkAsReaded(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	686	java-native-declaration	public native boolean nativeDialogMute(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	689	java-native-declaration	public native void nativeDialogSyncUsers(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	692	java-native-declaration	public native byte[] nativeEnrichGet(long j, byte[] bArr);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	695	java-native-declaration	public native boolean nativeFriendsGet(int i, List<ChatUser> list);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	697	java-native-declaration	public native boolean nativeGetBannedUsers(List<ChatUser> list);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	700	java-native-declaration	public native List<Object> nativeGetDialogs(boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	703	java-native-declaration	public native List<z11> nativeGetMessages(long j, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	706	java-native-declaration	public native ChatDialog[] nativeGetRecommendedChannels(int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	709	java-native-declaration	public native boolean nativeInvalidateChat();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	712	java-native-declaration	public native List<z11> nativeLoadHistoryMessages(long j, long j2, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	715	java-native-declaration	public native boolean nativeLoadMessages(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	718	java-native-declaration	public native List<z11> nativeLoadNewMessages(long j, long j2);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	721	java-native-declaration	public native boolean nativeLogout();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	724	java-native-declaration	public native List<ChatMessage> nativeMessagesSearch(String str, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	726	java-native-declaration	public native byte[] nativeMiniature(int i, byte[] bArr, int[] iArr);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	728	java-native-declaration	public native DialogItem[] nativeMkViewIndex(boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	731	java-native-declaration	public native boolean nativePostMessage(long j, long j2, String str, long[] jArr, long j3);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	734	java-native-declaration	public native void nativeReconnect();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	737	java-native-declaration	public native boolean nativeSearch(String str, List<ChatUser> list);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	740	java-native-declaration	public native boolean nativeSearchChannels(String str, List<ChatDialog> list);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	743	java-native-declaration	public native boolean nativeSearchChatsLocal(String str, List<ChatDialog> list);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	746	java-native-declaration	public native boolean nativeSendMessages();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	749	java-native-declaration	public native boolean nativeSetClientInfo(long j, long j2, int i, int i2, long j3, int i3, int i4);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	752	java-native-declaration	public native void nativeSetLanguage(String str);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	755	java-native-declaration	public native boolean nativeSetUserBanned(long j, boolean z);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	758	java-native-declaration	public native boolean nativeSync();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	761	java-native-declaration	public native boolean nativeTick();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	764	java-native-declaration	public native long newGroupChat(String str, String str2, boolean z, boolean z2, boolean z3, long[] jArr, long[] jArr2, String str3, String str4, int i);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	767	java-native-declaration	public native long newPrivateChat(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	770	java-native-declaration	public native void pingOnStart();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	773	java-native-declaration	public native long pingToServer(String str);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	776	java-native-declaration	public native boolean resetCompletedComposite();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	779	java-native-declaration	public native void saveCaches();
+source/sources/net/metaquotes/channels/SocketChatEngine.java	782	java-native-declaration	public native void setCurrentDialog(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	785	java-native-declaration	public final native long unreadTotal(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	788	java-native-declaration	public native ChatUser userById(long j);
+source/sources/net/metaquotes/channels/SocketChatEngine.java	791	java-native-declaration	public native String userName(long j);
+source/sources/net/metaquotes/metatrader4/MT4Application.java	90	java-native-declaration	private final native boolean initialize(Context context);
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	11	java-native-declaration	private final native List<DNSEntry> m6630a(String str, boolean z, boolean z2);
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	15	java-native-declaration	public static final native boolean m6631b(String str);
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	18	java-native-declaration	private final native void m6632c(String str, String str2, boolean z, long j, long j2, long j3, long j4);
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	21	java-native-declaration	private final native void m6633d(String str, String str2, boolean z, int i);
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	24	java-native-declaration	private final native int m6634e();
+source/sources/net/metaquotes/metatrader4/dns/DNSManager.java	27	java-native-declaration	private final native void m6635f(byte[] bArr);
+source/sources/net/metaquotes/metatrader4/dns/DNSPrefs.java	33	java-native-declaration	private final native String m6643a();
+source/sources/net/metaquotes/metatrader4/network/BrokerInfoAPI.java	46	java-native-declaration	private final native String m6645a(String str);
+source/sources/net/metaquotes/metatrader4/network/BrokerInfoAPI.java	49	java-native-declaration	private final native String m6646b();
+source/sources/net/metaquotes/metatrader4/network/BrokerInfoAPI.java	52	java-native-declaration	private final native String m6647c(String str);
+source/sources/net/metaquotes/metatrader4/network/WhiteLabelsLoader.java	405	java-native-declaration	public final native boolean processLabels(ByteBuffer byteBuffer, int i, String str, boolean z, Map<String, String> map);
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	44	java-native-declaration	private native boolean drawFrame();
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	46	java-native-declaration	private native void onSurfaceCreated(int i);
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	48	java-native-declaration	private native void resize(int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	51	java-native-declaration	public native void setAlphabet(String str, Object obj, byte[] bArr, int i, int i2, int i3, int i4, float f);
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	53	java-native-declaration	private native void setBanner(Object obj, int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/ChartRenderer.java	303	java-native-declaration	public native void shutdownGl();
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	34	java-native-declaration	public native boolean getBoolean(String str, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	36	java-native-declaration	public native long getLong(String str, long j);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	38	java-native-declaration	public native String getString(String str, String str2);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	40	java-native-declaration	public native void preferencesBaseShutdown();
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	42	java-native-declaration	public native boolean preferencesLoad(String str);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	44	java-native-declaration	public native boolean putBoolean(String str, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	46	java-native-declaration	public native boolean putLong(String str, long j);
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	48	java-native-declaration	public native boolean putString(String str, String str2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	15	java-native-declaration	private native boolean accountsBaseInitialize(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	17	java-native-declaration	private native void accountsBaseShutdown();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	19	java-native-declaration	private native boolean accountsDelete(long j, byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	21	java-native-declaration	private native void accountsMQID(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	23	java-native-declaration	private native boolean accountsSetCampaign(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	25	java-native-declaration	private native void accountsUNIQSet(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	27	java-native-declaration	public final native boolean accountsAdd(byte[] bArr, MQString mQString, long j, String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	29	java-native-declaration	public final native boolean accountsAllocate(byte[] bArr, MQString mQString, MQString mQString2, MQString mQString3, MQString mQString4, String str, String str2, String str3, int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	31	java-native-declaration	public final native void accountsAllocationCancel();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	33	java-native-declaration	public final native boolean accountsChangePassword(int i, String str, String str2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	36	java-native-declaration	public final native AccountRecord accountsGet(long j, byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	38	java-native-declaration	public final native boolean accountsGet(List<AccountRecord> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	40	java-native-declaration	public final native boolean accountsIsBasesVisible();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	42	java-native-declaration	public native boolean accountsOTPBind(boolean z, long j, String str, byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	44	java-native-declaration	public native void accountsOTPBindCancel();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	46	java-native-declaration	public native boolean accountsOTPCheck(char[] cArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	48	java-native-declaration	public native int accountsOTPGet();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	50	java-native-declaration	public native boolean accountsOTPInitialize(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	52	java-native-declaration	public native boolean accountsOTPIsSet();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	54	java-native-declaration	public native boolean accountsOTPPassword(char[] cArr, char[] cArr2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	56	java-native-declaration	public native void accountsOTPSet(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	58	java-native-declaration	public final native int accountsTotal();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	66	java-native-declaration	private native boolean getPreviousSettings(int i, String str, IndicatorInfo indicatorInfo);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	68	java-native-declaration	private native boolean initialize(int i, String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	70	java-native-declaration	private native boolean initializeIndicators(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	72	java-native-declaration	private native boolean initializeObjects();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	74	java-native-declaration	private native boolean loadChart(String str, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	76	java-native-declaration	private native void shutdown(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	135	java-native-declaration	public final native boolean historyChartAskLine();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	137	java-native-declaration	public final native boolean historyChartAskLine(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	139	java-native-declaration	public final native int historyChartBorderRight();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	141	java-native-declaration	public final native boolean historyChartClick(float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	143	java-native-declaration	public final native void historyChartColorScheme(int i, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	145	java-native-declaration	public final native void historyChartColorScheme(ChartColorInfo chartColorInfo, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	147	java-native-declaration	public final native int historyChartCursorMode();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	149	java-native-declaration	public final native void historyChartCursorMode(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	151	java-native-declaration	public final native boolean historyChartDataWindow();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	153	java-native-declaration	public final native boolean historyChartDataWindow(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	155	java-native-declaration	public final native ChartColorInfo historyChartGetCurrentColors();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	157	java-native-declaration	public final native ChartColorInfo historyChartGetDefaultColors(int i, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	159	java-native-declaration	public final native int historyChartMode();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	161	java-native-declaration	public final native boolean historyChartMode(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	163	java-native-declaration	public final native boolean historyChartMove(float f, float f2, float f3, float f4, float f5, float f6);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	165	java-native-declaration	public final native boolean historyChartOHLC();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	167	java-native-declaration	public final native boolean historyChartOHLC(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	169	java-native-declaration	public final native boolean historyChartObjShared();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	171	java-native-declaration	public final native boolean historyChartObjShared(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	173	java-native-declaration	public final native boolean historyChartPeriod(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	175	java-native-declaration	public final native boolean historyChartPointerDown(float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	177	java-native-declaration	public final native boolean historyChartPointerUp(float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	179	java-native-declaration	public final native boolean historyChartRuler(int i, float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	181	java-native-declaration	public final native boolean historyChartSave();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	183	java-native-declaration	public final native int historyChartScale();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	185	java-native-declaration	public final native void historyChartScale(float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	187	java-native-declaration	public final native void historyChartScaleSet(float f);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	189	java-native-declaration	public final native boolean historyChartSeparator();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	191	java-native-declaration	public final native boolean historyChartSeparator(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	193	java-native-declaration	public final native void historyChartStopMove();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	195	java-native-declaration	public final native boolean historyChartSymbol(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	197	java-native-declaration	public final native boolean historyChartSymbol(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	199	java-native-declaration	public final native int historyChartTextColor();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	201	java-native-declaration	public final native boolean historyChartTrade();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	203	java-native-declaration	public final native boolean historyChartTrade(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	205	java-native-declaration	public final native boolean historyChartVolumes();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	207	java-native-declaration	public final native boolean historyChartVolumes(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	209	java-native-declaration	public final native boolean historyChartWindows(List<ChartWindowInfo> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	211	java-native-declaration	public final native int historyIndicatorAdd(int i, IndicatorInfo indicatorInfo, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	213	java-native-declaration	public final native int historyIndicatorCanAdd(int i, String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	215	java-native-declaration	public final native boolean historyIndicatorDelete(int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	217	java-native-declaration	public native boolean historyIndicatorInfo(String str, IndicatorInfo indicatorInfo);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	219	java-native-declaration	public final native boolean historyIndicatorInfoGet(int i, int i2, IndicatorInfo indicatorInfo);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	221	java-native-declaration	public final native boolean historyIndicatorLevelsResetToDefault(int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	223	java-native-declaration	public final native boolean historyIndicatorLevelsResetToDefault(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	225	java-native-declaration	public final native boolean historyIndicatorSettingsResetToDefault(int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	227	java-native-declaration	public final native boolean historyIndicatorSettingsResetToDefault(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	229	java-native-declaration	public final native boolean historyIndicatorUpdate(int i, int i2, IndicatorInfo indicatorInfo);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	231	java-native-declaration	public final native boolean historyIndicatorsGet(List<IndicatorDescription> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalHistory.java	233	java-native-declaration	public final native void historySync();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	18	java-native-declaration	private native boolean mailBaseInitialize(String str, long j, String str2, AssetManager assetManager);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	20	java-native-declaration	private native void mailBaseShutdown();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	65	java-native-declaration	public native MailAddress mailAddressGet(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	67	java-native-declaration	public native int mailAddressTotal();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	69	java-native-declaration	public native boolean mailDelete(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	71	java-native-declaration	public native void mailDeleteAll();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	73	java-native-declaration	public native MailMessage mailGetById(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	75	java-native-declaration	public native boolean mailIsMailEnabled();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	77	java-native-declaration	public native boolean mailSend(long j, MQString mQString, String str, MQString mQString2, int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	79	java-native-declaration	public native boolean mailSetReaded(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	81	java-native-declaration	public native int mailTotal();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	83	java-native-declaration	public native int mailUnreadCount();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	85	java-native-declaration	public native MailMessage mailViewGet(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalMail.java	87	java-native-declaration	public native Object mailViewGetText(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	10	java-native-declaration	public static native String getAndroidID();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	12	java-native-declaration	public static native String getDeviceID();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	14	java-native-declaration	public final native int getBuildVersion();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	16	java-native-declaration	public native long getSyncTime();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	18	java-native-declaration	public final native boolean initialize(Context context);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	20	java-native-declaration	public native void setUnixTimeDelta(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNative.java	22	java-native-declaration	public final native void shutdown();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	30	java-native-declaration	private static native String internalNetworkSrvLast();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	32	java-native-declaration	private static native String internalNetworkSrvid();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	34	java-native-declaration	private native boolean networkAccountStorePassword();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	36	java-native-declaration	private native boolean networkGetAccountName(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	69	java-native-declaration	private native boolean networkInnerConnect(long j, byte[] bArr, MQString mQString, boolean z, boolean z2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	71	java-native-declaration	private native boolean networkInnerConnect(long j, byte[] bArr, boolean z, boolean z2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	73	java-native-declaration	private native void networkInnerDisconnect();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	75	java-native-declaration	private native boolean networkPointName(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	77	java-native-declaration	private native boolean networkServerName(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	158	java-native-declaration	public final native int networkConnectionState();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	160	java-native-declaration	public native String networkLinkId();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	162	java-native-declaration	public native byte[] networkServerHash();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNetwork.java	164	java-native-declaration	public final native void networkSetAvailable(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	12	java-native-declaration	private native boolean newsBaseInitialize(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	33	java-native-declaration	public native boolean newsAddToFavorites(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	35	java-native-declaration	public native void newsBaseShutdown();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	37	java-native-declaration	public native boolean newsBodyGet(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	39	java-native-declaration	public native Object newsBodyGetText(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	41	java-native-declaration	public native boolean newsDelete(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	43	java-native-declaration	public native void newsDeleteAll();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	45	java-native-declaration	public native int newsFavoritesCount();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	47	java-native-declaration	public final native boolean newsGetByCategoriesOrFavorites(int i, List<NewsMessage> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	49	java-native-declaration	public final native boolean newsGetCategories(int i, List<NewsCategory> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	51	java-native-declaration	public native boolean newsNeedFavorites();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	53	java-native-declaration	public native boolean newsRemoveFromFavorites(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	55	java-native-declaration	public native boolean newsSave();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	57	java-native-declaration	public native boolean newsSetCategories(List<NewsCategory> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	59	java-native-declaration	public native void newsShowFavorites(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	61	java-native-declaration	public final native int newsTotal();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalNews.java	70	java-native-declaration	public native void setReaded(long j);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	11	java-native-declaration	private native boolean internalObjectDelete(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	13	java-native-declaration	private native boolean objectUpdate(String str, ObjectInfo objectInfo, byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	15	java-native-declaration	public native ObjectInfo objectDefaultGet(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	17	java-native-declaration	public native ObjectInfo objectInfoGet(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	19	java-native-declaration	public native boolean objectSelect(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	21	java-native-declaration	public native int objectSelected();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	23	java-native-declaration	public native String objectTapTest(float f, float f2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	25	java-native-declaration	public native boolean objectValidateName(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalObject.java	27	java-native-declaration	public native boolean objectsInfoGet(List<ObjectInfoLight> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	12	java-native-declaration	private native void closeBase();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	14	java-native-declaration	private native boolean loadBase(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	45	java-native-declaration	public final native boolean selectedAdd(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	47	java-native-declaration	public final native boolean selectedAdd(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	49	java-native-declaration	public final native boolean selectedCanDelete(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	51	java-native-declaration	public final native boolean selectedDelete(int[] iArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	53	java-native-declaration	public final native SelectedRecord selectedGet(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	55	java-native-declaration	public final native boolean selectedGet(List<SelectedRecord> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	57	java-native-declaration	public final native SelectedRecord selectedGetAt(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	59	java-native-declaration	public final native TradeSymbol selectedGetTradable(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	61	java-native-declaration	public final native boolean selectedGetTradable(List<TradeSymbol> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	63	java-native-declaration	public final native boolean selectedHasTradable();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	65	java-native-declaration	public final native boolean selectedIsTradable(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	67	java-native-declaration	public final native boolean selectedIsTradable(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	69	java-native-declaration	public final native void selectedSave();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	71	java-native-declaration	public final native boolean selectedShift(int i, int i2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSelected.java	73	java-native-declaration	public final native boolean selectedUpdate(int i, SelectedRecord selectedRecord);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	16	java-native-declaration	private native boolean addServer(Context context, String str, String str2, String str3, String str4, int i, int i2, boolean z, String[] strArr, int[] iArr, String[] strArr2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	42	java-native-declaration	private native int serversBaseInitialize(String str, List<String> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	44	java-native-declaration	private native void serversBaseShutdown();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	46	java-native-declaration	private native boolean updateServer(String str, String str2, String str3, String str4, int i, int i2, boolean z, String[] strArr, int[] iArr, String[] strArr2);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	48	java-native-declaration	public final native ServerRecord filteredAt(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	50	java-native-declaration	public final native int filteredCount();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	52	java-native-declaration	public native ServerRecord getServer(byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	54	java-native-declaration	public native byte[] getServerHash(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	123	java-native-declaration	public final native boolean serversFilter(String str, String str2, List<ServerRecord> list, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	125	java-native-declaration	public final native ServerRecord serversFind(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	127	java-native-declaration	public final native ServerRecord serversGet(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	129	java-native-declaration	public final native boolean serversGet(List<ServerRecord> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	131	java-native-declaration	public final native ServerLabelInfo serversGetLabelInfo(byte[] bArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalServers.java	133	java-native-declaration	public final native void serversPreferential(List<String> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	14	java-native-declaration	private native boolean loadBase(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	16	java-native-declaration	private native void shutdownBases();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	47	java-native-declaration	public final native boolean symbolsGet(int i, List<SymbolRecord> list, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	49	java-native-declaration	public final native boolean symbolsGet(MQString mQString, List<SymbolRecord> list, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	51	java-native-declaration	public final native boolean symbolsGetGroups(List<SymbolsGroupRecord> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	53	java-native-declaration	public final native SymbolInfo symbolsInfo(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalSymbols.java	55	java-native-declaration	public final native SymbolInfo symbolsInfo(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	17	java-native-declaration	private native void closeBase();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	19	java-native-declaration	private native boolean loadBase(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	21	java-native-declaration	private native void saveBase();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	55	java-native-declaration	public final native boolean isRiskAccepted();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	76	java-native-declaration	public final native void riskAccept(boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	84	java-native-declaration	public final native boolean setCustomTradePeriod(long j, long j2, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	86	java-native-declaration	public final native boolean setTradePeriod(int i, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	88	java-native-declaration	public final native boolean tradeAllowed();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	90	java-native-declaration	public final native boolean tradeCheckTimeout();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	92	java-native-declaration	public final native boolean tradeCheckTransaction(TradeTransaction tradeTransaction);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	94	java-native-declaration	public final native boolean tradeContextBusy();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	96	java-native-declaration	public final native int tradeContextState();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	98	java-native-declaration	public final native TradeTransaction tradeContextTransaction();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	100	java-native-declaration	public final native boolean tradeFIFO();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	102	java-native-declaration	public final native TradeRecord tradeGet(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	104	java-native-declaration	public final native boolean tradeGet(List<TradeRecord> list);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	106	java-native-declaration	public final native TradeRecord tradeGetFirstActive(String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	108	java-native-declaration	public final native boolean tradeGetInfo(TradeInfoRecord tradeInfoRecord);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	110	java-native-declaration	public final native boolean tradeGetProfit(SelectedInfo selectedInfo, String str);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	112	java-native-declaration	public final native boolean tradeHistoryFilter(MQString mQString);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	114	java-native-declaration	public final native TradeRecord tradeHistoryGet(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	116	java-native-declaration	public final native boolean tradeHistoryInfo(HistoryInfoRecord historyInfoRecord);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	118	java-native-declaration	public final native String tradeHistoryOrdersSymbolAt(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	120	java-native-declaration	public final native int tradeHistoryOrdersSymbolsCount();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	122	java-native-declaration	public final native boolean tradeHistorySort(int i, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	124	java-native-declaration	public final native boolean tradeHistorySortDirection();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	126	java-native-declaration	public final native int tradeHistorySortMode();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	128	java-native-declaration	public final native int tradeHistoryTotal();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	130	java-native-declaration	public final native boolean tradeIsCloseByEnabled(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	132	java-native-declaration	public final native boolean tradeIsMultiCloseByEnabled(int i);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	134	java-native-declaration	public final native boolean tradePeriod(long[] jArr);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	136	java-native-declaration	public final native boolean tradePositionExist();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	138	java-native-declaration	public final native boolean tradeSort(int i, boolean z);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	140	java-native-declaration	public final native boolean tradeSortDirection();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	142	java-native-declaration	public final native int tradeSortMode();
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	144	java-native-declaration	public final native boolean tradeTransaction(TradeTransaction tradeTransaction);
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	146	java-native-declaration	public final native boolean tradeUpdate(TradeRecord tradeRecord);
+source/sources/net/metaquotes/metatrader4/tools/ExceptionHandler.java	191	java-native-declaration	private static native boolean dump(String str, String str2, String[] strArr, String[] strArr2);
+source/sources/net/metaquotes/metatrader4/tools/ExceptionHandler.java	193	java-native-declaration	private static native boolean initialize(Context context, String str);
+source/sources/net/metaquotes/metatrader4/tools/ExceptionHandler.java	195	java-native-declaration	public static native void setScreenInfo(String str);
+source/sources/net/metaquotes/metatrader4/tools/Journal.java	57	java-native-declaration	public static native long getPtr();
+source/sources/net/metaquotes/metatrader4/tools/Journal.java	89	java-native-declaration	private static native void internalAdd(String str, String str2);
+source/sources/net/metaquotes/metatrader4/tools/Journal.java	91	java-native-declaration	private static native void internalDebug(String str);
+source/sources/net/metaquotes/metatrader4/tools/Journal.java	93	java-native-declaration	private static native void internalFlush();
+source/sources/net/metaquotes/metatrader4/tools/Journal.java	95	java-native-declaration	private static native void internalShutdown();
+source/sources/net/metaquotes/metatrader4/tools/MQString.java	29	java-native-declaration	private native boolean add(byte[] bArr);
+source/sources/net/metaquotes/metatrader4/tools/MQString.java	80	java-native-declaration	private native byte charAt(int i, long j, int i2);
+source/sources/net/metaquotes/metatrader4/tools/MQString.java	82	java-native-declaration	private native boolean getChars(byte[] bArr, long j, int i);
+source/sources/net/metaquotes/metatrader4/tools/MQString.java	84	java-native-declaration	private native int length(long j, int i);
+source/sources/net/metaquotes/metatrader4/tools/MQString.java	86	java-native-declaration	private native void recycle(long j);
+source/sources/net/metaquotes/tools/BrokerSignature.java	8	java-native-declaration	private native byte[] generate(byte[] bArr);
+source/sources/net/metaquotes/tools/ContactDevSignature.java	6	java-native-declaration	public native byte[] getSignature(long j);

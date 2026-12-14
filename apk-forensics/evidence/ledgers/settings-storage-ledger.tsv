@@ -1,0 +1,1531 @@
+file	line	source
+source/sources/p000/ge2.java	12	return context.deleteSharedPreferences(str);
+source/sources/p000/iz1.java	3	import android.content.SharedPreferences;
+source/sources/p000/iz1.java	10	public SharedPreferences f9962a;
+source/sources/p000/me2.java	3	import android.content.SharedPreferences;
+source/sources/p000/me2.java	11	public final SharedPreferences f11723a;
+source/sources/p000/me2.java	16	public me2(SharedPreferences sharedPreferences, Set set) {
+source/sources/p000/me2.java	17	sharedPreferences.getClass();
+source/sources/p000/me2.java	18	this.f11723a = sharedPreferences;
+source/sources/p000/s43.java	3	import android.util.Base64;
+source/sources/p000/s43.java	17	return Base64.encodeToString(bArr, 11);
+source/sources/p000/C0786kf.java	3	import android.util.Base64;
+source/sources/p000/C0786kf.java	52	"String encodeToString = bArr == null ? """" : Base64.encodeToString(bArr, 2);"
+source/sources/p000/yk2.java	19	import com.google.android.gms.common.data.DataHolder;
+source/sources/p000/i52.java	4	import android.content.SharedPreferences;
+source/sources/p000/i52.java	33	"context.getSharedPreferences(""androidx.work.util.preferences"", 0).edit().putBoolean(""reschedule_needed"", true).apply();"
+source/sources/p000/i52.java	38	"SharedPreferences sharedPreferences = context.getSharedPreferences(""androidx.work.util.preferences"", 0);"
+source/sources/p000/i52.java	39	"if (sharedPreferences.contains(""reschedule_needed"") || sharedPreferences.contains(""last_cancel_all_time_ms"")) {"
+source/sources/p000/i52.java	40	"long j = sharedPreferences.getLong(""last_cancel_all_time_ms"", 0L);"
+source/sources/p000/i52.java	41	"long j2 = sharedPreferences.getBoolean(""reschedule_needed"", false) ? 1L : 0L;"
+source/sources/p000/i52.java	46	sharedPreferences.edit().clear().apply();
+source/sources/p000/i52.java	51	"SharedPreferences sharedPreferences2 = context.getSharedPreferences(""androidx.work.util.id"", 0);"
+source/sources/p000/i52.java	52	"if (sharedPreferences2.contains(""next_job_scheduler_id"") || sharedPreferences2.contains(""next_job_scheduler_id"")) {"
+source/sources/p000/i52.java	53	"int i = sharedPreferences2.getInt(""next_job_scheduler_id"", 0);"
+source/sources/p000/i52.java	54	"int i2 = sharedPreferences2.getInt(""next_alarm_manager_id"", 0);"
+source/sources/p000/i52.java	59	sharedPreferences2.edit().clear().apply();
+source/sources/p000/es0.java	3	import android.util.Base64;
+source/sources/p000/es0.java	84	sb2.append(Base64.encodeToString((byte[]) list2.get(i2), 0));
+source/sources/p000/co0.java	4	import androidx.core.content.FileProvider;
+source/sources/p000/co0.java	41	"if (FileProvider.m517e(canonicalFile.getPath()).startsWith(FileProvider.m517e(file.getPath()).concat(""/""))) {"
+source/sources/p000/ag3.java	42	"C0000a.m6j(""Must pass a valid SharedPreferences file name or ContentProvider URI"");"
+source/sources/p000/C0562eb.java	16	import androidx.core.content.FileProvider;
+source/sources/p000/C0562eb.java	190	uri = FileProvider.m515c(context, context.getPackageName(), file);
+source/sources/p000/C0157cl.java	3	import android.content.SharedPreferences;
+source/sources/p000/C0157cl.java	44	SharedPreferences sharedPreferences = (SharedPreferences) this.f3186b;
+source/sources/p000/C0157cl.java	48	if (sharedPreferences.contains(str)) {
+source/sources/p000/C0157cl.java	49	return sharedPreferences.getInt(str, 0);
+source/sources/p000/o71.java	3	import android.util.Base64;
+source/sources/p000/o71.java	146	jsonWriter.value(Base64.encodeToString((byte[]) obj, 2));
+source/sources/p000/ap2.java	165	((WebView) obj4).clearCache(true);
+source/sources/p000/ie2.java	4	import android.content.SharedPreferences;
+source/sources/p000/ie2.java	90	SharedPreferences sharedPreferences = (SharedPreferences) dl2Var.getValue();
+source/sources/p000/ie2.java	94	if (sharedPreferences.contains((String) it.next())) {
+source/sources/p000/ie2.java	102	Map<String, ?> all = ((SharedPreferences) dl2Var.getValue()).getAll();
+source/sources/p000/c82.java	7	import android.util.Base64;
+source/sources/p000/c82.java	51	arrayList.add(Base64.encodeToString(bArr, 0));
+source/sources/p000/sg0.java	60	File externalFilesDir = context.getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);
+source/sources/p000/sg0.java	62	externalFilesDir = context.getFilesDir();
+source/sources/p000/sg0.java	72	"File file3 = new File(context.getCacheDir(), ""chat_attaches"");"
+source/sources/p000/xx0.java	6	import android.util.Base64;
+source/sources/p000/xx0.java	54	byte[] decode = Base64.decode((String) m8678A0.get(1), 8);
+source/sources/p000/oa3.java	7	import android.util.Base64;
+source/sources/p000/oa3.java	96	return new String(Base64.encode(array, 11), Charset.defaultCharset()).substring(0, 22);
+source/sources/p000/wm3.java	5	import android.util.Base64;
+source/sources/p000/wm3.java	129	String str7 = new String(Base64.encode(sb.toString().getBytes(StandardCharsets.UTF_8), 0));
+source/sources/p000/wm3.java	149	"c0012ab.m134j(""AttachedFileContentBase64"", str7);"
+source/sources/p000/g02.java	73	"File file3 = new File(context.getFilesDir(), ""profileInstalled"");"
+source/sources/p000/C0103b3.java	4	import android.content.SharedPreferences;
+source/sources/p000/C0103b3.java	90	"return new File(((Context) obj).getApplicationContext().getFilesDir(), ""datastore/"".concat(((fz1) obj2).f8414a.concat("".preferences_pb"")));"
+source/sources/p000/C0103b3.java	96	SharedPreferences sharedPreferences = ((Context) obj).getSharedPreferences((String) obj2, 0);
+source/sources/p000/C0103b3.java	97	sharedPreferences.getClass();
+source/sources/p000/C0103b3.java	98	return sharedPreferences;
+source/sources/p000/gb2.java	1165	File cacheDir = context.getCacheDir();
+source/sources/p000/hm2.java	5	import android.content.SharedPreferences;
+source/sources/p000/hm2.java	128	SharedPreferences m6697f = Settings.m6697f();
+source/sources/p000/hm2.java	166	SharedPreferences m6697f = Settings.m6697f();
+source/sources/p000/hm2.java	168	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/p000/hm2.java	291	SharedPreferences m6697f = Settings.m6697f();
+source/sources/p000/C1275x9.java	16	import android.util.Base64;
+source/sources/p000/C1275x9.java	278	"str3 = Base64.encodeToString(MessageDigest.getInstance(""SHA-1"").digest(zo0Var2.f20231b.getBytes()), 11);"
+source/sources/p000/cf2.java	5	import android.content.SharedPreferences;
+source/sources/p000/cf2.java	551	"sb3Var.f16308f.m7539a(""Error reading value from SharedPreferences. Value dropped"");"
+source/sources/p000/cf2.java	572	"sb3Var3.f16308f.m7539a(""Error loading bundle from SharedPreferences. Values will be lost"");"
+source/sources/p000/cf2.java	591	SharedPreferences.Editor edit = kc3Var.m5610q().edit();
+source/sources/p000/cf2.java	612	"sb3Var.f16308f.m7540b(obj.getClass(), ""Cannot serialize bundle value to SharedPreferences. Type"");"
+source/sources/p000/cf2.java	618	"sb3Var2.f16308f.m7540b(e, ""Cannot serialize bundle value to SharedPreferences"");"
+source/sources/p000/lg3.java	6	import android.content.SharedPreferences;
+source/sources/p000/lg3.java	139	SharedPreferences.Editor edit = kc3Var.m5610q().edit();
+source/sources/p000/lg3.java	332	SharedPreferences.Editor edit = kc3Var.m5610q().edit();
+source/sources/p000/lg3.java	343	SharedPreferences.Editor edit2 = kc3Var2.m5610q().edit();
+source/sources/p000/lg3.java	442	SharedPreferences.Editor edit = kc3Var.m5610q().edit();
+source/sources/p000/C0160co.java	279	"context5.getApplicationContext().getSharedPreferences(""finteza"", 0).edit().putBoolean(""HasInstallRefererChecked"", true).apply();"
+source/sources/p000/C0160co.java	363	"context52.getApplicationContext().getSharedPreferences(""finteza"", 0).edit().putBoolean(""HasInstallRefererChecked"", true).apply();"
+source/sources/p000/zb0.java	11	import android.util.Base64;
+source/sources/p000/zb0.java	756	return Base64.decode(str, 11);
+source/sources/p000/zb0.java	859	return Base64.encodeToString(bArr, 11);
+source/sources/p000/kc3.java	3	import android.content.SharedPreferences;
+source/sources/p000/kc3.java	14	public SharedPreferences f10612c;
+source/sources/p000/kc3.java	99	public final SharedPreferences m5610q() {
+source/sources/p000/kc3.java	118	SharedPreferences.Editor edit = m5610q().edit();
+source/sources/p000/bc3.java	3	import android.content.SharedPreferences;
+source/sources/p000/bc3.java	33	SharedPreferences.Editor edit = this.f2540e.m5610q().edit();
+source/sources/p000/dc3.java	3	import android.content.SharedPreferences;
+source/sources/p000/dc3.java	42	SharedPreferences.Editor edit = this.f6852e.m5610q().edit();
+source/sources/p000/qe1.java	3	import android.content.SharedPreferences;
+source/sources/p000/qe1.java	104	SharedPreferences.Editor edit = ((SharedPreferences) c0012ab.f121b).edit();
+source/sources/p000/kd3.java	5	import android.content.SharedPreferences;
+source/sources/p000/kd3.java	133	SharedPreferences sharedPreferences;
+source/sources/p000/kd3.java	188	"SharedPreferences sharedPreferences2 = ((md3) kc3Var3.f11377a).f11677a.getSharedPreferences(""com.google.android.gms.measurement.prefs"", 0);"
+source/sources/p000/kd3.java	189	kc3Var3.f10612c = sharedPreferences2;
+source/sources/p000/kd3.java	190	"boolean z3 = sharedPreferences2.getBoolean(""has_been_opened"", false);"
+source/sources/p000/kd3.java	193	SharedPreferences.Editor edit = kc3Var3.f10612c.edit();
+source/sources/p000/kd3.java	667	sharedPreferences = kc3Var422.f10612c;
+source/sources/p000/kd3.java	668	"if (!(sharedPreferences != null ? false : sharedPreferences.contains(""deferred_analytics_collection"")) && !k63Var422.m5558y()) {"
+source/sources/p000/kd3.java	701	SharedPreferences.Editor edit2 = kc3Var2.m5610q().edit();
+source/sources/p000/kd3.java	706	SharedPreferences.Editor edit3 = kc3Var2.m5610q().edit();
+source/sources/p000/kd3.java	718	SharedPreferences.Editor edit4 = kc3Var2.m5610q().edit();
+source/sources/p000/kd3.java	725	SharedPreferences.Editor edit5 = kc3Var2.m5610q().edit();
+source/sources/p000/kd3.java	739	sharedPreferences = kc3Var422.f10612c;
+source/sources/p000/kd3.java	740	"if (!(sharedPreferences != null ? false : sharedPreferences.contains(""deferred_analytics_collection""))) {"
+source/sources/p000/ee1.java	7	import android.util.Base64;
+source/sources/p000/ee1.java	256	"if (str14.equalsIgnoreCase(""base64"")) {"
+source/sources/p000/ee1.java	258	byte[] decode = Base64.decode(sb3, 0);
+source/sources/p000/ee1.java	296	"String concat2 = ru1.m8285k(""data:"", str13, "";base64, "").concat(sb2.toString());"
+source/sources/p000/ee1.java	304	"if (sb4.isEmpty() || !str14.equalsIgnoreCase(""base64"") || str20.isEmpty()) {"
+source/sources/p000/ee1.java	310	byte[] decode2 = Base64.decode(sb4, 0);
+source/sources/p000/p51.java	8	import android.content.SharedPreferences;
+source/sources/p000/p51.java	619	"SharedPreferences sharedPreferences = context.getSharedPreferences(""com.google.firebase.messaging"", 0);"
+source/sources/p000/p51.java	620	"if (sharedPreferences.contains(""export_to_big_query"")) {"
+source/sources/p000/p51.java	621	"return sharedPreferences.getBoolean(""export_to_big_query"", false);"
+source/sources/p000/ad2.java	7	import android.util.Base64;
+source/sources/p000/ad2.java	102	m5693a.f122c = string == null ? null : Base64.decode(string, 0);
+source/sources/p000/qf3.java	6	import android.content.SharedPreferences;
+source/sources/p000/qf3.java	847	public static SharedPreferences m7811w(Context context) {
+source/sources/p000/qf3.java	852	"return context.getSharedPreferences(""com.google.firebase.messaging"", 0);"
+source/sources/p000/tg0.java	33	"return this.f16989a.getApplicationContext().getSharedPreferences(""finteza"", 0).getString(""fz_uniq"", null);"
+source/sources/p000/rk0.java	26	import android.util.Base64;
+source/sources/p000/rk0.java	429	arrayList2.add(Base64.decode(str, 0));
+source/sources/p000/rk0.java	438	arrayList3.add(Base64.decode(str2, 0));
+source/sources/p000/b72.java	70	"this.f2478b = context.getSharedPreferences(""mt4_custom_theme"", 0);"
+source/sources/p000/nm0.java	327	File file2 = new File(zo0Var2.f20230a.getFilesDir(), str);
+source/sources/p000/nm0.java	362	"File createTempFile = File.createTempFile(""PersistedInstallation"", ""tmp"", zo0Var.f20230a.getFilesDir());"
+source/sources/p000/fr2.java	129	sb.append(context.getFilesDir().getAbsolutePath());
+source/sources/p000/z22.java	31	import java.io.ObjectInputStream;
+source/sources/p000/z22.java	769	ObjectInputStream objectInputStream = new ObjectInputStream(byteArrayInputStream);
+source/sources/p000/z22.java	771	int readInt = objectInputStream.readInt();
+source/sources/p000/z22.java	773	linkedHashMap.put(objectInputStream.readUTF(), objectInputStream.readObject());
+source/sources/p000/z22.java	776	objectInputStream.close();
+source/sources/p000/c33.java	7	import android.content.SharedPreferences;
+source/sources/p000/c33.java	59	public static SharedPreferences f2911a = null;
+source/sources/p000/c33.java	209	"File file = new File(context.getCacheDir(), ""camera"");"
+source/sources/p000/c33.java	440	SharedPreferences m6697f = Settings.m6697f();
+source/sources/p000/c33.java	444	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/p000/c33.java	789	public static synchronized SharedPreferences m1655g(Context context) {
+source/sources/p000/c33.java	790	SharedPreferences sharedPreferences;
+source/sources/p000/c33.java	792	sharedPreferences = f2911a;
+source/sources/p000/c33.java	793	if (sharedPreferences == null) {
+source/sources/p000/c33.java	794	"sharedPreferences = context.createDeviceProtectedStorageContext().getSharedPreferences(""aegis"", 0);"
+source/sources/p000/c33.java	795	f2911a = sharedPreferences;
+source/sources/p000/c33.java	798	return sharedPreferences;
+source/sources/p000/c33.java	1023	SharedPreferences m6697f = Settings.m6697f();
+source/sources/p000/rh3.java	6	import android.content.SharedPreferences;
+source/sources/p000/rh3.java	1166	SharedPreferences.Editor edit = kc3Var2.m5610q().edit();
+source/sources/p000/ds2.java	4	import android.content.SharedPreferences;
+source/sources/p000/ds2.java	129	"SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences(""finteza"", 0);"
+source/sources/p000/ds2.java	130	"if (sharedPreferences.getString(""fz_uniq"", null) == null) {"
+source/sources/p000/ds2.java	131	"sharedPreferences.edit().putString(""fz_uniq"", str).apply();"
+source/sources/p000/ds2.java	132	"sharedPreferences.edit().putBoolean(""fz_uniq_confirmed"", true).apply();"
+source/sources/p000/ds2.java	166	"context.getApplicationContext().getSharedPreferences(""finteza"", 0).edit().putBoolean(""HasLabelsChecked"", true).apply();"
+source/sources/p000/ds2.java	176	"SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences(""finteza"", 0);"
+source/sources/p000/ds2.java	177	"if (sharedPreferences.getString(""fz_uniq"", null) != null) {"
+source/sources/p000/ds2.java	180	"if (sharedPreferences.getBoolean(""HasInstallRefererChecked"", false) && sharedPreferences.getBoolean(""HasLabelsChecked"", false)) {"
+source/sources/p000/ds2.java	182	"sharedPreferences.edit().putString(""fz_uniq"", m3834j).apply();"
+source/sources/p000/ds2.java	183	"sharedPreferences.edit().putBoolean(""fz_uniq_confirmed"", false).apply();"
+source/sources/p000/cj3.java	1700	"FileChannel channel = new RandomAccessFile(new File(md3Var.f11677a.getFilesDir(), ""google_app_measurement.db""), ""rw"").getChannel();"
+source/sources/p000/zd3.java	24	"new yd3(""base64()"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"");"
+source/sources/p000/zd3.java	25	"new yd3(""base64Url()"", ""ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"");"
+source/sources/p000/ke0.java	27	import java.io.ObjectInputStream;
+source/sources/p000/ke0.java	28	import java.io.ObjectOutputStream;
+source/sources/p000/ke0.java	603	ObjectInputStream objectInputStream = new ObjectInputStream(byteArrayInputStream);
+source/sources/p000/ke0.java	605	int readInt = objectInputStream.readInt();
+source/sources/p000/ke0.java	608	iArr[i] = objectInputStream.readInt();
+source/sources/p000/ke0.java	610	int readInt2 = objectInputStream.readInt();
+source/sources/p000/ke0.java	613	iArr2[i2] = objectInputStream.readInt();
+source/sources/p000/ke0.java	616	objectInputStream.close();
+source/sources/p000/ke0.java	990	ObjectInputStream objectInputStream;
+source/sources/p000/ke0.java	999	objectInputStream = new ObjectInputStream(byteArrayInputStream);
+source/sources/p000/ke0.java	1004	int readInt = objectInputStream.readInt();
+source/sources/p000/ke0.java	1006	Uri parse = Uri.parse(objectInputStream.readUTF());
+source/sources/p000/ke0.java	1007	boolean readBoolean = objectInputStream.readBoolean();
+source/sources/p000/ke0.java	1011	objectInputStream.close();
+source/sources/p000/ke0.java	1753	ObjectOutputStream objectOutputStream = new ObjectOutputStream(byteArrayOutputStream);
+source/sources/p000/ke0.java	1785	objectOutputStream.writeInt(m4480G0.length);
+source/sources/p000/ke0.java	1787	objectOutputStream.writeInt(i9);
+source/sources/p000/ke0.java	1789	objectOutputStream.writeInt(m4480G02.length);
+source/sources/p000/ke0.java	1791	objectOutputStream.writeInt(i10);
+source/sources/p000/ke0.java	1793	objectOutputStream.close();
+source/sources/p000/ke0.java	1820	ObjectOutputStream objectOutputStream2 = new ObjectOutputStream(byteArrayOutputStream2);
+source/sources/p000/ke0.java	1822	objectOutputStream2.writeInt(set.size());
+source/sources/p000/ke0.java	1824	objectOutputStream2.writeUTF(y40Var.f19412a.toString());
+source/sources/p000/ke0.java	1825	objectOutputStream2.writeBoolean(y40Var.f19413b);
+source/sources/p000/ke0.java	1827	objectOutputStream2.close();
+source/sources/p000/of3.java	35	import android.util.Base64;
+source/sources/p000/of3.java	141	"fileChannel = new RandomAccessFile(new File(context.getFilesDir(), ""generatefid.lock""), ""rw"").getChannel();"
+source/sources/p000/of3.java	666	"intent.putExtra(""rawData"", Base64.decode(stringExtra, 0));"
+source/sources/p000/qa0.java	3	import android.content.SharedPreferences;
+source/sources/p000/qa0.java	89	obj = ie2Var.f9728b.mo215b(new me2((SharedPreferences) ie2Var.f9731e.getValue(), ie2Var.f9732f), obj2, this);
+source/sources/p000/ni2.java	5	import android.content.SharedPreferences;
+source/sources/p000/ni2.java	33	public final SharedPreferences f13855b;
+source/sources/p000/ni2.java	36	"this.f13855b = context.getSharedPreferences(""com.google.android.gms.signin"", 0);"
+source/sources/p000/C0012ab.java	11	import android.content.SharedPreferences;
+source/sources/p000/C0012ab.java	29	import android.util.Base64;
+source/sources/p000/C0012ab.java	291	public static C0012ab m99p(SharedPreferences sharedPreferences, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
+source/sources/p000/C0012ab.java	292	C0012ab c0012ab = new C0012ab(sharedPreferences, scheduledThreadPoolExecutor);
+source/sources/p000/C0012ab.java	295	"String string = ((SharedPreferences) c0012ab.f121b).getString(""topic_operation_queue"", """");"
+source/sources/p000/C0012ab.java	1178	"persistableBundle.putString(""extras"", Base64.encodeToString(bArr, 0));"
+source/sources/p000/C0012ab.java	1928	public C0012ab(SharedPreferences sharedPreferences, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
+source/sources/p000/C0012ab.java	1931	this.f121b = sharedPreferences;
+source/sources/p000/pa0.java	3	import android.content.SharedPreferences;
+source/sources/p000/pa0.java	70	SharedPreferences.Editor edit = ((SharedPreferences) ie2Var.f9731e.getValue()).edit();
+source/sources/p000/pa0.java	81	"ap0.m1159h(""Unable to delete migrated keys from SharedPreferences."");"
+source/sources/p000/pa0.java	84	if (((SharedPreferences) ie2Var.f9731e.getValue()).getAll().isEmpty()) {
+source/sources/p000/d12.java	6	import android.content.SharedPreferences;
+source/sources/p000/d12.java	53	SharedPreferences.Editor edit = qf3.m7811w(context).edit();
+source/sources/p000/C0988pi.java	4	import android.content.SharedPreferences;
+source/sources/p000/C0988pi.java	205	"SharedPreferences sharedPreferences = context.getSharedPreferences(""com.google.firebase.messaging"", 0);"
+source/sources/p000/C0988pi.java	206	"if (sharedPreferences.contains(""auto_init"")) {"
+source/sources/p000/C0988pi.java	207	"return Boolean.valueOf(sharedPreferences.getBoolean(""auto_init"", false));"
+source/sources/p000/C0988pi.java	303	SharedPreferences.Editor edit = ((kc3) this.f14850d).m5610q().edit();
+source/sources/p000/s73.java	233	File filesDir = context.getFilesDir();
+source/sources/p000/hx0.java	10	import android.content.SharedPreferences;
+source/sources/p000/hx0.java	108	"SharedPreferences sharedPreferences = context.getSharedPreferences(""com.google.android.gms.appid"", 0);"
+source/sources/p000/hx0.java	109	this.f9521b = sharedPreferences;
+source/sources/p000/hx0.java	117	isEmpty = sharedPreferences.getAll().isEmpty();
+source/sources/p000/hx0.java	124	sharedPreferences.edit().clear().commit();
+source/sources/p000/f30.java	4	import android.content.SharedPreferences;
+source/sources/p000/f30.java	88	"SharedPreferences sharedPreferences = createDeviceProtectedStorageContext.getSharedPreferences(""com.google.firebase.common.prefs:"".concat(m10235c), 0);"
+source/sources/p000/f30.java	90	"if (sharedPreferences.contains(""firebase_data_collection_default_enabled"")) {"
+source/sources/p000/f30.java	91	"z2 = sharedPreferences.getBoolean(""firebase_data_collection_default_enabled"", true);"
+source/sources/p000/wc2.java	17	import androidx.core.content.FileProvider;
+source/sources/p000/wc2.java	421	uri = FileProvider.m515c(context, context.getPackageName(), m1630H);
+source/sources/p000/wc2.java	612	uri = FileProvider.m515c(context, context.getPackageName(), m8430a);
+source/sources/p000/tu0.java	110	this.f17158f = new zz1(str2, context.getCacheDir(), false);
+source/sources/p000/wo2.java	3	import android.content.SharedPreferences;
+source/sources/p000/wo2.java	23	public wo2(SharedPreferences sharedPreferences, ScheduledThreadPoolExecutor scheduledThreadPoolExecutor) {
+source/sources/p000/yp1.java	113	newsFragment.f13401H0.clearCache(true);
+source/sources/p000/C1243we.java	4	import android.util.Base64;
+source/sources/p000/C1243we.java	355	arrayList10.add(Base64.encodeToString((byte[]) obj2, 2));
+source/sources/p000/C1243we.java	365	arrayList9.add(Base64.encodeToString(bArr3, i5));
+source/sources/p000/RunnableC0612fo.java	241	"String string = ((Context) wm3Var.f18614b).getApplicationContext().getSharedPreferences(""finteza"", 0).getString(""fz_uniq"", null);"
+source/sources/p000/AbstractC0607fj.java	36	sb.append(context.createDeviceProtectedStorageContext().getFilesDir());
+source/sources/p000/og3.java	6	import android.content.SharedPreferences;
+source/sources/p000/og3.java	96	"SharedPreferences.Editor edit = context.getSharedPreferences(""google.analytics.deferred.deeplink.prefs"", 0).edit();"
+source/sources/p000/C1189uy.java	3	import android.content.SharedPreferences;
+source/sources/p000/C1189uy.java	159	SharedPreferences.Editor edit = kc3Var.m5610q().edit();
+source/sources/p000/nb3.java	3	import android.content.SharedPreferences;
+source/sources/p000/nb3.java	114	SharedPreferences.Editor edit = kc3Var2.m5610q().edit();
+source/sources/p000/nb3.java	125	SharedPreferences.Editor edit2 = kc3Var2.m5610q().edit();
+source/sources/p000/jc0.java	3	import android.util.Base64OutputStream;
+source/sources/p000/jc0.java	59	Base64OutputStream base64OutputStream = new Base64OutputStream(byteArrayOutputStream2, 11);
+source/sources/p000/jc0.java	61	GZIPOutputStream gZIPOutputStream = new GZIPOutputStream(base64OutputStream);
+source/sources/p000/jc0.java	65	base64OutputStream.close();
+source/sources/p000/dp0.java	5	import android.util.Base64;
+source/sources/p000/dp0.java	310	"publicKey = KeyFactory.getInstance(""RSA"").generatePublic(new X509EncodedKeySpec(Base64.decode(str4, 8)));"
+source/sources/p000/dp0.java	319	str2 = Base64.encodeToString(digest, 0, 8, 11);
+source/sources/p000/C1107sq.java	3	import android.content.SharedPreferences;
+source/sources/p000/C1107sq.java	56	SharedPreferences sharedPreferences = (SharedPreferences) b72Var.f2478b;
+source/sources/p000/C1107sq.java	58	c0157cl.f3186b = sharedPreferences;
+source/sources/p000/DialogInterfaceOnClickListenerC0544du.java	5	import android.util.Base64;
+source/sources/p000/DialogInterfaceOnClickListenerC0544du.java	65	str = new String(Base64.encode(cryptUtil.encryptAES(bytes, bytes.length, 2), 0));
+source/sources/p000/DialogInterfaceOnClickListenerC0827lj.java	9	import androidx.core.content.FileProvider;
+source/sources/p000/DialogInterfaceOnClickListenerC0827lj.java	114	fromFile = FileProvider.m515c(m624n, m624n.getPackageName(), m1630H);
+source/sources/p000/s30.java	442	sb2.append(ByteString.base64$default(ByteString.Companion.of$default(companion, encoded, 0, 0, 3, null).sha256(), false, 1, null));
+source/sources/p000/C0873ms.java	5	import android.content.SharedPreferences;
+source/sources/p000/C0873ms.java	8	import android.util.Base64;
+source/sources/p000/C0873ms.java	230	"contentValues.put(""extras"", Base64.encodeToString(bArr4, 0));"
+source/sources/p000/C0873ms.java	441	SharedPreferences.Editor edit = ((SharedPreferences) m2405c.f9521b).edit();
+source/sources/okio/Base64.java	7	/* renamed from: okio.-Base64, reason: invalid class name */
+source/sources/okio/Base64.java	9	public final class Base64 {
+source/sources/okio/Base64.java	10	private static final byte[] BASE64;
+source/sources/okio/Base64.java	11	private static final byte[] BASE64_URL_SAFE;
+source/sources/okio/Base64.java	15	"BASE64 = companion.encodeUtf8(""ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"").getData$okio();"
+source/sources/okio/Base64.java	16	"BASE64_URL_SAFE = companion.encodeUtf8(""ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"").getData$okio();"
+source/sources/okio/Base64.java	19	public static final byte[] decodeBase64ToArray(String str) {
+source/sources/okio/Base64.java	76	public static final String encodeBase64(byte[] bArr, boolean z, byte[] bArr2) {
+source/sources/okio/Base64.java	122	public static /* synthetic */ String encodeBase64$default(byte[] bArr, boolean z, byte[] bArr2, int i, Object obj) {
+source/sources/okio/Base64.java	124	bArr2 = BASE64;
+source/sources/okio/Base64.java	126	return encodeBase64(bArr, z, bArr2);
+source/sources/okio/Base64.java	129	public static final byte[] getBASE64() {
+source/sources/okio/Base64.java	130	return BASE64;
+source/sources/okio/Base64.java	133	public static final byte[] getBASE64_URL_SAFE() {
+source/sources/okio/Base64.java	134	return BASE64_URL_SAFE;
+source/sources/okio/ByteString.java	6	import java.io.ObjectInputStream;
+source/sources/okio/ByteString.java	7	import java.io.ObjectOutputStream;
+source/sources/okio/ByteString.java	42	public static /* synthetic */ String base64$default(ByteString byteString, boolean z, int i, Object obj) {
+source/sources/okio/ByteString.java	44	"C0000a.m12p(""Super calls with default arguments not supported in this target, function: base64"");"
+source/sources/okio/ByteString.java	50	return byteString.base64(z);
+source/sources/okio/ByteString.java	53	public static /* synthetic */ String base64Url$default(ByteString byteString, boolean z, int i, Object obj) {
+source/sources/okio/ByteString.java	55	"C0000a.m12p(""Super calls with default arguments not supported in this target, function: base64Url"");"
+source/sources/okio/ByteString.java	61	return byteString.base64Url(z);
+source/sources/okio/ByteString.java	78	public static final ByteString decodeBase64(String str) {
+source/sources/okio/ByteString.java	79	return Companion.decodeBase64(str);
+source/sources/okio/ByteString.java	125	private final void readObject(ObjectInputStream objectInputStream) throws IOException {
+source/sources/okio/ByteString.java	126	ByteString read = Companion.read(objectInputStream, objectInputStream.readInt());
+source/sources/okio/ByteString.java	146	private final void writeObject(ObjectOutputStream objectOutputStream) throws IOException {
+source/sources/okio/ByteString.java	147	objectOutputStream.writeInt(this.data.length);
+source/sources/okio/ByteString.java	148	objectOutputStream.write(this.data);
+source/sources/okio/ByteString.java	167	public String base64(boolean z) {
+source/sources/okio/ByteString.java	168	return Base64.encodeBase64$default(getData$okio(), z, null, 2, null);
+source/sources/okio/ByteString.java	171	public String base64Url(boolean z) {
+source/sources/okio/ByteString.java	172	return Base64.encodeBase64(getData$okio(), z, Base64.getBASE64_URL_SAFE());
+source/sources/okio/ByteString.java	508	/* renamed from: -deprecated_decodeBase64, reason: not valid java name */
+source/sources/okio/ByteString.java	509	public final ByteString m10299deprecated_decodeBase64(String str) {
+source/sources/okio/ByteString.java	511	return decodeBase64(str);
+source/sources/okio/ByteString.java	545	public final ByteString decodeBase64(String str) {
+source/sources/okio/ByteString.java	547	byte[] decodeBase64ToArray = Base64.decodeBase64ToArray(str);
+source/sources/okio/ByteString.java	548	if (decodeBase64ToArray != null) {
+source/sources/okio/ByteString.java	549	return new ByteString(decodeBase64ToArray);
+source/sources/okio/ByteString.java	666	public final String base64() {
+source/sources/okio/ByteString.java	667	return base64$default(this, false, 1, null);
+source/sources/okio/ByteString.java	670	public final String base64Url() {
+source/sources/okio/ByteString.java	671	return base64Url$default(this, false, 1, null);
+source/sources/okio/C1378SegmentedByteString.java	51	public String base64(boolean z) {
+source/sources/okio/C1378SegmentedByteString.java	52	return toByteString().base64(z);
+source/sources/okio/C1378SegmentedByteString.java	56	public String base64Url(boolean z) {
+source/sources/okio/C1378SegmentedByteString.java	57	return toByteString().base64Url(z);
+source/sources/androidx/profileinstaller/ProfileInstallReceiver.java	35	"new File(context.getFilesDir(), ""profileinstaller_profileWrittenFor_lastUpdateTime.dat"").delete();"
+source/sources/androidx/profileinstaller/ProfileInstallReceiver.java	44	s73.m8348A(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
+source/sources/androidx/profileinstaller/ProfileInstallReceiver.java	68	if (z22.m9968o(Build.VERSION.SDK_INT >= 34 ? context.createDeviceProtectedStorageContext().getCacheDir() : context.createDeviceProtectedStorageContext().getCodeCacheDir())) {
+source/sources/androidx/credentials/playservices/CredentialProviderPlayServicesImpl.java	198	"m4621B.f16150a.getSharedPreferences(""com.google.android.gms.signin"", 0).edit().clear().apply();"
+source/sources/androidx/core/content/FileProvider.java	28	public class FileProvider extends ContentProvider {
+source/sources/androidx/core/content/FileProvider.java	120	file = context.getFilesDir();
+source/sources/androidx/core/content/FileProvider.java	122	file = context.getCacheDir();
+source/sources/androidx/core/content/FileProvider.java	126	File[] externalFilesDirs = context.getExternalFilesDirs(null);
+source/sources/com/google/android/datatransport/runtime/scheduling/jobscheduling/AlarmManagerSchedulerBroadcastReceiver.java	6	import android.util.Base64;
+source/sources/com/google/android/datatransport/runtime/scheduling/jobscheduling/AlarmManagerSchedulerBroadcastReceiver.java	35	m5693a.f122c = Base64.decode(queryParameter2, 0);
+source/sources/com/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService.java	5	import android.util.Base64;
+source/sources/com/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService.java	34	m5693a.f122c = Base64.decode(string2, 0);
+source/sources/com/google/android/gms/common/server/response/FastSafeParcelableJsonResponse.java	3	import android.util.Base64;
+source/sources/com/google/android/gms/common/server/response/FastSafeParcelableJsonResponse.java	160	sb.append(Base64.encodeToString((byte[]) m1945h, 0));
+source/sources/com/google/android/gms/common/server/response/FastSafeParcelableJsonResponse.java	165	sb.append(Base64.encodeToString((byte[]) m1945h, 10));
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	6	import android.util.Base64;
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	281	"C0000a.m12p(""List of type BASE64, BASE64_URL_SAFE, or STRING_MAP is not supported"");"
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	367	sb.append(m8755g == null ? null : Base64.encodeToString(m8755g, 0));
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	373	sb.append(m8755g2 == null ? null : Base64.encodeToString(m8755g2, 10));
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	446	sb.append(bArr != null ? Base64.encodeToString(bArr, 0) : null);
+source/sources/com/google/android/gms/common/server/response/SafeParcelResponse.java	452	sb.append(bArr2 != null ? Base64.encodeToString(bArr2, 10) : null);
+source/sources/com/google/android/gms/fido/fido2/api/common/zzh.java	5	import android.util.Base64;
+source/sources/com/google/android/gms/fido/fido2/api/common/zzh.java	70	"jSONObject2.put(""first"", Base64.encodeToString(Arrays.copyOf(m8906n, 32), 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/zzh.java	72	"jSONObject2.put(""second"", Base64.encodeToString(Arrays.copyOfRange(m8906n, 32, 64), 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/zzak.java	5	import android.util.Base64;
+source/sources/com/google/android/gms/fido/fido2/api/common/zzak.java	58	"jSONObject.put(""first"", Base64.encodeToString(bArr, 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/zzak.java	61	"jSONObject.put(""first"", Base64.encodeToString(bArr, 0, 32, 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/zzak.java	62	"jSONObject.put(""second"", Base64.encodeToString(bArr, 32, 32, 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/zzak.java	169	"throw new JSONException(""invalid base64url value"");"
+source/sources/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.java	6	import android.util.Base64;
+source/sources/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.java	192	byte[] decode = Base64.decode(jSONObject5.getString(str3), i3);
+source/sources/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.java	255	"arrayList5.add(new zzq(jSONObject8.getLong(""version""), Base64.decode(jSONObject8.getString(""clientEid""), 11), Base64.decode(jSONObject8.getString(""authenticatorEid""), 11), Base64.decode(jSONObject8.getString(""sessionPreKey""), 11)));"
+source/sources/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.java	5	import android.util.Base64;
+source/sources/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.java	186	"jSONObject3.put(""publicKey"", Base64.encodeToString(bArr, 11));"
+source/sources/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.java	208	"bArr = fr2.m4629S(Base64.decode(""MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE"", 0), ue3Var3.m8906n(), ue3Var4.m8906n());"
+source/sources/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.java	218	"bArr = fr2.m4629S(Base64.decode(""MCowBQYDK2VwAyEA"", 0), ue3Var5.m8906n());"
+source/sources/com/google/android/gms/fido/u2f/api/common/KeyHandle.java	5	import android.util.Base64;
+source/sources/com/google/android/gms/fido/u2f/api/common/KeyHandle.java	69	String encodeToString = bArr == null ? null : Base64.encodeToString(bArr, 0);
+source/sources/com/google/android/gms/fido/u2f/api/common/RegisteredKey.java	5	import android.util.Base64;
+source/sources/com/google/android/gms/fido/u2f/api/common/RegisteredKey.java	80	"jSONObject.put(""keyHandle"", Base64.encodeToString(keyHandle.f3825b, 11));"
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	6	import android.content.SharedPreferences;
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	182	SharedPreferences m7811w = qf3.m7811w(context3);
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	201	SharedPreferences.Editor edit = qf3.m7811w(context3).edit();
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	232	"SharedPreferences sharedPreferences = context3.getSharedPreferences(""com.google.android.gms.appid"", 0);"
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	233	wo2 wo2Var2 = new wo2(sharedPreferences, scheduledThreadPoolExecutor3);
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	235	wo2Var2.f18674a = C0012ab.m99p(sharedPreferences, scheduledThreadPoolExecutor3);
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	276	SharedPreferences m7811w = qf3.m7811w(context3);
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	295	SharedPreferences.Editor edit = qf3.m7811w(context3).edit();
+source/sources/com/google/firebase/messaging/FirebaseMessaging.java	392	"m7838b = qi2.m7838b(((SharedPreferences) m2405c.f9521b).getString(m10235c + ""|T|"" + m1501b + ""|*"", null));"
+source/sources/com/huawei/hms/hatool/C0359d.java	4	import android.content.SharedPreferences;
+source/sources/com/huawei/hms/hatool/C0359d.java	24	SharedPreferences m3038b = m3038b(context, str);
+source/sources/com/huawei/hms/hatool/C0359d.java	26	SharedPreferences.Editor edit = m3038b.edit();
+source/sources/com/huawei/hms/hatool/C0359d.java	47	SharedPreferences m3038b = m3038b(context, str);
+source/sources/com/huawei/hms/hatool/C0359d.java	49	SharedPreferences.Editor edit = m3038b.edit();
+source/sources/com/huawei/hms/hatool/C0359d.java	68	private static SharedPreferences m3038b(Context context, String str) {
+source/sources/com/huawei/hms/hatool/C0359d.java	69	return context.getSharedPreferences(m3041c(context, str), 0);
+source/sources/com/huawei/hms/hatool/C0359d.java	78	SharedPreferences m3038b = m3038b(context, str);
+source/sources/com/huawei/hms/hatool/C0359d.java	80	SharedPreferences.Editor edit = m3038b.edit();
+source/sources/com/huawei/hms/hatool/C0359d.java	92	SharedPreferences m3038b = m3038b(context, str);
+source/sources/com/huawei/hms/hatool/C0359d.java	107	SharedPreferences m3038b = m3038b(context, str);
+source/sources/com/huawei/hms/hatool/C0357c0.java	15	"File file = new File(context.getFilesDir(), ""../shared_prefs/"".concat(str2));"
+source/sources/com/huawei/hms/hatool/C0357c0.java	17	"file = new File(context.getFilesDir(), ""../../shared_prefs/"".concat(context.getPackageName() + BundleUtil.UNDERLINE_TAG + str2));"
+source/sources/com/huawei/hms/hatool/C0372h0.java	3	import android.util.Base64;
+source/sources/com/huawei/hms/hatool/C0372h0.java	66	return ke0.m5645c(m3122a(bArr, m3121a(Base64.decode(str, 0))));
+source/sources/com/huawei/hms/hatool/C0412x.java	17	private String f6017a = AbstractC0399q0.m3277i().getFilesDir().getPath();
+source/sources/com/huawei/hms/hatool/C0412x.java	39	"return m3374b(new File(AbstractC0399q0.m3277i().getFilesDir().getPath() + ""/hms""));"
+source/sources/com/huawei/hms/utils/JsonUtil.java	7	import com.huawei.hms.support.log.common.Base64;
+source/sources/com/huawei/hms/utils/JsonUtil.java	272	"jSONObject2.put(""_byte_"", Base64.encode(bArr));"
+source/sources/com/huawei/hms/utils/JsonUtil.java	337	"return Base64.decode(jSONObject.getString(""_byte_""));"
+source/sources/com/huawei/hms/utils/ReadApkFileUtil.java	6	import android.util.Base64;
+source/sources/com/huawei/hms/utils/ReadApkFileUtil.java	327	"m3766a = m3766a(Base64.decode(EMUI11_PK, 0), m3767a(f6355g, ""SHA-384""), m3773b(f6353e), ""SHA384withRSA"");"
+source/sources/com/huawei/hms/utils/ReadApkFileUtil.java	616	"m3766a = m3766a(Base64.decode(EMUI10_PK, 0), m3767a(f6355g, ""SHA-256""), m3773b(f6352d), ""SHA256withRSA"");"
+source/sources/com/huawei/hms/device/C0298a.java	7	import com.huawei.hms.support.log.common.Base64;
+source/sources/com/huawei/hms/device/C0298a.java	120	return m2732a(Base64.decode(str));
+source/sources/com/huawei/hms/device/C0298a.java	189	"return m2737a(x509Certificate, str.getBytes(""UTF-8""), Base64.decode(str2));"
+source/sources/com/huawei/hms/common/data/DataHolderBuilderCreator.java	4	import com.huawei.hms.common.data.DataHolder;
+source/sources/com/huawei/hms/common/data/DataHolderBuilderCreator.java	14	@Override // com.huawei.hms.common.data.DataHolder.Builder
+source/sources/com/huawei/hms/common/data/DataHolderBuilderCreator.java	19	@Override // com.huawei.hms.common.data.DataHolder.Builder
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	16	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	22	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	25	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	34	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	43	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	53	@Override // com.huawei.hms.common.data.DataBuffer, java.lang.Iterable
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	58	@Override // com.huawei.hms.common.data.DataBuffer, com.huawei.hms.common.api.Releasable
+source/sources/com/huawei/hms/common/data/AbstractDataBuffer.java	66	@Override // com.huawei.hms.common.data.DataBuffer
+source/sources/com/huawei/hms/common/util/Base64Utils.java	3	import android.util.Base64;
+source/sources/com/huawei/hms/common/util/Base64Utils.java	8	public final class Base64Utils {
+source/sources/com/huawei/hms/common/util/Base64Utils.java	13	return Base64.decode(str, 0);
+source/sources/com/huawei/hms/common/util/Base64Utils.java	15	"HMSLog.m3680e(""Base64Utils"", ""decode failed : "" + e.getMessage());"
+source/sources/com/huawei/hms/common/util/Base64Utils.java	25	return Base64.decode(str, 10);
+source/sources/com/huawei/hms/common/util/Base64Utils.java	27	"HMSLog.m3680e(""Base64Utils"", ""decodeUrlSafe failed : "" + e.getMessage());"
+source/sources/com/huawei/hms/common/util/Base64Utils.java	37	return Base64.decode(str, 11);
+source/sources/com/huawei/hms/common/util/Base64Utils.java	39	"HMSLog.m3680e(""Base64Utils"", ""decodeUrlSafeNoPadding failed : "" + e.getMessage());"
+source/sources/com/huawei/hms/common/util/Base64Utils.java	47	return Base64.encodeToString(bArr, 0);
+source/sources/com/huawei/hms/common/util/Base64Utils.java	54	return Base64.encodeToString(bArr, 10);
+source/sources/com/huawei/hms/common/util/Base64Utils.java	61	return Base64.encodeToString(bArr, 11);
+source/sources/com/huawei/hms/common/internal/safeparcel/SafeParcelableSerializer.java	8	import com.huawei.hms.common.util.Base64Utils;
+source/sources/com/huawei/hms/common/internal/safeparcel/SafeParcelableSerializer.java	34	return (S) deserializeFromBytes(Base64Utils.decodeUrlSafe(str), creator);
+source/sources/com/huawei/hms/common/internal/safeparcel/SafeParcelableSerializer.java	113	return Base64Utils.encodeUrlSafe(serializeToBytes(s));
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	3	import android.util.Base64;
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	4	import com.huawei.secure.android.common.util.SafeBase64;
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	8	public class SecurityBase64Utils {
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	9	"private static final String SAFE_BASE64_PATH = ""com.huawei.secure.android.common.util.SafeBase64"";"
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	10	private static volatile boolean isAegisBase64LibraryLoaded = false;
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	13	ClassLoader classLoader = SecurityBase64Utils.class.getClassLoader();
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	19	synchronized (SecurityBase64Utils.class) {
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	20	isAegisBase64LibraryLoaded = true;
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	29	if (isAegisBase64LibraryLoaded || checkCompatible(SAFE_BASE64_PATH)) {
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	30	return SafeBase64.decode(str, i);
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	33	return Base64.decode(str, i);
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	40	if (isAegisBase64LibraryLoaded || checkCompatible(SAFE_BASE64_PATH)) {
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	41	return SafeBase64.encodeToString(bArr, i);
+source/sources/com/huawei/hms/framework/common/SecurityBase64Utils.java	44	return Base64.encodeToString(bArr, i);
+source/sources/com/huawei/hms/framework/common/StringUtils.java	44	ClassLoader classLoader = SecurityBase64Utils.class.getClassLoader();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	4	import android.content.SharedPreferences;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	13	public class PLSharedPreferences {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	15	"private static final String TAG = ""PLSharedPreferences"";"
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	18	private final SharedPreferences f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	20	public PLSharedPreferences(Context context, String str) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	21	this.f5684sp = getSharedPreferences(context, str);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	24	private SharedPreferences getSharedPreferences(Context context, String str) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	30	SharedPreferences sharedPreferences = createDeviceProtectedStorageContext.getSharedPreferences(MOVE_TO_DE_RECORDS, 0);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	31	if (!sharedPreferences.getBoolean(str, false)) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	32	if (createDeviceProtectedStorageContext.moveSharedPreferencesFrom(context, str)) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	33	SharedPreferences.Editor edit = sharedPreferences.edit();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	37	return context.getSharedPreferences(str, 0);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	40	return context.getSharedPreferences(str, 0);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	44	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	45	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	48	sharedPreferences.edit().clear().apply();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	51	public SharedPreferences.Editor edit() {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	52	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	53	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	56	return sharedPreferences.edit();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	60	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	61	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	64	Map<String, ?> all = sharedPreferences.getAll();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	73	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	74	if (sharedPreferences != null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	76	"JSONArray jSONArray = new JSONArray(sharedPreferences.getString(str, """"));"
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	96	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	97	return sharedPreferences == null ? j : sharedPreferences.getLong(str, j);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	101	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	102	return sharedPreferences == null ? str2 : sharedPreferences.getString(str, str2);
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	123	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	124	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	127	sharedPreferences.edit().putLong(str, j).apply();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	131	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	132	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	135	sharedPreferences.edit().putString(str, str2).apply();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	139	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	140	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	143	sharedPreferences.edit().remove(str).apply();
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	147	SharedPreferences sharedPreferences = this.f5684sp;
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	148	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/framework/common/PLSharedPreferences.java	151	sharedPreferences.edit().remove(str).apply();
+source/sources/com/huawei/hms/framework/common/CreateFileUtil.java	49	public static String getCacheDirPath(Context context) {
+source/sources/com/huawei/hms/framework/common/CreateFileUtil.java	50	"return context == null ? """" : ContextCompat.getProtectedStorageContext(context).getCacheDir().getPath();"
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	7	import com.huawei.hms.framework.common.PLSharedPreferences;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	22	private static final Map<String, PLSharedPreferences> f5730c = new ConcurrentHashMap(16);
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	25	private final PLSharedPreferences f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	30	Map<String, PLSharedPreferences> map = f5730c;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	34	PLSharedPreferences pLSharedPreferences = new PLSharedPreferences(context, nt0.m7083k(str, packageName));
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	35	this.f5731a = pLSharedPreferences;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	36	map.put(str + packageName, pLSharedPreferences);
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	64	PLSharedPreferences pLSharedPreferences = this.f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	65	if (pLSharedPreferences == null) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	68	synchronized (pLSharedPreferences) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	75	PLSharedPreferences pLSharedPreferences = this.f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	76	if (pLSharedPreferences == null) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	79	synchronized (pLSharedPreferences) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	87	PLSharedPreferences pLSharedPreferences = this.f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	88	if (pLSharedPreferences == null) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	91	synchronized (pLSharedPreferences) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	100	PLSharedPreferences pLSharedPreferences = this.f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	101	if (pLSharedPreferences == null) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	104	synchronized (pLSharedPreferences) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	112	PLSharedPreferences pLSharedPreferences = this.f5731a;
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	113	if (pLSharedPreferences == null) {
+source/sources/com/huawei/hms/framework/network/grs/p004e/C0319c.java	116	synchronized (pLSharedPreferences) {
+source/sources/com/huawei/hms/support/log/common/Base64.java	7	public final class Base64 {
+source/sources/com/huawei/hms/support/log/common/Base64.java	15	private Base64() {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	5	import android.content.SharedPreferences;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	20	protected SharedPreferences f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	28	SharedPreferences m2453b;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	34	"SharedPreferences sharedPreferences = createDeviceProtectedStorageContext.getSharedPreferences(""move_to_de_records"", 0);"
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	35	if (!sharedPreferences.getBoolean(str, false)) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	36	if (createDeviceProtectedStorageContext.moveSharedPreferencesFrom(context, str)) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	37	SharedPreferences.Editor edit = sharedPreferences.edit();
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	44	"HMSLog.m3683w(TAG, ""get new sharedPreferences failed,start to get from context. "");"
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	45	this.f5384a = context.getSharedPreferences(str, 0);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	72	private SharedPreferences m2453b(Context context, String str) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	78	"Constructor<?> declaredConstructor = Class.forName(""android.app.SharedPreferencesImpl"").getDeclaredConstructor(File.class, Integer.TYPE);"
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	80	return (SharedPreferences) declaredConstructor.newInstance(m2452a, 0);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	82	"nt0.m7088p(e, new StringBuilder(""get SharedPreferences error.""), TAG);"
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	88	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	89	if (sharedPreferences != null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	90	return sharedPreferences.edit().clear().commit();
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	96	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	97	return sharedPreferences != null && sharedPreferences.contains(str);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	101	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	102	return sharedPreferences != null ? sharedPreferences.getAll() : new HashMap();
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	106	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	107	return sharedPreferences != null && sharedPreferences.getBoolean(str, false);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	111	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	112	if (sharedPreferences != null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	113	return sharedPreferences.getInt(str, 0);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	119	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	120	if (sharedPreferences != null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	121	return sharedPreferences.getLong(str, 0L);
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	127	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	128	"return sharedPreferences != null ? sharedPreferences.getString(str, """") : """";"
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	133	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	134	if (sharedPreferences == null || (all = sharedPreferences.getAll()) == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	172	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	173	if (sharedPreferences == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	176	SharedPreferences.Editor edit = sharedPreferences.edit();
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	198	SharedPreferences.Editor edit;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	199	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	200	if (sharedPreferences == null || (edit = sharedPreferences.edit()) == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	207	SharedPreferences.Editor edit;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	208	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	209	if (sharedPreferences == null || (edit = sharedPreferences.edit()) == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	216	SharedPreferences.Editor edit;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	217	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	218	if (sharedPreferences == null || (edit = sharedPreferences.edit()) == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	231	SharedPreferences.Editor edit;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	232	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	233	if (sharedPreferences == null || (edit = sharedPreferences.edit()) == null) {
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	253	SharedPreferences.Editor edit;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	254	SharedPreferences sharedPreferences = this.f5384a;
+source/sources/com/huawei/hms/aaid/utils/PushPreferences.java	255	if (sharedPreferences == null || !sharedPreferences.contains(str) || (edit = this.f5384a.edit()) == null) {
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	3	import android.util.Base64;
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	8	public class SafeBase64 {
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	11	return Base64.decode(bArr, i);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	13	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message0 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	20	return Base64.encode(bArr, i);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	22	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message3 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	29	return Base64.encodeToString(bArr, i);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	31	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message5 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	38	return Base64.encodeToString(bArr, i, i2, i3);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	40	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message6 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	47	return Base64.decode(bArr, i, i2, i3);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	49	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message1 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	56	return Base64.encode(bArr, i, i2, i3);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	58	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message4 : "" + e.getMessage());"
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	65	return Base64.decode(str, i);
+source/sources/com/huawei/secure/android/common/util/SafeBase64.java	67	"Log.e(""SafeBase64"", e.getClass().getSimpleName() + "" , message2 : "" + e.getMessage());"
+source/sources/net/metaquotes/analytics/Analytics.java	3	import net.metaquotes.analytics.data.ChannelsBinFileAnalyticsBase;
+source/sources/net/metaquotes/analytics/Analytics.java	24	"String m8287m = m4649u == null ? null : ru1.m8287m(m4649u, ""/"", ""analytics.dat"");"
+source/sources/net/metaquotes/metatrader4/MT4Application.java	119	File filesDir = getFilesDir();
+source/sources/net/metaquotes/metatrader4/MT4Application.java	120	File externalFilesDir = getExternalFilesDir(null);
+source/sources/net/metaquotes/finteza/FintezaConnect.java	4	import android.content.SharedPreferences;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	104	"SharedPreferences sharedPreferences = context.getApplicationContext().getSharedPreferences(""finteza"", 0);"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	105	iz1Var.f9962a = sharedPreferences;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	109	"long j = sharedPreferences == null ? 0L : sharedPreferences.getLong(""first_visit_date"", 0L);"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	111	if ((j == 0 || j > currentTimeMillis || j + 315360000 < currentTimeMillis) && sharedPreferences != null) {
+source/sources/net/metaquotes/finteza/FintezaConnect.java	112	SharedPreferences.Editor edit = sharedPreferences.edit();
+source/sources/net/metaquotes/finteza/FintezaConnect.java	127	SharedPreferences sharedPreferences = this._mPreferences.f9962a;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	128	"String valueOf = String.valueOf(sharedPreferences != null ? sharedPreferences.getLong(""first_visit_date"", 0L) : 0L);"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	167	SharedPreferences sharedPreferences = iz1Var.f9962a;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	168	SharedPreferences sharedPreferences2 = iz1Var.f9962a;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	169	"String string = sharedPreferences.getString(""fz_uniq"", null);"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	203	"boolean z = sharedPreferences2 != null ? sharedPreferences2.getBoolean(""fz_uniq_confirmed"", false) : false;"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	204	"sharedPreferences2.edit().putString(""fz_uniq"", m3834j).apply();"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	205	"sharedPreferences2.edit().putBoolean(""fz_uniq_confirmed"", z).apply();"
+source/sources/net/metaquotes/finteza/FintezaConnect.java	346	SharedPreferences sharedPreferences;
+source/sources/net/metaquotes/finteza/FintezaConnect.java	347	if (_sInstance == null || (sharedPreferences = _sInstance._mPreferences.f9962a) == null) {
+source/sources/net/metaquotes/finteza/FintezaConnect.java	350	"return sharedPreferences.getBoolean(""fz_uniq_confirmed"", false);"
+source/sources/net/metaquotes/analytics/data/ChannelsBinFileAnalyticsBase.java	1	package net.metaquotes.analytics.data;
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	12	import java.io.ObjectInputStream;
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	13	import java.io.ObjectOutputStream;
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	52	private void readObject(ObjectInputStream objectInputStream) throws IOException, ClassNotFoundException {
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	53	objectInputStream.defaultReadObject();
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	54	ByteBuffer wrap = ByteBuffer.wrap((byte[]) objectInputStream.readObject());
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	59	private void writeObject(ObjectOutputStream objectOutputStream) throws IOException {
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	60	objectOutputStream.defaultWriteObject();
+source/sources/net/metaquotes/metatrader4/types/AbstractC0906a.java	61	objectOutputStream.writeObject(this._mData.array());
+source/sources/net/metaquotes/metatrader4/p016ui/MainActivity.java	1317	"String string = getApplicationContext().getSharedPreferences(""finteza"", 0).getString(""fz_uniq"", null);"
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	67	"boolean accountsBaseInitialize = accountsBaseInitialize(m4620A.toString().concat(""accounts.dat""));"
+source/sources/net/metaquotes/metatrader4/terminal/TerminalAccounts.java	68	"m4620A.append(""data.dat"");"
+source/sources/net/metaquotes/metatrader4/terminal/PreferencesBase.java	25	"m4649u.append(""/preferences.dat"");"
+source/sources/net/metaquotes/metatrader4/terminal/TerminalTrade.java	27	"Settings.m6703l(""Trade.SuccessCounter"", Settings.m6694c(""Trade.SuccessCounter"", 0L) + 1);"
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	4	import android.content.SharedPreferences;
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	5	import android.util.Base64;
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	9	import java.io.ObjectInputStream;
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	10	import java.io.ObjectOutputStream;
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	24	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	30	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	36	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	78	public static SharedPreferences m6697f() {
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	83	"return context.getSharedPreferences(""mt4"", 0);"
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	88	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	94	ObjectInputStream objectInputStream = new ObjectInputStream(new ByteArrayInputStream(Base64.decode(str, 0)));
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	95	Object readObject = objectInputStream.readObject();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	96	objectInputStream.close();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	103	ObjectOutputStream objectOutputStream = new ObjectOutputStream(byteArrayOutputStream);
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	104	objectOutputStream.writeObject(serializable);
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	105	objectOutputStream.close();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	106	return new String(Base64.encode(byteArrayOutputStream.toByteArray(), 0));
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	115	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	119	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	126	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	130	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	137	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	141	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	156	SharedPreferences m6697f = m6697f();
+source/sources/net/metaquotes/metatrader4/tools/Settings.java	160	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	5	import android.content.SharedPreferences;
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	162	SharedPreferences m6697f = Settings.m6697f();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	188	SharedPreferences m6697f = Settings.m6697f();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	190	SharedPreferences.Editor edit = m6697f.edit();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	209	SharedPreferences m6697f2 = Settings.m6697f();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	211	SharedPreferences.Editor edit2 = m6697f2.edit();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	295	SharedPreferences m6697f = Settings.m6697f();
+source/sources/net/metaquotes/metatrader4/p016ui/charts/TabletChartsFragment.java	371	SharedPreferences m6697f = Settings.m6697f();
+source/sources/net/metaquotes/metatrader4/p016ui/mail/MailFragment.java	94	if (fragmentActivity != null && (cacheDir = fragmentActivity.getCacheDir()) != null) {
+source/sources/net/metaquotes/metatrader4/p016ui/mail/MailFragment.java	97	file.deleteOnExit();
+source/sources/net/metaquotes/metatrader4/p016ui/journal/SendDescriptionFragment.java	20	import androidx.core.content.FileProvider;
+source/sources/net/metaquotes/metatrader4/p016ui/journal/SendDescriptionFragment.java	170	str3 = m624n.getCacheDir().getAbsolutePath() + str3.substring(sb2.length());
+source/sources/net/metaquotes/metatrader4/p016ui/journal/SendDescriptionFragment.java	186	"intent.putExtra(""android.intent.extra.STREAM"", FileProvider.m515c(m624n, ""net.metaquotes.metatrader4"", file));"
+source/sources/net/metaquotes/metatrader4/p016ui/selected/SelectedFragment.java	333	"if (Settings.m6694c(""Trade.SuccessCounter"", 0L) >= 2) {"
+source/sources/net/metaquotes/metatrader4/p016ui/settings/ChartSettingsFragment.java	4	import android.content.SharedPreferences;
+source/sources/net/metaquotes/metatrader4/p016ui/settings/ChartSettingsFragment.java	97	"((SharedPreferences) this.f13525D0.f2478b).edit().putInt(""v"", 1).putInt(""0"", chartColorInfo.foreground).putInt(""1"", chartColorInfo.grid).putInt(""2"", chartColorInfo.volume).putInt(""3"", chartColorInfo.chartUp).putInt(""4"", chartColorInfo.chartDown).putInt(""5"", chartColorInfo.bullCandle).putInt(""6"", chartColorInfo.bearCandle).putInt(""7"", chartColorInfo.chartLine).putInt(""8"", chartColorInfo.bid).putInt(""9"", chartColorInfo.ask).putInt(""10"", chartColorInfo.last).putInt(""11"", chartColorInfo.stopLevel).putInt(""12"", chartColorInfo.background).putInt(""13"", chartColorInfo.type).apply();"
+source/sources/net/metaquotes/metatrader4/p016ui/news/fragments/NewsFragment.java	120	if (context == null || (cacheDir = context.getCacheDir()) == null) {
+source/sources/net/metaquotes/metatrader4/p016ui/news/fragments/NewsFragment.java	125	file.deleteOnExit();
+source/sources/net/metaquotes/metatrader4/p016ui/news/fragments/NewsFragment.java	369	this.f13401H0.clearCache(true);
+source/sources/net/metaquotes/metatrader4/p016ui/news/fragments/NewsFragment.java	377	this.f13401H0.clearCache(true);
+source/sources/net/metaquotes/metatrader4/p016ui/news/fragments/NewsFragment.java	525	this.f13401H0.clearCache(true);
+source/sources/okio/internal/ByteString.java	4	import okio.Base64;
+source/sources/okio/internal/ByteString.java	169	public static final String commonBase64(okio.ByteString byteString, boolean z) {
+source/sources/okio/internal/ByteString.java	171	return Base64.encodeBase64$default(byteString.getData$okio(), z, null, 2, null);
+source/sources/okio/internal/ByteString.java	174	public static final String commonBase64Url(okio.ByteString byteString, boolean z) {
+source/sources/okio/internal/ByteString.java	176	return Base64.encodeBase64(byteString.getData$okio(), z, Base64.getBASE64_URL_SAFE());
+source/sources/okio/internal/ByteString.java	204	public static final okio.ByteString commonDecodeBase64(String str) {
+source/sources/okio/internal/ByteString.java	206	byte[] decodeBase64ToArray = Base64.decodeBase64ToArray(str);
+source/sources/okio/internal/ByteString.java	207	if (decodeBase64ToArray != null) {
+source/sources/okio/internal/ByteString.java	208	return new okio.ByteString(decodeBase64ToArray);
+smali/ab.smali	298	.method public constructor <init>(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)V
+smali/ab.smali	1755	.method public static p(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)Lab;
+smali/ab.smali	1763	invoke-direct {v0, p0, p1}, Lab;-><init>(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)V
+smali/ab.smali	1797	check-cast p1, Landroid/content/SharedPreferences;
+smali/ab.smali	1809	invoke-interface {p1, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/ab.smali	9713	invoke-static {v11, v9}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/ad2.smali	528	invoke-static {v6, v3}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/ag3.smali	127	"const-string p0, ""Must pass a valid SharedPreferences file name or ContentProvider URI"""
+smali/ap2.smali	1346	invoke-virtual {v0, v2}, Landroid/webkit/WebView;->clearCache(Z)V
+smali/b3.smali	265	invoke-virtual {v2, p0, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/b3.smali	384	invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/b72.smali	137	invoke-virtual {p1, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/bc3.smali	173	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/bc3.smali	181	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/bc3.smali	193	invoke-interface {v0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/bc3.smali	198	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/bc3.smali	244	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/bc3.smali	260	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/c33.smali	7	.field public static a:Landroid/content/SharedPreferences; = null
+smali/c33.smali	1544	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/c33.smali	4912	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/c33.smali	4928	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/c33.smali	4936	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/c33.smali	4941	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/c33.smali	8096	.method public static declared-synchronized g(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/c33.smali	8108	sget-object v1, Lc33;->a:Landroid/content/SharedPreferences;
+smali/c33.smali	8131	invoke-virtual {p0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/c33.smali	8139	sput-object v1, Lc33;->a:Landroid/content/SharedPreferences;
+smali/c33.smali	11173	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/c33.smali	11195	invoke-interface {v0, p0, v1}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/c82.smali	631	invoke-static {p1, v2}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/cf2.smali	6597	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/cf2.smali	6612	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/cf2.smali	6900	"const-string v5, ""Error reading value from SharedPreferences. Value dropped"""
+smali/cf2.smali	6941	"const-string v1, ""Error loading bundle from SharedPreferences. Values will be lost"""
+smali/cf2.smali	7250	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/cf2.smali	7258	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/cf2.smali	7282	invoke-interface {v0, v3}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/cf2.smali	7480	"const-string v7, ""Cannot serialize bundle value to SharedPreferences. Type"""
+smali/cf2.smali	7519	"const-string v7, ""Cannot serialize bundle value to SharedPreferences"""
+smali/cf2.smali	7540	invoke-interface {v0, v3, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/cf2.smali	7546	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/cj3.smali	16316	invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/cl.smali	279	check-cast v0, Landroid/content/SharedPreferences;
+smali/cl.smali	298	invoke-interface {v0, p1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/cl.smali	321	invoke-interface {v0, p1, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/co0.smali	191	invoke-static {v0}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
+smali/co0.smali	199	invoke-static {p0}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
+smali/co.smali	481	invoke-virtual {v0, v10, v11}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/co.smali	493	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/co.smali	501	invoke-interface {v0, v10, v13}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/co.smali	509	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/d12.smali	587	invoke-static {v5}, Lqf3;->w(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/d12.smali	595	invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/d12.smali	607	invoke-interface {v2, v6, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/d12.smali	612	invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/dc3.smali	190	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/dc3.smali	209	invoke-interface {v0, v3, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/dc3.smali	240	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/dc3.smali	248	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/dc3.smali	260	invoke-interface {v0, v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/dc3.smali	265	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/dp0.smali	2732	invoke-static {p0, v1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/dp0.smali	2893	invoke-static {p0, v2, v1, v3}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
+smali/ds2.smali	1288	invoke-virtual {p0, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/ds2.smali	1303	invoke-interface {p0, v2, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/ds2.smali	1319	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1327	invoke-interface {v5, v2, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1335	invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ds2.smali	1344	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1355	invoke-interface {p0, v2, v5}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1363	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ds2.smali	1643	invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/ds2.smali	1654	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1666	invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1674	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ds2.smali	1720	invoke-virtual {v1, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/ds2.smali	1735	invoke-interface {v1, v2, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/ds2.smali	1758	invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/ds2.smali	1774	invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/ds2.smali	1798	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1806	invoke-interface {v5, v2, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1814	invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ds2.smali	1823	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1831	invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/ds2.smali	1839	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/du.smali	371	invoke-static {p2, v1}, Landroid/util/Base64;->encode([BI)[B
+smali/e12.smali	102	invoke-static {p1}, Lqf3;->w(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/e12.smali	110	invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/e12.smali	126	invoke-interface {p1, v0, p0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/e12.smali	131	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/eb.smali	1503	invoke-static {p0, v6, p1}, Landroidx/core/content/FileProvider;->c(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
+smali/ee1.smali	1954	"const-string v7, ""base64"""
+smali/ee1.smali	2003	invoke-static {v9, v1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/ee1.smali	2248	"const-string v9, "";base64, """
+smali/ee1.smali	2410	invoke-static {v1, v9}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/es0.smali	1404	invoke-static {v5, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/f30.smali	251	invoke-virtual {p0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/f30.smali	263	invoke-interface {v1, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/f30.smali	278	invoke-interface {v1, v2, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/fj.smali	88	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/fj.smali	1177	invoke-static {p0}, Lc33;->g(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/fj.smali	1185	invoke-interface {v6, v0, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/fj.smali	1260	invoke-static {p0}, Lc33;->g(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/fj.smali	1268	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/fj.smali	1276	invoke-interface {p0, v0, v6}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/fj.smali	1284	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/fo.smali	2985	invoke-virtual {v0, v1, v8}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/fo.smali	2997	invoke-interface {v0, v1, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/fr2.smali	818	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/g02.smali	606	invoke-virtual/range {p0 .. p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/gb2.smali	13310	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/ge2.smali	21	invoke-virtual {p0, p1}, Landroid/content/Context;->deleteSharedPreferences(Ljava/lang/String;)Z
+smali/hm2.smali	550	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/hm2.smali	567	invoke-interface {v3, v2, v4}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/hm2.smali	857	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/hm2.smali	869	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/hm2.smali	877	invoke-interface {v1, p0, v0}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/hm2.smali	882	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/hm2.smali	2261	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/hm2.smali	2283	invoke-interface {v0, p1, v1}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/hx0.smali	142	invoke-virtual {p1, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/hx0.smali	206	invoke-interface {v0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/hx0.smali	251	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/hx0.smali	259	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/hx0.smali	267	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/i52.smali	122	invoke-virtual {v4, v3, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/i52.smali	130	invoke-interface {p0, v1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/i52.smali	146	invoke-interface {p0, v3}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/i52.smali	163	invoke-interface {p0, v3, v5, v6}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/i52.smali	171	invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/i52.smali	236	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	244	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	252	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/i52.smali	274	invoke-virtual {v4, p0, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/i52.smali	286	invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/i52.smali	298	invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/i52.smali	311	invoke-interface {p0, v0, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/i52.smali	323	invoke-interface {p0, v3, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/i52.smali	379	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	387	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	395	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/i52.smali	481	invoke-virtual {v4, v3, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/i52.smali	489	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	497	invoke-interface {p0, v1, v5}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/i52.smali	505	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ie2.smali	715	check-cast p0, Landroid/content/SharedPreferences;
+smali/ie2.smali	719	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/ie2.smali	756	check-cast p0, Landroid/content/SharedPreferences;
+smali/ie2.smali	805	invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/ip0.smali	144	invoke-static {v0}, Lqf3;->w(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/ip0.smali	152	invoke-interface {v4, v3}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/ip0.smali	167	invoke-interface {v4, v3, v6}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/iz1.smali	7	.field public a:Landroid/content/SharedPreferences;
+smali/j53.smali	5858	iget-object v0, v0, Lni2;->b:Landroid/content/SharedPreferences;
+smali/j53.smali	5862	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/j53.smali	5870	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/j53.smali	5878	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/jc0.smali	657	new-instance v2, Landroid/util/Base64OutputStream;
+smali/jc0.smali	665	invoke-direct {v2, v0, v3}, Landroid/util/Base64OutputStream;-><init>(Ljava/io/OutputStream;I)V
+smali/jc0.smali	721	invoke-virtual {v2}, Landroid/util/Base64OutputStream;->close()V
+smali/jc0.smali	782	invoke-virtual {v2}, Landroid/util/Base64OutputStream;->close()V
+smali/je2.smali	272	iget-object v0, p1, Lme2;->a:Landroid/content/SharedPreferences;
+smali/je2.smali	276	invoke-interface {v0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/kc3.smali	11	.field public c:Landroid/content/SharedPreferences;
+smali/kc3.smali	549	.method public final q()Landroid/content/SharedPreferences;
+smali/kc3.smali	563	iget-object v0, p0, Lkc3;->c:Landroid/content/SharedPreferences;
+smali/kc3.smali	572	iget-object p0, p0, Lkc3;->c:Landroid/content/SharedPreferences;
+smali/kc3.smali	604	invoke-virtual {p0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kc3.smali	620	invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/kc3.smali	696	invoke-virtual {p0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kc3.smali	704	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kc3.smali	716	invoke-interface {p0, v0, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/kc3.smali	721	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kc3.smali	851	invoke-virtual {p0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kc3.smali	867	invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/ke0.smali	5440	new-instance p0, Ljava/io/ObjectInputStream;
+smali/ke0.smali	5444	invoke-direct {p0, v0}, Ljava/io/ObjectInputStream;-><init>(Ljava/io/InputStream;)V
+smali/ke0.smali	5452	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/ke0.smali	5475	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/ke0.smali	5495	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/ke0.smali	5512	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/ke0.smali	5543	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->close()V
+smali/ke0.smali	12668	new-instance p0, Ljava/io/ObjectInputStream;
+smali/ke0.smali	12672	invoke-direct {p0, v1}, Ljava/io/ObjectInputStream;-><init>(Ljava/io/InputStream;)V
+smali/ke0.smali	12681	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/ke0.smali	12697	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readUTF()Ljava/lang/String;
+smali/ke0.smali	12713	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readBoolean()Z
+smali/ke0.smali	12751	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->close()V
+smali/ke0.smali	17477	invoke-static {p0}, Lqf3;->w(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/ke0.smali	17492	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/ke0.smali	19572	new-instance v5, Ljava/io/ObjectOutputStream;
+smali/ke0.smali	19576	invoke-direct {v5, v4}, Ljava/io/ObjectOutputStream;-><init>(Ljava/io/OutputStream;)V
+smali/ke0.smali	19779	invoke-virtual {v5, v1}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/ke0.smali	19799	invoke-virtual {v5, v9}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/ke0.smali	19815	invoke-virtual {v5, p0}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/ke0.smali	19835	invoke-virtual {v5, v7}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/ke0.smali	19851	invoke-virtual {v5}, Ljava/io/ObjectOutputStream;->close()V
+smali/ke0.smali	19998	new-instance v0, Ljava/io/ObjectOutputStream;
+smali/ke0.smali	20002	invoke-direct {v0, p2}, Ljava/io/ObjectOutputStream;-><init>(Ljava/io/OutputStream;)V
+smali/ke0.smali	20018	invoke-virtual {v0, v1}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/ke0.smali	20068	invoke-virtual {v0, v2}, Ljava/io/ObjectOutputStream;->writeUTF(Ljava/lang/String;)V
+smali/ke0.smali	20077	invoke-virtual {v0, v1}, Ljava/io/ObjectOutputStream;->writeBoolean(Z)V
+smali/ke0.smali	20089	invoke-virtual {v0}, Ljava/io/ObjectOutputStream;->close()V
+smali/kd3.smali	1888	invoke-virtual {v0, v2, v3}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/kd3.smali	1896	iput-object v0, v7, Lkc3;->c:Landroid/content/SharedPreferences;
+smali/kd3.smali	1904	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/kd3.smali	1920	iget-object v0, v7, Lkc3;->c:Landroid/content/SharedPreferences;
+smali/kd3.smali	1924	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	1935	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	1940	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kd3.smali	3608	invoke-virtual {v7}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	3628	invoke-interface {v14, v15, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/kd3.smali	4355	invoke-virtual {v7}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4366	invoke-interface {v8, v1, v13}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/kd3.smali	4400	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4408	invoke-interface {v7, v10, v13}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/kd3.smali	4456	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4468	invoke-interface {v0, v7}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/kd3.smali	4480	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4491	invoke-interface {v0, v7, v8}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/kd3.smali	4515	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4523	invoke-interface {v8}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4531	invoke-interface {v8}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4536	invoke-interface {v8}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kd3.smali	4550	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4558	invoke-interface {v8}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4574	invoke-interface {v8, v7, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4579	invoke-interface {v8}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kd3.smali	4651	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4659	invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4667	invoke-interface {v3, v1, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4672	invoke-interface {v3}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kd3.smali	4699	invoke-virtual/range {v28 .. v28}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/kd3.smali	4707	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4715	invoke-interface {v1, v10, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/kd3.smali	4720	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/kd3.smali	4995	iget-object v1, v7, Lkc3;->c:Landroid/content/SharedPreferences;
+smali/kd3.smali	5014	invoke-interface {v1, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/kf.smali	445	invoke-static {v0, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/lg3.smali	499	invoke-virtual {v1}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	507	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	527	invoke-interface {v1, v2, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	536	invoke-interface {v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	541	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/lg3.smali	1822	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	1834	invoke-interface {v3, v4}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/lg3.smali	1846	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	1854	invoke-interface {v0, v4, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/lg3.smali	5278	invoke-virtual {v1}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	5286	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5310	invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5319	invoke-interface {v1, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5325	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/lg3.smali	5348	invoke-virtual {p2}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	5356	invoke-interface {p2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5380	invoke-interface {p2, v1, v2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5389	invoke-interface {p2, v1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	5395	invoke-interface {p2}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/lg3.smali	6453	invoke-virtual {v1}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	6465	invoke-interface {v2, v4, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/lg3.smali	6522	invoke-virtual {v1}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/lg3.smali	6530	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	6538	invoke-interface {v1, v4, v3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/lg3.smali	6543	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/lj.smali	629	invoke-static {p1, v2, v0}, Landroidx/core/content/FileProvider;->c(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
+smali/md3.smali	3028	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/md3.smali	3040	invoke-interface {v2, v3}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/md3.smali	3052	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/md3.smali	3060	invoke-interface {v0, v3, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/me2.smali	7	.field public final a:Landroid/content/SharedPreferences;
+smali/me2.smali	13	.method public constructor <init>(Landroid/content/SharedPreferences;Ljava/util/Set;)V
+smali/me2.smali	27	iput-object p1, p0, Lme2;->a:Landroid/content/SharedPreferences;
+smali/ms.smali	1592	invoke-static {v3, v9}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/ms.smali	6448	check-cast v5, Landroid/content/SharedPreferences;
+smali/ms.smali	6452	invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ms.smali	6500	invoke-interface {v5, v1, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/ms.smali	6505	invoke-interface {v5}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/nb3.smali	1767	invoke-virtual {v4}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/nb3.smali	1779	invoke-interface {v4, v5, v7, v8}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/nb3.smali	1801	invoke-virtual {v3}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/nb3.smali	1809	invoke-interface {p0, v2, v7, v8}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/nb3.smali	1829	invoke-virtual {v3}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/nb3.smali	1837	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1845	invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1850	invoke-interface {p0, v2, v6, v7}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1855	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/nb3.smali	1911	invoke-virtual {v3}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/nb3.smali	1919	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1938	invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1944	invoke-interface {p0, v2, v4, v5}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/nb3.smali	1949	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ni2.smali	15	.field public final b:Landroid/content/SharedPreferences;
+smali/ni2.smali	90	invoke-virtual {p1, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/ni2.smali	98	iput-object p1, p0, Lni2;->b:Landroid/content/SharedPreferences;
+smali/ni2.smali	1615	iget-object p0, p0, Lni2;->b:Landroid/content/SharedPreferences;
+smali/ni2.smali	1619	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/ni2.smali	1627	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/ni2.smali	1635	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/ni2.smali	1709	iget-object p0, p0, Lni2;->b:Landroid/content/SharedPreferences;
+smali/ni2.smali	1716	invoke-interface {p0, p1, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/nm0.smali	3345	invoke-virtual {v2}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/nm0.smali	3953	invoke-virtual {v2}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/o71.smali	908	invoke-static {p1, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/oa3.smali	985	invoke-static {v0, v3}, Landroid/util/Base64;->encode([BI)[B
+smali/of3.smali	809	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/of3.smali	8307	invoke-static {v1, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/og3.smali	985	invoke-virtual {v1, p0, v12}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/og3.smali	993	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/og3.smali	1001	invoke-interface {p0, v7, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/og3.smali	1014	invoke-interface {p0, v4, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/og3.smali	1019	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/p51.smali	5735	invoke-virtual {v2, v3, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/p51.smali	5747	invoke-interface {v3, v4}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/p51.smali	5759	invoke-interface {v3, v4, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/pa0.smali	473	check-cast p0, Landroid/content/SharedPreferences;
+smali/pa0.smali	477	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/pa0.smali	493	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/pa0.smali	535	invoke-interface {p0, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/pa0.smali	545	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/pa0.smali	569	check-cast p0, Landroid/content/SharedPreferences;
+smali/pa0.smali	573	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/pa0.smali	625	"const-string p0, ""Unable to delete migrated keys from SharedPreferences."""
+smali/pi.smali	2566	invoke-virtual {p0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/pi.smali	2578	invoke-interface {v1, v3}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/pi.smali	2590	invoke-interface {v1, v3, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/pi.smali	3732	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/pi.smali	3751	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/pi.smali	3865	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/pi.smali	3873	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/pi.smali	3889	invoke-interface {v0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/pi.smali	3894	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/qa0.smali	606	check-cast v9, Landroid/content/SharedPreferences;
+smali/qa0.smali	614	invoke-direct {v8, v9, v7}, Lme2;-><init>(Landroid/content/SharedPreferences;Ljava/util/Set;)V
+smali/qe1.smali	456	check-cast v0, Landroid/content/SharedPreferences;
+smali/qe1.smali	460	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/qe1.smali	548	invoke-interface {v0, v2, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/qe1.smali	556	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/qf3.smali	9998	.method public static w(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/qf3.smali	10025	invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/rh3.smali	7433	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	7445	invoke-interface {v1, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/rh3.smali	7467	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	7475	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/rh3.smali	8052	invoke-virtual {v0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	8060	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/rh3.smali	8068	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/rh3.smali	8073	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/rh3.smali	8294	invoke-virtual {v7}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	8306	invoke-interface {v7, v8, v3, v4}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/rh3.smali	8411	invoke-virtual {v6}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	8423	invoke-interface {v7, v8, v5}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/rh3.smali	8431	invoke-virtual {v6}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	8443	invoke-interface {v6, v8, v3, v4}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/rh3.smali	9468	invoke-virtual {v2}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/rh3.smali	9492	invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/rk0.smali	3508	invoke-static {v7, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/rk0.smali	3575	invoke-static {v5, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/s30.smali	4290	invoke-static {v1, v4, v3, v5}, Lokio/ByteString;->base64$default(Lokio/ByteString;ZILjava/lang/Object;)Ljava/lang/String;
+smali/s43.smali	78	invoke-static {v0, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/s73.smali	1381	invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/sg0.smali	403	invoke-virtual {p0, v1}, Landroid/content/Context;->getExternalFilesDir(Ljava/lang/String;)Ljava/io/File;
+smali/sg0.smali	415	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/sg0.smali	486	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/sq.smali	630	check-cast v1, Landroid/content/SharedPreferences;
+smali/tg0.smali	261	invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/tg0.smali	276	invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/tu0.smali	119	invoke-virtual {v1}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/uy.smali	1447	invoke-virtual {p0}, Lkc3;->q()Landroid/content/SharedPreferences;
+smali/uy.smali	1455	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/uy.smali	1467	invoke-interface {p0, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/uy.smali	1476	invoke-interface {p0, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/uy.smali	1485	invoke-interface {p0, v2, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/uy.smali	1490	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/wc2.smali	4974	invoke-static {p1, v2, v0}, Landroidx/core/content/FileProvider;->c(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
+smali/wc2.smali	6916	invoke-static {v4, v5, v3}, Landroidx/core/content/FileProvider;->c(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
+smali/we.smali	1630	invoke-static {v3, v12}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/we.smali	1675	invoke-static {v5, v12}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/wm3.smali	947	invoke-static {v5, v4}, Landroid/util/Base64;->encode([BI)[B
+smali/wm3.smali	1226	"const-string v1, ""AttachedFileContentBase64"""
+smali/wo2.smali	17	.method public constructor <init>(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)V
+smali/x9.smali	3765	invoke-static {v0, v1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/xo2.smali	1223	invoke-virtual {v4, v6, v7}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/xo2.smali	1235	invoke-direct {v7, v6, v5}, Lwo2;-><init>(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)V
+smali/xo2.smali	1246	invoke-static {v6, v5}, Lab;->p(Landroid/content/SharedPreferences;Ljava/util/concurrent/ScheduledThreadPoolExecutor;)Lab;
+smali/xx0.smali	194	invoke-static {p1, p2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/yp1.smali	4019	invoke-virtual {v2, v1}, Landroid/webkit/WebView;->clearCache(Z)V
+smali/z22.smali	7992	new-instance p0, Ljava/io/ObjectInputStream;
+smali/z22.smali	7996	invoke-direct {p0, v2}, Ljava/io/ObjectInputStream;-><init>(Ljava/io/InputStream;)V
+smali/z22.smali	8005	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readInt()I
+smali/z22.smali	8018	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readUTF()Ljava/lang/String;
+smali/z22.smali	8026	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->readObject()Ljava/lang/Object;
+smali/z22.smali	8050	invoke-virtual {p0}, Ljava/io/ObjectInputStream;->close()V
+smali/z23.smali	71	invoke-static {v0}, Lc33;->g(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/z23.smali	83	invoke-interface {v4, v5, v2, v3}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/z23.smali	116	invoke-static {v0}, Lc33;->g(Landroid/content/Context;)Landroid/content/SharedPreferences;
+smali/z23.smali	124	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/z23.smali	132	invoke-interface {v0, v5, v6, v7}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/z23.smali	140	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/zb0.smali	7109	invoke-static {p0, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/zb0.smali	7646	invoke-static {p0, v0}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/zd3.smali	27	"const-string v1, ""base64()"""
+smali/zd3.smali	44	"const-string v1, ""base64Url()"""
+smali/okio/-Base64.smali	1	.class public final Lokio/-Base64;
+smali/okio/-Base64.smali	7	.field private static final BASE64:[B
+smali/okio/-Base64.smali	9	.field private static final BASE64_URL_SAFE:[B
+smali/okio/-Base64.smali	41	sput-object v1, Lokio/-Base64;->BASE64:[B
+smali/okio/-Base64.smali	65	sput-object v0, Lokio/-Base64;->BASE64_URL_SAFE:[B
+smali/okio/-Base64.smali	75	.method public static final decodeBase64ToArray(Ljava/lang/String;)[B
+smali/okio/-Base64.smali	600	.method public static final encodeBase64([BZ[B)Ljava/lang/String;
+smali/okio/-Base64.smali	1571	.method public static synthetic encodeBase64$default([BZ[BILjava/lang/Object;)Ljava/lang/String;
+smali/okio/-Base64.smali	1583	sget-object p2, Lokio/-Base64;->BASE64:[B
+smali/okio/-Base64.smali	1588	invoke-static {p0, p1, p2}, Lokio/-Base64;->encodeBase64([BZ[B)Ljava/lang/String;
+smali/okio/-Base64.smali	2045	.method public static final getBASE64()[B
+smali/okio/-Base64.smali	2049	sget-object v0, Lokio/-Base64;->BASE64:[B
+smali/okio/-Base64.smali	2083	.method public static final getBASE64_URL_SAFE()[B
+smali/okio/-Base64.smali	2087	sget-object v0, Lokio/-Base64;->BASE64_URL_SAFE:[B
+smali/okio/ByteString$Companion.smali	1669	.method public final -deprecated_decodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/ByteString$Companion.smali	1678	invoke-virtual {p0, p1}, Lokio/ByteString$Companion;->decodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/ByteString$Companion.smali	2004	.method public final decodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/ByteString$Companion.smali	2013	invoke-static {p1}, Lokio/-Base64;->decodeBase64ToArray(Ljava/lang/String;)[B
+smali/okio/ByteString.smali	143	.method public static synthetic base64$default(Lokio/ByteString;ZILjava/lang/Object;)Ljava/lang/String;
+smali/okio/ByteString.smali	165	invoke-virtual {p0, p1}, Lokio/ByteString;->base64(Z)Ljava/lang/String;
+smali/okio/ByteString.smali	177	"const-string p0, ""Super calls with default arguments not supported in this target, function: base64"""
+smali/okio/ByteString.smali	393	.method public static synthetic base64Url$default(Lokio/ByteString;ZILjava/lang/Object;)Ljava/lang/String;
+smali/okio/ByteString.smali	415	invoke-virtual {p0, p1}, Lokio/ByteString;->base64Url(Z)Ljava/lang/String;
+smali/okio/ByteString.smali	427	"const-string p0, ""Super calls with default arguments not supported in this target, function: base64Url"""
+smali/okio/ByteString.smali	2035	.method public static final decodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/ByteString.smali	2043	invoke-virtual {v0, p0}, Lokio/ByteString$Companion;->decodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/ByteString.smali	3432	.method private final readObject(Ljava/io/ObjectInputStream;)V
+smali/okio/ByteString.smali	3441	invoke-virtual {p1}, Ljava/io/ObjectInputStream;->readInt()I
+smali/okio/ByteString.smali	3995	.method private final writeObject(Ljava/io/ObjectOutputStream;)V
+smali/okio/ByteString.smali	4011	invoke-virtual {p1, v0}, Ljava/io/ObjectOutputStream;->writeInt(I)V
+smali/okio/ByteString.smali	4020	invoke-virtual {p1, p0}, Ljava/io/ObjectOutputStream;->write([B)V
+smali/okio/ByteString.smali	4180	.method public final base64()Ljava/lang/String;
+smali/okio/ByteString.smali	4190	invoke-static {p0, v2, v0, v1}, Lokio/ByteString;->base64$default(Lokio/ByteString;ZILjava/lang/Object;)Ljava/lang/String;
+smali/okio/ByteString.smali	4197	.method public base64(Z)Ljava/lang/String;
+smali/okio/ByteString.smali	4215	invoke-static {p0, p1, v0, v1, v0}, Lokio/-Base64;->encodeBase64$default([BZ[BILjava/lang/Object;)Ljava/lang/String;
+smali/okio/ByteString.smali	4247	.method public final base64Url()Ljava/lang/String;
+smali/okio/ByteString.smali	4257	invoke-static {p0, v2, v0, v1}, Lokio/ByteString;->base64Url$default(Lokio/ByteString;ZILjava/lang/Object;)Ljava/lang/String;
+smali/okio/ByteString.smali	4264	.method public base64Url(Z)Ljava/lang/String;
+smali/okio/ByteString.smali	4276	invoke-static {}, Lokio/-Base64;->getBASE64_URL_SAFE()[B
+smali/okio/ByteString.smali	4284	invoke-static {p0, p1, v0}, Lokio/-Base64;->encodeBase64([BZ[B)Ljava/lang/String;
+smali/okio/SegmentedByteString.smali	233	.method public base64(Z)Ljava/lang/String;
+smali/okio/SegmentedByteString.smali	245	invoke-virtual {p0, p1}, Lokio/ByteString;->base64(Z)Ljava/lang/String;
+smali/okio/SegmentedByteString.smali	279	.method public base64Url(Z)Ljava/lang/String;
+smali/okio/SegmentedByteString.smali	291	invoke-virtual {p0, p1}, Lokio/ByteString;->base64Url(Z)Ljava/lang/String;
+smali/androidx/profileinstaller/ProfileInstallReceiver.smali	227	invoke-virtual {p1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/androidx/profileinstaller/ProfileInstallReceiver.smali	282	invoke-virtual {p1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/androidx/profileinstaller/ProfileInstallReceiver.smali	466	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	1	.class public Landroidx/core/content/FileProvider;
+smali/androidx/core/content/FileProvider.smali	43	sput-object v0, Landroidx/core/content/FileProvider;->d:[Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	60	sput-object v0, Landroidx/core/content/FileProvider;->e:Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	73	sput-object v0, Landroidx/core/content/FileProvider;->f:Ljava/util/HashMap;
+smali/androidx/core/content/FileProvider.smali	101	iput-object v0, p0, Landroidx/core/content/FileProvider;->a:Ljava/lang/Object;
+smali/androidx/core/content/FileProvider.smali	131	sget-object v0, Landroidx/core/content/FileProvider;->f:Ljava/util/HashMap;
+smali/androidx/core/content/FileProvider.smali	158	invoke-static {p0, p1}, Landroidx/core/content/FileProvider;->d(Landroid/content/Context;Ljava/lang/String;)Lco0;
+smali/androidx/core/content/FileProvider.smali	264	invoke-static {p0, p1}, Landroidx/core/content/FileProvider;->b(Landroid/content/Context;Ljava/lang/String;)Lco0;
+smali/androidx/core/content/FileProvider.smali	359	invoke-static {p2}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	367	invoke-static {v4}, Landroidx/core/content/FileProvider;->e(Ljava/lang/String;)Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	1372	sget-object v1, Landroidx/core/content/FileProvider;->e:Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	1396	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	1424	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	1480	invoke-virtual {p0, v2}, Landroid/content/Context;->getExternalFilesDirs(Ljava/lang/String;)[Ljava/io/File;
+smali/androidx/core/content/FileProvider.smali	2456	iget-object v0, p0, Landroidx/core/content/FileProvider;->a:Ljava/lang/Object;
+smali/androidx/core/content/FileProvider.smali	2464	iget-object v1, p0, Landroidx/core/content/FileProvider;->b:Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	2476	iget-object v1, p0, Landroidx/core/content/FileProvider;->c:Lco0;
+smali/androidx/core/content/FileProvider.smali	2492	iget-object v2, p0, Landroidx/core/content/FileProvider;->b:Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	2496	invoke-static {v1, v2}, Landroidx/core/content/FileProvider;->b(Landroid/content/Context;Ljava/lang/String;)Lco0;
+smali/androidx/core/content/FileProvider.smali	2504	iput-object v1, p0, Landroidx/core/content/FileProvider;->c:Lco0;
+smali/androidx/core/content/FileProvider.smali	2692	iget-object p2, p0, Landroidx/core/content/FileProvider;->a:Ljava/lang/Object;
+smali/androidx/core/content/FileProvider.smali	2700	iput-object p1, p0, Landroidx/core/content/FileProvider;->b:Ljava/lang/String;
+smali/androidx/core/content/FileProvider.smali	2709	sget-object p0, Landroidx/core/content/FileProvider;->f:Ljava/util/HashMap;
+smali/androidx/core/content/FileProvider.smali	2956	invoke-virtual {p0}, Landroidx/core/content/FileProvider;->a()Lco0;
+smali/androidx/core/content/FileProvider.smali	3102	invoke-virtual {p0}, Landroidx/core/content/FileProvider;->a()Lco0;
+smali/androidx/core/content/FileProvider.smali	3398	invoke-virtual {p0}, Landroidx/core/content/FileProvider;->a()Lco0;
+smali/androidx/core/content/FileProvider.smali	3722	invoke-virtual {p0}, Landroidx/core/content/FileProvider;->a()Lco0;
+smali/androidx/core/content/FileProvider.smali	3754	sget-object p2, Landroidx/core/content/FileProvider;->d:[Ljava/lang/String;
+smali/androidx/credentials/playservices/CredentialProviderPlayServicesImpl.smali	4488	invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/androidx/credentials/playservices/CredentialProviderPlayServicesImpl.smali	4496	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/androidx/credentials/playservices/CredentialProviderPlayServicesImpl.smali	4504	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/androidx/credentials/playservices/CredentialProviderPlayServicesImpl.smali	4512	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService.smali	180	invoke-static {v1, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/datatransport/runtime/scheduling/jobscheduling/AlarmManagerSchedulerBroadcastReceiver.smali	188	invoke-static {v0, p0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/common/server/response/SafeParcelResponse.smali	1206	"const-string v0, ""List of type BASE64, BASE64_URL_SAFE, or STRING_MAP is not supported"""
+smali/com/google/android/gms/common/server/response/SafeParcelResponse.smali	2252	invoke-static {v5, v6}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/common/server/response/SafeParcelResponse.smali	2301	invoke-static {v5, v4}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/common/server/response/SafeParcelResponse.smali	5964	invoke-static {p2, p1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/common/server/response/SafeParcelResponse.smali	6003	invoke-static {p2, p1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/common/server/response/FastSafeParcelableJsonResponse.smali	1345	invoke-static {v5, v3}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/common/server/response/FastSafeParcelableJsonResponse.smali	1377	invoke-static {v5, v8}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.smali	1799	invoke-static {v2, v7}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.smali	1945	invoke-static {v2, v7}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/AuthenticatorAttestationResponse.smali	2066	invoke-static {v1, v2}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.smali	808	invoke-static {v8, v5}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.smali	1539	invoke-static {v7, v8}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.smali	1559	invoke-static {v7, v8}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/PublicKeyCredentialCreationOptions.smali	1579	invoke-static {v6, v8}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/google/android/gms/fido/fido2/api/common/zzak.smali	316	invoke-static {p0, v3}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/zzak.smali	336	invoke-static {p0, v1, v4, v3}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/zzak.smali	349	invoke-static {p0, v4, v4, v3}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/zzak.smali	1415	"const-string p1, ""invalid base64url value"""
+smali/com/google/android/gms/fido/fido2/api/common/zzh.smali	513	invoke-static {v5, v6}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/fido2/api/common/zzh.smali	549	invoke-static {p0, v6}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/u2f/api/common/KeyHandle.smali	600	invoke-static {v1, v2}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/android/gms/fido/u2f/api/common/RegisteredKey.smali	580	invoke-static {v3, v4}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/google/firebase/messaging/FirebaseMessaging.smali	2434	check-cast v2, Landroid/content/SharedPreferences;
+smali/com/google/firebase/messaging/FirebaseMessaging.smali	2481	invoke-interface {v2, p0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/device/a.smali	154	invoke-static {p0}, Lcom/huawei/hms/support/log/common/Base64;->decode(Ljava/lang/String;)[B
+smali/com/huawei/hms/device/a.smali	342	invoke-static {p2}, Lcom/huawei/hms/support/log/common/Base64;->decode(Ljava/lang/String;)[B
+smali/com/huawei/hms/hatool/c0.smali	121	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/com/huawei/hms/hatool/c0.smali	206	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/com/huawei/hms/hatool/d.smali	25	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	31	invoke-interface {p0, p2, p3, p4}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/com/huawei/hms/hatool/d.smali	68	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	74	invoke-interface {p0, p2, p3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/hatool/d.smali	108	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	112	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/com/huawei/hms/hatool/d.smali	160	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	172	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	187	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	192	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/hatool/d.smali	216	invoke-interface {p0, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/com/huawei/hms/hatool/d.smali	228	invoke-interface {p1, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	233	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/hatool/d.smali	325	.method private static b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	335	invoke-virtual {p0, p1, v0}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	374	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	386	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	394	invoke-interface {p0, p2, p3, p4}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	399	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/hatool/d.smali	624	invoke-static {p0, p1}, Lcom/huawei/hms/hatool/d;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/hatool/d.smali	630	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	634	invoke-interface {p0, p2, p3}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/hatool/d.smali	636	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/hatool/h0.smali	55	invoke-static {p0, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/hatool/x.smali	28	invoke-virtual {v0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/com/huawei/hms/hatool/x.smali	576	invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/com/huawei/hms/utils/JsonUtil.smali	631	invoke-static {p1}, Lcom/huawei/hms/support/log/common/Base64;->encode([B)Ljava/lang/String;
+smali/com/huawei/hms/utils/JsonUtil.smali	1638	invoke-static {p0}, Lcom/huawei/hms/support/log/common/Base64;->decode(Ljava/lang/String;)[B
+smali/com/huawei/hms/utils/ReadApkFileUtil.smali	1843	invoke-static {v1, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/utils/ReadApkFileUtil.smali	2219	invoke-static {v1, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	11	.field protected a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	43	invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	51	invoke-interface {v1, p2, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	63	invoke-virtual {v0, p1, p2}, Landroid/content/Context;->moveSharedPreferencesFrom(Landroid/content/Context;Ljava/lang/String;)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	75	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	86	invoke-interface {p1, p2, v1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	91	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	101	invoke-direct {p0, p1, p2}, Lcom/huawei/hms/aaid/utils/PushPreferences;->b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	109	iput-object v0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	121	"const-string v1, ""get new sharedPreferences failed,start to get from context. """
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	130	invoke-virtual {p1, p2, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	138	iput-object p1, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	608	.method private b(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	632	"const-string p2, ""android.app.SharedPreferencesImpl"""
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	703	check-cast p0, Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	720	"const-string v0, ""get SharedPreferences error."""
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	747	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	755	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	763	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	771	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	804	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	812	invoke-interface {p0, p1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	867	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	875	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	918	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	929	invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	973	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	984	invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1024	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1036	invoke-interface {p0, p1, v0, v1}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1075	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1087	invoke-interface {p0, p1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1126	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1141	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1699	iget-object v0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1703	invoke-interface {v0, p1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1710	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1712	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1719	invoke-interface {p0, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1724	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1740	iget-object v0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1767	iget-object v3, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1771	invoke-interface {v3, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1783	iget-object v3, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1787	invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1795	invoke-interface {v3, v2}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1809	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1813	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1821	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1889	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1904	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1928	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1957	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	1986	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2015	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2044	invoke-interface {p0, p1, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2073	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2105	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2134	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2141	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2253	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2261	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2273	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2281	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2336	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2344	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2364	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2372	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2423	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2431	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2451	invoke-interface {p0, p1, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2459	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2656	iget-object p0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2671	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2683	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2691	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/com/huawei/hms/aaid/utils/PushPreferences.smali	2748	iget-object v0, p0, Lcom/huawei/hms/aaid/utils/PushPreferences;->a:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/common/util/Base64Utils.smali	1	.class public final Lcom/huawei/hms/common/util/Base64Utils;
+smali/com/huawei/hms/common/util/Base64Utils.smali	61	invoke-static {p0, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/common/util/Base64Utils.smali	112	"const-string v0, ""Base64Utils"""
+smali/com/huawei/hms/common/util/Base64Utils.smali	205	invoke-static {p0, v1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/common/util/Base64Utils.smali	256	"const-string v1, ""Base64Utils"""
+smali/com/huawei/hms/common/util/Base64Utils.smali	347	invoke-static {p0, v1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/common/util/Base64Utils.smali	398	"const-string v1, ""Base64Utils"""
+smali/com/huawei/hms/common/util/Base64Utils.smali	480	invoke-static {p0, v0}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/hms/common/util/Base64Utils.smali	532	invoke-static {p0, v0}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/hms/common/util/Base64Utils.smali	583	invoke-static {p0, v0}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/hms/common/internal/safeparcel/SafeParcelableSerializer.smali	321	invoke-static {p0}, Lcom/huawei/hms/common/util/Base64Utils;->decodeUrlSafe(Ljava/lang/String;)[B
+smali/com/huawei/hms/common/internal/safeparcel/SafeParcelableSerializer.smali	1392	invoke-static {p0}, Lcom/huawei/hms/common/util/Base64Utils;->encodeUrlSafe([B)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/CreateFileUtil.smali	350	.method public static getCacheDirPath(Landroid/content/Context;)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/CreateFileUtil.smali	374	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1	.class public Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	9	".field private static final TAG:Ljava/lang/String; = ""PLSharedPreferences"""
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	13	.field private final sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	26	invoke-direct {p0, p1, p2}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->getSharedPreferences(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	34	iput-object p1, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	91	.method private getSharedPreferences(Landroid/content/Context;Ljava/lang/String;)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	99	"const-string p0, ""PLSharedPreferences"""
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	134	invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	142	invoke-interface {v0, p2, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	154	invoke-virtual {p0, p1, p2}, Landroid/content/Context;->moveSharedPreferencesFrom(Landroid/content/Context;Ljava/lang/String;)Z
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	166	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	177	invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	182	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	192	invoke-virtual {p1, p2, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	218	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	230	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	238	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	246	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	267	.method public edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	271	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	286	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	328	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	343	invoke-interface {p0}, Landroid/content/SharedPreferences;->getAll()Ljava/util/Map;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	397	"const-string v1, ""PLSharedPreferences"""
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	504	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	516	invoke-interface {p0, p1, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	659	"const-string p1, ""PLSharedPreferences"""
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	690	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	702	invoke-interface {p0, p1, p2, p3}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	769	invoke-virtual {p0, p1, v0}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	780	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	792	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	867	iget-object v0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	997	"const-string v3, ""PLSharedPreferences"""
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1019	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1023	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1039	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1047	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1190	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1202	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1210	invoke-interface {p0, p1, p2, p3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1218	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1273	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1285	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1293	invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1301	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1356	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1368	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1376	invoke-interface {p0, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1384	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1411	iget-object p0, p0, Lcom/huawei/hms/framework/common/PLSharedPreferences;->sp:Landroid/content/SharedPreferences;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1423	invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1431	invoke-interface {p0, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/com/huawei/hms/framework/common/PLSharedPreferences.smali	1439	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	1	.class public Lcom/huawei/hms/framework/common/SecurityBase64Utils;
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	7	".field private static final SAFE_BASE64_PATH:Ljava/lang/String; = ""com.huawei.secure.android.common.util.SafeBase64"""
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	9	.field private static volatile isAegisBase64LibraryLoaded:Z = false
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	55	const-class v0, Lcom/huawei/hms/framework/common/SecurityBase64Utils;
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	93	sput-boolean p0, Lcom/huawei/hms/framework/common/SecurityBase64Utils;->isAegisBase64LibraryLoaded:Z
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	138	sget-boolean v0, Lcom/huawei/hms/framework/common/SecurityBase64Utils;->isAegisBase64LibraryLoaded:Z
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	146	"const-string v0, ""com.huawei.secure.android.common.util.SafeBase64"""
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	150	invoke-static {v0}, Lcom/huawei/hms/framework/common/SecurityBase64Utils;->checkCompatible(Ljava/lang/String;)Z
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	163	invoke-static {p0, p1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	188	invoke-static {p0, p1}, Lcom/huawei/secure/android/common/util/SafeBase64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	237	sget-boolean v0, Lcom/huawei/hms/framework/common/SecurityBase64Utils;->isAegisBase64LibraryLoaded:Z
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	245	"const-string v0, ""com.huawei.secure.android.common.util.SafeBase64"""
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	249	invoke-static {v0}, Lcom/huawei/hms/framework/common/SecurityBase64Utils;->checkCompatible(Ljava/lang/String;)Z
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	262	invoke-static {p0, p1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/SecurityBase64Utils.smali	283	invoke-static {p0, p1}, Lcom/huawei/secure/android/common/util/SafeBase64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/hms/framework/common/StringUtils.smali	206	const-class v0, Lcom/huawei/hms/framework/common/SecurityBase64Utils;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	14	"""Lcom/huawei/hms/framework/common/PLSharedPreferences;"","
+smali/com/huawei/hms/framework/network/grs/e/c.smali	22	.field private final a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	186	check-cast p2, Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	190	iput-object p2, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	198	new-instance v2, Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	210	invoke-direct {v2, p1, v3}, Lcom/huawei/hms/framework/common/PLSharedPreferences;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+smali/com/huawei/hms/framework/network/grs/e/c.smali	215	iput-object v2, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	584	iget-object v0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	594	iget-object p0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	596	invoke-virtual {p0, p1, p2}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	629	iget-object v0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	643	iget-object p0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	645	invoke-virtual {p0}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->getAll()Ljava/util/Map;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	670	iget-object v0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	680	iget-object p0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	682	invoke-virtual {p0, p1}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->remove(Ljava/lang/String;)V
+smali/com/huawei/hms/framework/network/grs/e/c.smali	705	iget-object v0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	721	iget-object p0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	725	invoke-virtual {p0}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->clear()V
+smali/com/huawei/hms/framework/network/grs/e/c.smali	769	iget-object v0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	779	iget-object p0, p0, Lcom/huawei/hms/framework/network/grs/e/c;->a:Lcom/huawei/hms/framework/common/PLSharedPreferences;
+smali/com/huawei/hms/framework/network/grs/e/c.smali	781	invoke-virtual {p0, p1, p2}, Lcom/huawei/hms/framework/common/PLSharedPreferences;->putString(Ljava/lang/String;Ljava/lang/String;)V
+smali/com/huawei/hms/support/log/common/Base64.smali	1	.class public final Lcom/huawei/hms/support/log/common/Base64;
+smali/com/huawei/hms/support/log/common/Base64.smali	30	sput-object v0, Lcom/huawei/hms/support/log/common/Base64;->a:[C
+smali/com/huawei/hms/support/log/common/Base64.smali	47	sput-object v0, Lcom/huawei/hms/support/log/common/Base64;->b:[B
+smali/com/huawei/hms/support/log/common/Base64.smali	559	sget-object v3, Lcom/huawei/hms/support/log/common/Base64;->b:[B
+smali/com/huawei/hms/support/log/common/Base64.smali	608	invoke-static {p0}, Lcom/huawei/hms/support/log/common/Base64;->a(Ljava/lang/String;)I
+smali/com/huawei/hms/support/log/common/Base64.smali	703	sget-object v9, Lcom/huawei/hms/support/log/common/Base64;->b:[B
+smali/com/huawei/hms/support/log/common/Base64.smali	816	invoke-static {p0, v0}, Lcom/huawei/hms/support/log/common/Base64;->encode([BI)Ljava/lang/String;
+smali/com/huawei/hms/support/log/common/Base64.smali	949	sget-object v8, Lcom/huawei/hms/support/log/common/Base64;->a:[C
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	1	.class public Lcom/huawei/secure/android/common/util/SafeBase64;
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	12	invoke-static {p0, p1}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	50	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	67	invoke-static {p0, p1}, Landroid/util/Base64;->decode([BI)[B
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	139	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	179	invoke-static {p0, p1, p2, p3}, Landroid/util/Base64;->decode([BIII)[B
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	217	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	234	invoke-static {p0, p1}, Landroid/util/Base64;->encode([BI)[B
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	306	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	346	invoke-static {p0, p1, p2, p3}, Landroid/util/Base64;->encode([BIII)[B
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	384	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	401	invoke-static {p0, p1}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	473	"const-string p1, ""SafeBase64"""
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	511	invoke-static {p0, p1, p2, p3}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
+smali/com/huawei/secure/android/common/util/SafeBase64.smali	549	"const-string p1, ""SafeBase64"""
+smali/net/metaquotes/analytics/Analytics.smali	76	"const-string v2, ""analytics.dat"""
+smali/net/metaquotes/finteza/FintezaConnect.smali	330	invoke-virtual {p3, p4, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	338	iput-object p3, p2, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	387	invoke-interface {p3, p0, p1, p2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/net/metaquotes/finteza/FintezaConnect.smali	453	invoke-interface {p3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	461	invoke-interface {p1, p0, v2, v3}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	466	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/finteza/FintezaConnect.smali	1013	iget-object v0, v0, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1029	invoke-interface {v0, v3, v1, v2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/net/metaquotes/finteza/FintezaConnect.smali	1676	iget-object p0, p1, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1680	iget-object p1, p1, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1691	invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1829	invoke-interface {p1, p2, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/net/metaquotes/finteza/FintezaConnect.smali	1838	invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1846	invoke-interface {v0, v1, p0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1854	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/net/metaquotes/finteza/FintezaConnect.smali	1859	invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1867	invoke-interface {p0, p2, v2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/finteza/FintezaConnect.smali	1875	invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/net/metaquotes/finteza/FintezaConnect.smali	3489	iget-object v0, v0, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	3493	invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/finteza/FintezaConnect.smali	4148	iget-object v0, v0, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	4164	invoke-interface {v0, v2, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/net/metaquotes/finteza/FintezaConnect.smali	5973	iget-object v2, v2, Liz1;->a:Landroid/content/SharedPreferences;
+smali/net/metaquotes/finteza/FintezaConnect.smali	5977	invoke-interface {v2, v3, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/MT4Application.smali	700	invoke-virtual {p0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+smali/net/metaquotes/metatrader4/MT4Application.smali	711	invoke-virtual {p0, v1}, Landroid/content/Context;->getExternalFilesDir(Ljava/lang/String;)Ljava/io/File;
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	119	"const-string v1, ""accounts.dat"""
+smali/net/metaquotes/metatrader4/terminal/TerminalAccounts.smali	139	"const-string v1, ""data.dat"""
+smali/net/metaquotes/metatrader4/terminal/PreferencesBase.smali	109	"const-string v3, ""/preferences.dat"""
+smali/net/metaquotes/metatrader4/terminal/TerminalTrade.smali	32	"const-string p0, ""Trade.SuccessCounter"""
+smali/net/metaquotes/metatrader4/tools/Settings.smali	53	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	69	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+smali/net/metaquotes/metatrader4/tools/Settings.smali	132	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	148	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
+smali/net/metaquotes/metatrader4/tools/Settings.smali	211	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	227	invoke-interface {v0, p0, p1, p2}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+smali/net/metaquotes/metatrader4/tools/Settings.smali	577	.method public static f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	603	invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	634	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	650	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	716	invoke-static {p0, v0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+smali/net/metaquotes/metatrader4/tools/Settings.smali	724	new-instance v0, Ljava/io/ObjectInputStream;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	737	invoke-direct {v0, v1}, Ljava/io/ObjectInputStream;-><init>(Ljava/io/InputStream;)V
+smali/net/metaquotes/metatrader4/tools/Settings.smali	742	invoke-virtual {v0}, Ljava/io/ObjectInputStream;->readObject()Ljava/lang/Object;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	750	invoke-virtual {v0}, Ljava/io/ObjectInputStream;->close()V
+smali/net/metaquotes/metatrader4/tools/Settings.smali	780	new-instance v1, Ljava/io/ObjectOutputStream;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	784	invoke-direct {v1, v0}, Ljava/io/ObjectOutputStream;-><init>(Ljava/io/OutputStream;)V
+smali/net/metaquotes/metatrader4/tools/Settings.smali	789	invoke-virtual {v1, p0}, Ljava/io/ObjectOutputStream;->writeObject(Ljava/lang/Object;)V
+smali/net/metaquotes/metatrader4/tools/Settings.smali	794	invoke-virtual {v1}, Ljava/io/ObjectOutputStream;->close()V
+smali/net/metaquotes/metatrader4/tools/Settings.smali	814	invoke-static {v0, v1}, Landroid/util/Base64;->encode([BI)[B
+smali/net/metaquotes/metatrader4/tools/Settings.smali	879	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	898	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	906	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	911	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/tools/Settings.smali	966	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	985	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	993	invoke-interface {v0, p1, p0}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	998	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1053	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1072	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1080	invoke-interface {v0, p0, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1085	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1217	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1236	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1244	invoke-interface {v0, p0, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/tools/Settings.smali	1249	invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/types/a.smali	291	.method private readObject(Ljava/io/ObjectInputStream;)V
+smali/net/metaquotes/metatrader4/types/a.smali	301	invoke-virtual {p1}, Ljava/io/ObjectInputStream;->defaultReadObject()V
+smali/net/metaquotes/metatrader4/types/a.smali	306	invoke-virtual {p1}, Ljava/io/ObjectInputStream;->readObject()Ljava/lang/Object;
+smali/net/metaquotes/metatrader4/types/a.smali	353	.method private writeObject(Ljava/io/ObjectOutputStream;)V
+smali/net/metaquotes/metatrader4/types/a.smali	362	invoke-virtual {p1}, Ljava/io/ObjectOutputStream;->defaultWriteObject()V
+smali/net/metaquotes/metatrader4/types/a.smali	379	invoke-virtual {p1, p0}, Ljava/io/ObjectOutputStream;->writeObject(Ljava/lang/Object;)V
+smali/net/metaquotes/metatrader4/ui/MainActivity.smali	4797	invoke-virtual {v2, v7, v6}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/MainActivity.smali	4809	invoke-interface {v2, v7, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	564	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	581	invoke-interface {v3, v0, v4}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	724	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	736	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	748	invoke-interface {v1, v2, v0}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	753	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	931	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	943	invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	951	invoke-interface {v1, p0, v0}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	956	invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->commit()Z
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	1831	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	1858	invoke-interface {v6, v8, v7}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	3036	invoke-static {}, Lnet/metaquotes/metatrader4/tools/Settings;->f()Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/charts/TabletChartsFragment.smali	3058	invoke-interface {v0, p1, v1}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
+smali/net/metaquotes/metatrader4/ui/journal/SendDescriptionFragment.smali	965	invoke-virtual {p1}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/net/metaquotes/metatrader4/ui/journal/SendDescriptionFragment.smali	1078	invoke-static {p1, v2, v3}, Landroidx/core/content/FileProvider;->c(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)Landroid/net/Uri;
+smali/net/metaquotes/metatrader4/ui/mail/MailFragment.smali	236	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/net/metaquotes/metatrader4/ui/mail/MailFragment.smali	296	invoke-virtual {v0}, Ljava/io/File;->deleteOnExit()V
+smali/net/metaquotes/metatrader4/ui/selected/SelectedFragment.smali	1120	"const-string v5, ""Trade.SuccessCounter"""
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	706	check-cast v0, Landroid/content/SharedPreferences;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	710	invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	725	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	741	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	757	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	773	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	789	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	805	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	821	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	837	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	853	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	869	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	885	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	901	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	917	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	933	invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	949	invoke-interface {v0, v1, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+smali/net/metaquotes/metatrader4/ui/settings/ChartSettingsFragment.smali	957	invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+smali/net/metaquotes/metatrader4/ui/news/fragments/NewsFragment.smali	215	invoke-virtual {p0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+smali/net/metaquotes/metatrader4/ui/news/fragments/NewsFragment.smali	279	invoke-virtual {v1}, Ljava/io/File;->deleteOnExit()V
+smali/net/metaquotes/metatrader4/ui/news/fragments/NewsFragment.smali	2468	invoke-virtual {v6, v3}, Landroid/webkit/WebView;->clearCache(Z)V
+smali/net/metaquotes/metatrader4/ui/news/fragments/NewsFragment.smali	2587	invoke-virtual {v5, v3}, Landroid/webkit/WebView;->clearCache(Z)V
+smali/net/metaquotes/metatrader4/ui/news/fragments/NewsFragment.smali	3453	invoke-virtual {p1, v0}, Landroid/webkit/WebView;->clearCache(Z)V
+smali/okio/internal/-ByteString.smali	1505	.method public static final commonBase64(Lokio/ByteString;Z)Ljava/lang/String;
+smali/okio/internal/-ByteString.smali	1528	invoke-static {p0, p1, v0, v1, v0}, Lokio/-Base64;->encodeBase64$default([BZ[BILjava/lang/Object;)Ljava/lang/String;
+smali/okio/internal/-ByteString.smali	1585	.method public static final commonBase64Url(Lokio/ByteString;Z)Ljava/lang/String;
+smali/okio/internal/-ByteString.smali	1602	invoke-static {}, Lokio/-Base64;->getBASE64_URL_SAFE()[B
+smali/okio/internal/-ByteString.smali	1610	invoke-static {p0, p1, v0}, Lokio/-Base64;->encodeBase64([BZ[B)Ljava/lang/String;
+smali/okio/internal/-ByteString.smali	2270	.method public static final commonDecodeBase64(Ljava/lang/String;)Lokio/ByteString;
+smali/okio/internal/-ByteString.smali	2279	invoke-static {p0}, Lokio/-Base64;->decodeBase64ToArray(Ljava/lang/String;)[B
+source/resources/AndroidManifest.xml	81	"android:allowBackup=""false"""
+source/resources/AndroidManifest.xml	172	"android:name=""androidx.core.content.FileProvider"""
+source/resources/res/xml/public_files_path.xml	20	"path=""Download/MQL5""/>"
+source/resources/res/xml/public_files_path.xml	23	"path=""Download/MQL5""/>"
